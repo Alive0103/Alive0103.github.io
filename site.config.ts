@@ -20,6 +20,7 @@ export default defineSiteConfig({
   description: '我于荒颓中睁眼，亦在灰烬里重燃',
   subtitle: '和有意思的人，做有意义的事！',
   favicon: 'http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png',
+  /* 侧栏社交入口暂时隐藏，恢复时取消注释
   social: [
     // {
     //   name: 'RSS',
@@ -106,6 +107,7 @@ export default defineSiteConfig({
       color: 'var(--va-c-text)',
     },
   ],
+  */
 
   search: {
     enable: true,

@@ -99,12 +99,12 @@ export default defineValaxyConfig<UserThemeConfig>({
     ],
 
     pages: [
-      {
-        name: '关于我',
-        url: '/about/',
-        icon: 'i-ri-user-line',
-        color: '#6B8DE3',
-      },
+      // {
+      //   name: '关于我',
+      //   url: '/about/',
+      //   icon: 'i-ri-user-line',
+      //   color: '#6B8DE3',
+      // },
       {
         name: '随笔',
         url: '/essays/',
@@ -141,18 +141,18 @@ export default defineValaxyConfig<UserThemeConfig>({
         icon: 'i-ri-gallery-line',
         color: '#67c23a',
       },
-      {
-        name: '友链',
-        url: '/links/',
-        icon: 'i-ri-genderless-line',
-        color: 'dodgerblue',
-      },
-      {
-        name: '留言板',
-        url: '/world/',
-        icon: 'i-ri-earth-line',
-        color: '#E74C3C',
-      },
+      // {
+      //   name: '友链',
+      //   url: '/links/',
+      //   icon: 'i-ri-genderless-line',
+      //   color: 'dodgerblue',
+      // },
+      // {
+      //   name: '留言板',
+      //   url: '/world/',
+      //   icon: 'i-ri-earth-line',
+      //   color: '#E74C3C',
+      // },
     ],
 
     footer: {
