@@ -31,6 +31,7 @@ const items = computed(() => pageList.value
       date: post.date ? new Date(post.date).toLocaleDateString('zh-CN') : '',
       hue: [...title].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7),
       wordCount: post.wordCount,
+      draft: !!post.draft,
     }
   }))
 </script>
@@ -39,6 +40,7 @@ const items = computed(() => pageList.value
   <div class="post-grid" :style="{ '--pg-cols': columns }">
     <AppLink v-for="item in items" :key="item.path" :to="item.path" class="post-grid__item">
       <div class="post-grid__cover">
+        <span v-if="item.draft" class="post-grid__draft">草稿</span>
         <img v-if="item.cover" :src="item.cover" :alt="item.title" loading="lazy">
         <div
           v-else class="post-grid__fallback"
@@ -98,6 +100,7 @@ const items = computed(() => pageList.value
   }
 
   &__cover {
+    position: relative;
     aspect-ratio: 4 / 3;
     overflow: hidden;
     background-color: var(--va-c-bg-soft);
@@ -112,6 +115,19 @@ const items = computed(() => pageList.value
 
   &__item:hover &__cover img {
     transform: scale(1.06);
+  }
+
+  &__draft {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: rgb(245 158 11 / 90%);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 600;
   }
 
   &__fallback {

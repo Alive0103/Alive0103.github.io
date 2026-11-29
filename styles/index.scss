@@ -1,5 +1,22 @@
 // you can custom css here
 
+// 草稿仅 dev 渲染，线上构建自动跳过，所以徽章只会出现在本地
+.post-status-icons [title='draft'] {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: rgb(245 158 11 / 90%);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  &::after {
+    content: '草稿';
+  }
+}
+
 .site-author-intro {
   white-space: pre-line;
 }
