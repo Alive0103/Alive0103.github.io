@@ -65,11 +65,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         link: '/books/',
         icon: 'i-ri-book-2-line',
       },
-      {
-        text: '音乐',
-        link: '/music/',
-        icon: 'i-ri-music-2-line',
-      },
+      // 音乐馆暂时下线，恢复时取消注释（pages 卡片与 App.vue 的 GlobalMusicBox 同理）
+      // {
+      //   text: '音乐',
+      //   link: '/music/',
+      //   icon: 'i-ri-music-2-line',
+      // },
       {
         text: '项目',
         link: '/projects/',
@@ -122,12 +123,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         icon: 'i-ri-book-2-line',
         color: '#B0793A',
       },
-      {
-        name: '音乐',
-        url: '/music/',
-        icon: 'i-ri-music-2-line',
-        color: '#D2694A',
-      },
+      // {
+      //   name: '音乐',
+      //   url: '/music/',
+      //   icon: 'i-ri-music-2-line',
+      //   color: '#D2694A',
+      // },
       {
         name: '项目',
         url: '/projects/',
