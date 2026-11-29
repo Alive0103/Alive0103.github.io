@@ -1,22 +1,24 @@
 /**
  * 新鲜事候选抓取。用法：node scripts/fetch-fresh.mjs [sourceId...]
  * 源清单在 scripts/fresh-sources.json，支持 rss / json / html 三类。
- * 抓取失败会列在输出末尾，按 FRESH.md 要求写进日报的「抓取说明」。
+ * 候选与采集状态仅供内部筛选，不进入公开简报。
  */
-import { mkdir, writeFile } from 'node:fs/promises'
-import { readFile } from 'node:fs/promises'
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { parseRSS, strip } from './fresh-rss.mjs'
 
 const cfg = JSON.parse(await readFile(new URL('fresh-sources.json', import.meta.url), 'utf8'))
 const env = { ...cfg.env, ...process.env }
 const wanted = process.argv.slice(2)
 const sources = cfg.sources.filter(s => s.enabled !== false && (!wanted.length || wanted.includes(s.id)))
+const startedAt = Date.now()
 
 const fill = tpl => tpl.replace(/\$\{(\w+)}/g, (_, k) => env[k] ?? '')
-const strip = html => html
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&(?:amp|#38);/g, '&').replace(/&nbsp;/g, ' ')
-  .replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
 const dig = (obj, path) => path.split('.').reduce((o, k) => o?.[k], obj)
 const interpolate = (tpl, item) => tpl.replace(/\{(\w+)}/g, (_, k) => item[k] ?? '')
+const recent = item => {
+  const published = new Date(item.published).getTime()
+  return published <= startedAt && startedAt - published <= 48 * 60 * 60 * 1000
+}
 
 const request = async (s) => {
   const res = await fetch(fill(s.url), {
@@ -27,18 +29,6 @@ const request = async (s) => {
     throw new Error(`HTTP ${res.status}`)
   return res.text()
 }
-
-const entry = (block, re) => strip(block.match(re)?.[1] ?? '')
-
-const parseRSS = (xml, limit) => [...xml.matchAll(/<(?:item|entry)[\s\S]*?<\/(?:item|entry)>/g)]
-  .slice(0, limit)
-  .map(([block]) => ({
-    title: entry(block, /<title[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/),
-    url: entry(block, /<link[^>]*href="([^"]+)"/) || entry(block, /<link>([\s\S]*?)<\/link>/),
-    summary: entry(block, /<(?:description|summary)[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\//).slice(0, 180),
-    published: entry(block, /<(?:pubDate|updated|published)>([\s\S]*?)</),
-  }))
-  .filter(i => i.title && i.url)
 
 const parseSource = (body, s) => {
   const limit = s.limit ?? 10
@@ -51,7 +41,7 @@ const parseSource = (body, s) => {
       title: strip(i[title] ?? ''),
       url: urlTemplate ? interpolate(urlTemplate, i) : i[url],
       summary: strip(i[summary] ?? '').slice(0, 180),
-      published: published ? i[published] : undefined,
+      published: s.timestampSeconds ? new Date(+i[published] * 1000).toISOString() : i[published],
     }))
   }
 
@@ -65,10 +55,18 @@ const parseSource = (body, s) => {
 
 const results = await Promise.all(sources.map(async (s) => {
   try {
-    return { ...s, items: parseSource(await request(s), s) }
+    const body = await request(s)
+    if (s.type === 'rss' && !/<(?:rss|feed)(?:\s|>)/.test(body))
+      throw new Error('返回内容不是 RSS/Atom')
+    const items = parseSource(body, s)
+    return {
+      ...s, status: items.length ? 'ok' : 'empty', items,
+      recent: items.filter(recent),
+      undated: items.filter(item => !Number.isFinite(new Date(item.published).getTime())),
+    }
   }
   catch (e) {
-    return { ...s, error: e.message, items: [] }
+    return { ...s, status: 'error', error: e.message, items: [], recent: [], undated: [] }
   }
 }))
 
@@ -79,16 +77,22 @@ const groups = results
 for (const [tag, list] of Object.entries(groups)) {
   console.log(`\n## ${tag}`)
   for (const s of list) {
-    console.log(`\n### ${s.name}（${s.items.length}）`)
-    for (const i of s.items)
+    console.log(`\n### ${s.name}（近 48 小时 ${s.recent.length} / 日期待核实 ${s.undated.length} / 源中 ${s.items.length}）`)
+    for (const i of s.recent)
       console.log(`- [${i.title}](${i.url})${i.published ? ` · ${i.published}` : ''}\n  ${i.summary}`)
+    for (const i of s.undated)
+      console.log(`- [日期待核实] [${i.title}](${i.url})\n  ${i.summary}`)
   }
 }
 
 const failed = results.filter(s => s.error)
-console.log(`\n## 抓取结果\n成功 ${results.length - failed.length} / 共 ${results.length}`)
+const empty = results.filter(s => s.status === 'empty')
+console.log(`\n## 内部采集日志（不进入简报）\n有条目 ${results.length - failed.length - empty.length} / 空源 ${empty.length} / 失败 ${failed.length} / 共 ${results.length}`)
+for (const s of empty)
+  console.log(`- ${s.name}：源中没有解析到条目`)
 for (const s of failed)
   console.log(`- ${s.name}：${s.error}`)
 
 await mkdir(new URL('.cache/', import.meta.url), { recursive: true })
-await writeFile(new URL(`.cache/fresh-${new Date().toISOString().slice(0, 10)}.json`, import.meta.url), JSON.stringify(results, null, 2))
+const date = new Date(startedAt).toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' })
+await writeFile(new URL(`.cache/fresh-${date}.json`, import.meta.url), JSON.stringify(results, null, 2))

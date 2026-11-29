@@ -1,0 +1,768 @@
+﻿序号,歌名,歌手,专辑,时长（秒）,QQ 音乐链接,音源状态,OSS 播放链接,待补字段,QQ 歌曲 ID
+1,也许在下雨天 (温柔版),杨瑜婷,也许在下雨天（温柔版）,211.0,https://y.qq.com/n/ryqq_v2/songDetail/709701179,未导入音源,,,709701179
+2,琵琶曲,浅影阿,琵琶曲,216.0,https://y.qq.com/n/ryqq_v2/songDetail/655361308,未导入音源,,,655361308
+3,答案,冒海飞 / 徐丽东,答案 (《嫌疑人X的献身》音乐剧OST),202.0,https://y.qq.com/n/ryqq_v2/songDetail/436741402,未导入音源,,,436741402
+4,像雾,徐秉龙,商业歌曲？,154.0,https://y.qq.com/n/ryqq_v2/songDetail/341950814,已有 OSS 音源,https://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/music/%E5%BE%90%E7%A7%89%E9%BE%99-%E5%83%8F%E9%9B%BE.m4a,,341950814
+5,秋风爱上落叶,赖湘文 / 焦七七,秋风爱上落叶,229.0,https://y.qq.com/n/ryqq_v2/songDetail/601171365,未导入音源,,,601171365
+6,风走之后,单循,风走之后,193.0,https://y.qq.com/n/ryqq_v2/songDetail/401837220,未导入音源,,,401837220
+7,格桑花 (等格桑花开),陳鴨梨Charlie,格桑花（等格桑花开）,176.0,https://y.qq.com/n/ryqq_v2/songDetail/604970502,未导入音源,,,604970502
+8,关键词,林俊杰,和自己对话 From M.E. To Myself,210.0,https://y.qq.com/n/ryqq_v2/songDetail/105393420,未导入音源,,,105393420
+9,千万次想象 (重逢版),张杰,千万次想象 (重逢版),245.0,https://y.qq.com/n/ryqq_v2/songDetail/609181481,未导入音源,,,609181481
+10,无见,排骨教主,无见,200.0,https://y.qq.com/n/ryqq_v2/songDetail/317031356,未导入音源,,,317031356
+11,风吹过漫漫人海里,山止川行 / 覆予,风吹过漫漫人海里,213.0,https://y.qq.com/n/ryqq_v2/songDetail/357879529,未导入音源,,,357879529
+12,惯犯,吴瑭,惯犯,207.0,https://y.qq.com/n/ryqq_v2/songDetail/368749325,未导入音源,,,368749325
+13,Please Don't Go,Joel Adams,Please Don't Go,210.0,https://y.qq.com/n/ryqq_v2/songDetail/105411845,未导入音源,,,105411845
+14,影子说 (女生版),白允y,影子说(女生版),259.0,https://y.qq.com/n/ryqq_v2/songDetail/665980597,未导入音源,,,665980597
+15,落款,袁小葳,落款,186.0,https://y.qq.com/n/ryqq_v2/songDetail/378459160,未导入音源,,,378459160
+16,他乡的月亮,莉莉子Lila,他乡的月亮,247.0,https://y.qq.com/n/ryqq_v2/songDetail/586274504,未导入音源,,,586274504
+17,背过手,薛之谦,渡 The Crossing,266.0,https://y.qq.com/n/ryqq_v2/songDetail/211968915,未导入音源,,,211968915
+18,风经过告诉我 (说你很想我),杨瑜婷 / 吴瑭,风经过告诉我,177.0,https://y.qq.com/n/ryqq_v2/songDetail/523559570,未导入音源,,,523559570
+19,不如不如,赵乃吉,不如不如,169.0,https://y.qq.com/n/ryqq_v2/songDetail/390240919,未导入音源,,,390240919
+20,借我,谢春花,借我,257.0,https://y.qq.com/n/ryqq_v2/songDetail/106992686,未导入音源,,,106992686
+21,梧桐,张德伊玲,梧桐,202.0,https://y.qq.com/n/ryqq_v2/songDetail/417127281,未导入音源,,,417127281
+22,失散人群的风 (合唱版),陈墨一（吖毛）,失散人群的风,202.0,https://y.qq.com/n/ryqq_v2/songDetail/491925491,未导入音源,,,491925491
+23,风与落叶缠绵,一只白羊,风与落叶缠绵,178.0,https://y.qq.com/n/ryqq_v2/songDetail/612838600,未导入音源,,,612838600
+24,雾与长风,阮妍霏,雾与长风,253.0,https://y.qq.com/n/ryqq_v2/songDetail/416381899,未导入音源,,,416381899
+25,青衣 (我为你唱一曲如游丝的气息),尘ah.,青衣 (氛围感),265.0,https://y.qq.com/n/ryqq_v2/songDetail/590466832,未导入音源,,,590466832
+26,茶花开了,王睿卓,茶花开了,270.0,https://y.qq.com/n/ryqq_v2/songDetail/546815722,未导入音源,,,546815722
+27,雅俗共赏,许嵩,雅俗共赏,249.0,https://y.qq.com/n/ryqq_v2/songDetail/278233006,未导入音源,,,278233006
+28,丁达尔效应,伊格赛听 / 傅梦彤,丁达尔效应,177.0,https://y.qq.com/n/ryqq_v2/songDetail/357882009,未导入音源,,,357882009
+29,你的海洋,张一宸 / 笑语,你的海洋,207.0,https://y.qq.com/n/ryqq_v2/songDetail/300963421,未导入音源,,,300963421
+30,星海倒映,金渔,星海倒映,206.0,https://y.qq.com/n/ryqq_v2/songDetail/402018603,未导入音源,,,402018603
+31,漏网之鱼,张德伊玲,漏网之鱼,199.0,https://y.qq.com/n/ryqq_v2/songDetail/402712373,未导入音源,,,402712373
+32,梦里朱砂,昆玉,梦里朱砂,213.0,https://y.qq.com/n/ryqq_v2/songDetail/446941290,未导入音源,,,446941290
+33,星河入你眸,尹昔眠,星河入你眸,183.0,https://y.qq.com/n/ryqq_v2/songDetail/467007871,未导入音源,,,467007871
+34,翻山越岭靠近你,陈子晴,翻山越岭靠近你,187.0,https://y.qq.com/n/ryqq_v2/songDetail/405707457,未导入音源,,,405707457
+35,零摄氏度月色,小蓝背心,零摄氏度月色,205.0,https://y.qq.com/n/ryqq_v2/songDetail/375163429,未导入音源,,,375163429
+36,空心人札记,Calia-林焰,空心人札记,179.0,https://y.qq.com/n/ryqq_v2/songDetail/598314759,未导入音源,,,598314759
+37,回音,余又,回音,213.0,https://y.qq.com/n/ryqq_v2/songDetail/386275515,未导入音源,,,386275515
+38,风吹起落叶,焦七七 / 赖湘文,风吹起落叶（风吹起落叶飞满天）,231.0,https://y.qq.com/n/ryqq_v2/songDetail/603715286,未导入音源,,,603715286
+39,荒漠,云汐,荒漠,228.0,https://y.qq.com/n/ryqq_v2/songDetail/356191699,未导入音源,,,356191699
+40,枯木与海,零柒零一,枯木与海,182.0,https://y.qq.com/n/ryqq_v2/songDetail/321165213,未导入音源,,,321165213
+41,可能,程响,可能,217.0,https://y.qq.com/n/ryqq_v2/songDetail/357531938,未导入音源,,,357531938
+42,安道尔的夜,程今,安道尔的夜,215.0,https://y.qq.com/n/ryqq_v2/songDetail/393743807,未导入音源,,,393743807
+43,银河与星斗,yihuik苡慧,银河与星斗,194.0,https://y.qq.com/n/ryqq_v2/songDetail/312363069,未导入音源,,,312363069
+44,Dancing With Your Ghost,Sasha Alex Sloan,Dancing With Your Ghost,197.0,https://y.qq.com/n/ryqq_v2/songDetail/233755375,未导入音源,,,233755375
+45,火烧梦龙寺 (故人陆续凋零),一只白羊,火烧梦龙寺 (故人陆续凋零),209.0,https://y.qq.com/n/ryqq_v2/songDetail/626717330,未导入音源,,,626717330
+46,时间沦陷,赖湘文,时间沦陷,186.0,https://y.qq.com/n/ryqq_v2/songDetail/291275521,未导入音源,,,291275521
+47,如果思念有生命,余火火,如果思念有生命,183.0,https://y.qq.com/n/ryqq_v2/songDetail/513568320,未导入音源,,,513568320
+48,Black Light,Klaas,Black Light,158.0,https://y.qq.com/n/ryqq_v2/songDetail/416495289,未导入音源,,,416495289
+49,给海的信,叶斯淳,给海的信,230.0,https://y.qq.com/n/ryqq_v2/songDetail/410674301,未导入音源,,,410674301
+50,生灯,辛雯,生灯,220.0,https://y.qq.com/n/ryqq_v2/songDetail/406241203,未导入音源,,,406241203
+51,等晴,一颗狼星,等晴,232.0,https://y.qq.com/n/ryqq_v2/songDetail/378732054,未导入音源,,,378732054
+52,作罢,陈亦洺 / 尚辰 / 朝歌夜弦,作罢,228.0,https://y.qq.com/n/ryqq_v2/songDetail/396262835,未导入音源,,,396262835
+53,Fractures,ILLENIUM / Nevve,Fractures,245.0,https://y.qq.com/n/ryqq_v2/songDetail/219967787,未导入音源,,,219967787
+54,而已,Zkaaai,而已,247.0,https://y.qq.com/n/ryqq_v2/songDetail/328189751,未导入音源,,,328189751
+55,借过一下,周深,借过一下,293.0,https://y.qq.com/n/ryqq_v2/songDetail/489462085,未导入音源,,,489462085
+56,万骨催沙,檀健次,很想很想你 影视剧原声带,283.0,https://y.qq.com/n/ryqq_v2/songDetail/453656913,未导入音源,,,453656913
+57,就这样爱着你,粥粥 / 粥粥和小伙,就这样爱着你,228.0,https://y.qq.com/n/ryqq_v2/songDetail/280839733,未导入音源,,,280839733
+58,标题,赵景旭（Winky诗）,标题,335.0,https://y.qq.com/n/ryqq_v2/songDetail/245236762,未导入音源,,,245236762
+59,这样的生活 (Live),陈楚生,天赐的声音第五季 第2期,257.0,https://y.qq.com/n/ryqq_v2/songDetail/487354858,未导入音源,,,487354858
+60,默念,以安,默念,126.0,https://y.qq.com/n/ryqq_v2/songDetail/591800728,未导入音源,,,591800728
+61,labour (Explicit),Paris Paloma,labour (Explicit),237.0,https://y.qq.com/n/ryqq_v2/songDetail/398465298,未导入音源,,,398465298
+62,追晚风的人 (live合唱版),徐薇,追晚风的人(Live合唱版),298.0,https://y.qq.com/n/ryqq_v2/songDetail/427626463,未导入音源,,,427626463
+63,深海幻境,Joysaaaa,孤独的人请听,192.0,https://y.qq.com/n/ryqq_v2/songDetail/378602852,未导入音源,,,378602852
+64,忽远忽近,王唯一,忽远忽近,206.0,https://y.qq.com/n/ryqq_v2/songDetail/410667692,未导入音源,,,410667692
+65,请不要带我走,少年霜,请不要带我走。,128.0,https://y.qq.com/n/ryqq_v2/songDetail/597389129,未导入音源,,,597389129
+66,天亮以前说再见,何野,天亮以前说再见,240.0,https://y.qq.com/n/ryqq_v2/songDetail/218659640,未导入音源,,,218659640
+67,月落乌啼,en (王翊恩),月落乌啼,249.0,https://y.qq.com/n/ryqq_v2/songDetail/415981547,未导入音源,,,415981547
+68,冬眠,司南,冬眠,269.0,https://y.qq.com/n/ryqq_v2/songDetail/243750328,未导入音源,,,243750328
+69,怎叹 (合唱版),郑鱼,怎叹（合唱版）,239.0,https://y.qq.com/n/ryqq_v2/songDetail/484440056,未导入音源,,,484440056
+70,笑纳 (DJ沈念版),花僮,笑纳,296.0,https://y.qq.com/n/ryqq_v2/songDetail/275534914,未导入音源,,,275534914
+71,踏雪至山巅,一只白羊 / 刘家奇阿,踏雪至山巅,210.0,https://y.qq.com/n/ryqq_v2/songDetail/575039946,未导入音源,,,575039946
+72,何为高山,张小葵,何为高山,181.0,https://y.qq.com/n/ryqq_v2/songDetail/452519307,未导入音源,,,452519307
+73,褪黑素 (我好像得了什么病),梵高Oiez,褪黑素 (我好像得了什么病),278.0,https://y.qq.com/n/ryqq_v2/songDetail/597017499,未导入音源,,,597017499
+74,时光啊,夏城南,时光啊,201.0,https://y.qq.com/n/ryqq_v2/songDetail/405505240,未导入音源,,,405505240
+75,仲夏即事,糯米Nomi / Babystop_山竹,仲夏即事,276.0,https://y.qq.com/n/ryqq_v2/songDetail/327300762,未导入音源,,,327300762
+76,江南烟雨深落不到你的城,卡迪哥,江南烟雨深落不到你的城,224.0,https://y.qq.com/n/ryqq_v2/songDetail/492223864,未导入音源,,,492223864
+77,罗马假期,胡彦斌,失业情歌,222.0,https://y.qq.com/n/ryqq_v2/songDetail/646146,未导入音源,,,646146
+78,时间雨《叶罗丽时间雨》主题曲,段林希,动漫《叶罗丽时间雨》主题曲,235.0,https://y.qq.com/n/ryqq_v2/songDetail/498197691,未导入音源,,,498197691
+79,不悔少年,高进,不悔少年,244.0,https://y.qq.com/n/ryqq_v2/songDetail/293300592,未导入音源,,,293300592
+80,不再孤单,刘至佳,不再孤单,265.0,https://y.qq.com/n/ryqq_v2/songDetail/293677790,未导入音源,,,293677790
+81,自娱自乐 (I'm ok|英文版),卡捷琳娜（Katya）,自娱自乐 (I'm ok)英文版,223.0,https://y.qq.com/n/ryqq_v2/songDetail/327333716,未导入音源,,,327333716
+82,深海光隙,高源,深海光隙,198.0,https://y.qq.com/n/ryqq_v2/songDetail/371376080,未导入音源,,,371376080
+83,租购,薛之谦,守村人,270.0,https://y.qq.com/n/ryqq_v2/songDetail/545772161,未导入音源,,,545772161
+84,孤岛,胜屿,孤岛,222.0,https://y.qq.com/n/ryqq_v2/songDetail/266658638,未导入音源,,,266658638
+85,羽翼,三叔说,羽翼,195.0,https://y.qq.com/n/ryqq_v2/songDetail/346200199,未导入音源,,,346200199
+86,鲸,希林娜依高,0.25,183.0,https://y.qq.com/n/ryqq_v2/songDetail/402189272,未导入音源,,,402189272
+87,浪漫主义诗人,枯木逢春,人间八万里,309.0,https://y.qq.com/n/ryqq_v2/songDetail/413799550,未导入音源,,,413799550
+88,汝南,乔佳旭,汝南,254.0,https://y.qq.com/n/ryqq_v2/songDetail/256804104,未导入音源,,,256804104
+89,人来人往,王天戈,人来人往,223.0,https://y.qq.com/n/ryqq_v2/songDetail/395595718,未导入音源,,,395595718
+90,落差,王忻辰,落差,224.0,https://y.qq.com/n/ryqq_v2/songDetail/288406560,未导入音源,,,288406560
+91,回头看，走了很远的路 (合唱版),小何,回头看，走了很远的路,221.0,https://y.qq.com/n/ryqq_v2/songDetail/488004844,未导入音源,,,488004844
+92,收敛,小乐哥（王唯乐）,收敛,218.0,https://y.qq.com/n/ryqq_v2/songDetail/267708417,未导入音源,,,267708417
+93,野火,戾格,野火,232.0,https://y.qq.com/n/ryqq_v2/songDetail/375171515,未导入音源,,,375171515
+94,执迷不悟,铁脑袋mp3（毕聪）,执迷不悟,198.0,https://y.qq.com/n/ryqq_v2/songDetail/270650780,未导入音源,,,270650780
+95,月球引动潮汐,也可 / 庄淇玟29,月球引动潮汐,207.0,https://y.qq.com/n/ryqq_v2/songDetail/368883503,未导入音源,,,368883503
+96,少年和月光,解语花,少年和月光,226.0,https://y.qq.com/n/ryqq_v2/songDetail/428704108,未导入音源,,,428704108
+97,失忆,毒药,失忆,198.0,https://y.qq.com/n/ryqq_v2/songDetail/543976776,未导入音源,,,543976776
+98,去远方,李雨婷,去远方,230.0,https://y.qq.com/n/ryqq_v2/songDetail/580933837,未导入音源,,,580933837
+99,时空缝隙,王忻辰,时空缝隙,185.0,https://y.qq.com/n/ryqq_v2/songDetail/478223973,未导入音源,,,478223973
+100,他乡的月亮,熙月月,他乡的月亮,219.0,https://y.qq.com/n/ryqq_v2/songDetail/379940121,未导入音源,,,379940121
+101,北京东路的日子,华语群星,,279.0,https://y.qq.com/n/ryqq_v2/songDetail/1152996,未导入音源,,专辑,1152996
+102,还是分开,韩梦哲,还是分开,240.0,https://y.qq.com/n/ryqq_v2/songDetail/551964673,未导入音源,,,551964673
+103,等风吹 (吉他版),不是花火呀 / 小田音乐社,等风吹,208.0,https://y.qq.com/n/ryqq_v2/songDetail/305365598,未导入音源,,,305365598
+104,晚夜微雨问海棠,梦千寻,热门歌曲合辑5,284.0,https://y.qq.com/n/ryqq_v2/songDetail/555409111,未导入音源,,,555409111
+105,可能,李怡然同学,可能,217.0,https://y.qq.com/n/ryqq_v2/songDetail/339247202,未导入音源,,,339247202
+106,我和你，像一首唱不完的歌,粥粥和小伙,《粥粥和小伙》同名专辑,208.0,https://y.qq.com/n/ryqq_v2/songDetail/498778583,未导入音源,,,498778583
+107,东极岛,粥粥和小伙,《粥粥和小伙》同名专辑,208.0,https://y.qq.com/n/ryqq_v2/songDetail/422723304,未导入音源,,,422723304
+108,如果山顶能够拉近我和你的距离,粥粥和小伙,如果山顶能够拉近我和你的距离,212.0,https://y.qq.com/n/ryqq_v2/songDetail/579613292,未导入音源,,,579613292
+109,鲸与海的秘密,陆三三 / 彼岸屿声,鲸与海的秘密,232.0,https://y.qq.com/n/ryqq_v2/songDetail/333912914,未导入音源,,,333912914
+110,尘埃的花,就是南方凯,尘埃的花,230.0,https://y.qq.com/n/ryqq_v2/songDetail/410535874,未导入音源,,,410535874
+111,想象,刘宇宁,想象,273.0,https://y.qq.com/n/ryqq_v2/songDetail/217251432,未导入音源,,,217251432
+112,孤影,简弘亦,孤影,198.0,https://y.qq.com/n/ryqq_v2/songDetail/357651165,未导入音源,,,357651165
+113,惊鹊【诸葛亮】,蛋哥 / 袖姬,三国雄才转,216.0,https://y.qq.com/n/ryqq_v2/songDetail/412818952,未导入音源,,,412818952
+114,狼人游戏,小田音乐社 / 戾格 / 懒懒不平凡,狼人游戏,191.0,https://y.qq.com/n/ryqq_v2/songDetail/320427332,未导入音源,,,320427332
+115,一程山路,毛不易,小王,215.0,https://y.qq.com/n/ryqq_v2/songDetail/251875009,未导入音源,,,251875009
+116,茫,李润祺,茫,227.0,https://y.qq.com/n/ryqq_v2/songDetail/286871405,未导入音源,,,286871405
+117,不被认可的花,糯米Nomi,不被认可的花,182.0,https://y.qq.com/n/ryqq_v2/songDetail/501640628,未导入音源,,,501640628
+118,此生不换,青鸟飞鱼,一匹 (宠物再生版),267.0,https://y.qq.com/n/ryqq_v2/songDetail/105456936,未导入音源,,,105456936
+119,混沌世界,蓝心羽,混沌世界,216.0,https://y.qq.com/n/ryqq_v2/songDetail/321780197,未导入音源,,,321780197
+120,花雨落,Xun,花雨落,240.0,https://y.qq.com/n/ryqq_v2/songDetail/203240509,未导入音源,,,203240509
+121,朝暮里,李梦尹,朝暮里,199.0,https://y.qq.com/n/ryqq_v2/songDetail/303800721,未导入音源,,,303800721
+122,风经过 雪飘落,余火火 / 哈口HaKo,风经过 雪飘落,200.0,https://y.qq.com/n/ryqq_v2/songDetail/545418600,未导入音源,,,545418600
+123,逆光者,徐剑秋 / 范诗琪,逆光者,213.0,https://y.qq.com/n/ryqq_v2/songDetail/421328569,未导入音源,,,421328569
+124,BINGBIAN病变,Cubi / Fi9,BINGBIAN病变,242.0,https://y.qq.com/n/ryqq_v2/songDetail/203778524,未导入音源,,,203778524
+125,落日星空,赵希予,落日星空,201.0,https://y.qq.com/n/ryqq_v2/songDetail/350329403,未导入音源,,,350329403
+126,偷听对白,Joysaaaa,偷听对白,236.0,https://y.qq.com/n/ryqq_v2/songDetail/323068786,未导入音源,,,323068786
+127,游山恋,海伦,游山恋,223.0,https://y.qq.com/n/ryqq_v2/songDetail/267519568,未导入音源,,,267519568
+128,别叫我达芬奇 (Punk Version),Ghost (王琳凯),别叫我达芬奇 (Punk Version),204.0,https://y.qq.com/n/ryqq_v2/songDetail/309082881,未导入音源,,,309082881
+129,Rumors,Jake Miller,Biggest Tracks of the Year (2020 Hits) [Explicit],186.0,https://y.qq.com/n/ryqq_v2/songDetail/288291093,未导入音源,,,288291093
+130,风经过，唱离合,张宇佳 / 散人TR,风经过，唱离合,177.0,https://y.qq.com/n/ryqq_v2/songDetail/527553617,未导入音源,,,527553617
+131,目及皆是你 (心跳版),小蓝背心,目及皆是你,175.0,https://y.qq.com/n/ryqq_v2/songDetail/316903817,未导入音源,,,316903817
+132,Attention (Roman Müller Edit),Roman Müller,Attention (Roman Müller Edit),198.0,https://y.qq.com/n/ryqq_v2/songDetail/202218084,未导入音源,,,202218084
+133,这不是我想要的长大,礼昂Leon,这不是我想要的长大,189.0,https://y.qq.com/n/ryqq_v2/songDetail/555367079,未导入音源,,,555367079
+134,Boom Clap,Charli xcx,Breaking Up (Explicit),169.0,https://y.qq.com/n/ryqq_v2/songDetail/9071012,未导入音源,,,9071012
+135,只为你着迷,吕口口,只为你着迷,240.0,https://y.qq.com/n/ryqq_v2/songDetail/566259099,未导入音源,,,566259099
+136,暮色回响,张韶涵,暮色回响,181.0,https://y.qq.com/n/ryqq_v2/songDetail/498219796,未导入音源,,,498219796
+137,世界真疯狂,小蓝背心,世界真疯狂,169.0,https://y.qq.com/n/ryqq_v2/songDetail/492826436,未导入音源,,,492826436
+138,山海入梦来,邹秋实,山海入梦来,195.0,https://y.qq.com/n/ryqq_v2/songDetail/320539478,未导入音源,,,320539478
+139,笑柄 (cici_版),cici_,笑柄,191.0,https://y.qq.com/n/ryqq_v2/songDetail/432530309,未导入音源,,,432530309
+140,别错过 (电子版),戴羽彤,别错过 (电子版),151.0,https://y.qq.com/n/ryqq_v2/songDetail/319616060,未导入音源,,,319616060
+141,唯一,G.E.M.邓紫棋,T.I.M.E.,253.0,https://y.qq.com/n/ryqq_v2/songDetail/438910555,未导入音源,,,438910555
+142,不服 (Live),汪苏泷,我是唱作人 第3期,219.0,https://y.qq.com/n/ryqq_v2/songDetail/231740472,未导入音源,,,231740472
+143,不觉秋色浅,以冬,不觉秋色浅,192.0,https://y.qq.com/n/ryqq_v2/songDetail/294269959,未导入音源,,,294269959
+144,听悲伤的情歌,苏星婕,听悲伤的情歌,198.0,https://y.qq.com/n/ryqq_v2/songDetail/411495050,未导入音源,,,411495050
+145,历历万乡,陈粒,如也,212.0,https://y.qq.com/n/ryqq_v2/songDetail/102068223,未导入音源,,,102068223
+146,格陵兰海,朱兴东,格陵兰海,233.0,https://y.qq.com/n/ryqq_v2/songDetail/349253533,未导入音源,,,349253533
+147,Little Bit Better,Caleb Hearn / ROSIE,Little Bit Better,227.0,https://y.qq.com/n/ryqq_v2/songDetail/467835247,未导入音源,,,467835247
+148,春涧,浅影阿,春涧,210.0,https://y.qq.com/n/ryqq_v2/songDetail/333624422,未导入音源,,,333624422
+149,花雨落,任然,花雨落,212.0,https://y.qq.com/n/ryqq_v2/songDetail/231670616,未导入音源,,,231670616
+150,Scars To Your Beautiful,Alessia Cara,Know-It-All (Deluxe),230.0,https://y.qq.com/n/ryqq_v2/songDetail/105682034,未导入音源,,,105682034
+151,Demons,Imagine Dragons,Continued Silence,175.0,https://y.qq.com/n/ryqq_v2/songDetail/1149425,未导入音源,,,1149425
+152,跳楼机,LBI利比（时柏尘）,跳楼机,201.0,https://y.qq.com/n/ryqq_v2/songDetail/542574330,未导入音源,,,542574330
+153,君,夏了个天呐,君,184.0,https://y.qq.com/n/ryqq_v2/songDetail/291176828,未导入音源,,,291176828
+154,光,刘惜君,当我身边空无一人,206.0,https://y.qq.com/n/ryqq_v2/songDetail/104928731,未导入音源,,,104928731
+155,无人诗,以冬,无人诗,252.0,https://y.qq.com/n/ryqq_v2/songDetail/320929289,未导入音源,,,320929289
+156,看得最远的地方,毛不易,月光、背影与海,252.0,https://y.qq.com/n/ryqq_v2/songDetail/358869776,未导入音源,,,358869776
+157,玫瑰不在乎,七元,玫瑰不在乎,175.0,https://y.qq.com/n/ryqq_v2/songDetail/379962333,未导入音源,,,379962333
+158,望星空,汪苏泷,理想照耀中国 影视原声大碟,252.0,https://y.qq.com/n/ryqq_v2/songDetail/315830353,未导入音源,,,315830353
+159,放晴,鱼儿七 / 王贰涛,放晴,224.0,https://y.qq.com/n/ryqq_v2/songDetail/389380641,未导入音源,,,389380641
+160,这条小鱼在乎 (I'm a little fish),王OK / 洪佩瑜,不完全自救手册,271.0,https://y.qq.com/n/ryqq_v2/songDetail/485954361,未导入音源,,,485954361
+161,黑暗里,玥夏,黑暗里,207.0,https://y.qq.com/n/ryqq_v2/songDetail/382952070,未导入音源,,,382952070
+162,匿于人海,张德伊玲,匿于人海,215.0,https://y.qq.com/n/ryqq_v2/songDetail/486325890,未导入音源,,,486325890
+163,再见我的女孩,烟(许佳豪),再见我的女孩,199.0,https://y.qq.com/n/ryqq_v2/songDetail/380267194,未导入音源,,,380267194
+164,玫瑰无称谓,彭清,玫瑰无称谓,205.0,https://y.qq.com/n/ryqq_v2/songDetail/477085392,未导入音源,,,477085392
+165,生分,川青,生分,199.0,https://y.qq.com/n/ryqq_v2/songDetail/339002379,未导入音源,,,339002379
+166,借过一下,周深,庆余年第二季 影视原声带,293.0,https://y.qq.com/n/ryqq_v2/songDetail/492573541,未导入音源,,,492573541
+167,Cheap Thrills,Sia,Cheap Thrills,211.0,https://y.qq.com/n/ryqq_v2/songDetail/105389011,未导入音源,,,105389011
+168,是否,程响,是否,221.0,https://y.qq.com/n/ryqq_v2/songDetail/374229667,未导入音源,,,374229667
+169,与天齐,倪浩毅,与天齐,146.0,https://y.qq.com/n/ryqq_v2/songDetail/384614742,未导入音源,,,384614742
+170,我以渺小爱你,周深,我以渺小爱你,283.0,https://y.qq.com/n/ryqq_v2/songDetail/449462687,未导入音源,,,449462687
+171,倒流时间,G.E.M.邓紫棋,倒流时间,188.0,https://y.qq.com/n/ryqq_v2/songDetail/337072495,未导入音源,,,337072495
+172,不蓝海域,泽典 / 王贺Ares,不蓝海域,195.0,https://y.qq.com/n/ryqq_v2/songDetail/346489717,未导入音源,,,346489717
+173,When the Summer Ends (Acoustic),Savoir Adore,Full Bloom (Acoustic),207.0,https://y.qq.com/n/ryqq_v2/songDetail/234282870,未导入音源,,,234282870
+174,一壶莲花醉,胡夏,一壶莲花醉,240.0,https://y.qq.com/n/ryqq_v2/songDetail/477823525,未导入音源,,,477823525
+175,紧急出口,金渔,紧急出口,169.0,https://y.qq.com/n/ryqq_v2/songDetail/421102021,未导入音源,,,421102021
+176,颠倒之间,巫和雯（Ninety7）,颠倒之间,258.0,https://y.qq.com/n/ryqq_v2/songDetail/439723751,未导入音源,,,439723751
+177,是谁,张馨月,是谁,188.0,https://y.qq.com/n/ryqq_v2/songDetail/410813948,未导入音源,,,410813948
+178,世界不会崩坏,玥夏,世界不会崩坏,207.0,https://y.qq.com/n/ryqq_v2/songDetail/398370867,未导入音源,,,398370867
+179,落日亲吻银光海,皮卡丘多多尹子桐,落日亲吻银光海,142.0,https://y.qq.com/n/ryqq_v2/songDetail/399563520,未导入音源,,,399563520
+180,一盏归愿,漆柚 / 椒椒JMJ,一盏归愿,139.0,https://y.qq.com/n/ryqq_v2/songDetail/436609936,未导入音源,,,436609936
+181,笼,张碧晨,笼,280.0,https://y.qq.com/n/ryqq_v2/songDetail/417199009,未导入音源,,,417199009
+182,与世界重新相爱,戴羽彤,与世界重新相爱,213.0,https://y.qq.com/n/ryqq_v2/songDetail/402600321,未导入音源,,,402600321
+183,潮汐(Natural),IN-K / 安苏羽 / 傅梦彤,潮汐(Natural),168.0,https://y.qq.com/n/ryqq_v2/songDetail/274975421,未导入音源,,,274975421
+184,云裳羽衣曲,周深,云裳羽衣曲,296.0,https://y.qq.com/n/ryqq_v2/songDetail/214188340,未导入音源,,,214188340
+185,Dream It Possible,Delacey,Dream It Possible,204.0,https://y.qq.com/n/ryqq_v2/songDetail/104111402,未导入音源,,,104111402
+186,心迹,姚六一 / 刘凤瑶,心迹,255.0,https://y.qq.com/n/ryqq_v2/songDetail/370153289,未导入音源,,,370153289
+187,镇魂,小田音乐社 / 灼夭,镇魂,240.0,https://y.qq.com/n/ryqq_v2/songDetail/274497163,未导入音源,,,274497163
+188,我爱你不问归期,白小白,我爱你不问归期,254.0,https://y.qq.com/n/ryqq_v2/songDetail/258222697,未导入音源,,,258222697
+189,惊鸿醉,指尖笑,惊鸿醉,176.0,https://y.qq.com/n/ryqq_v2/songDetail/390934913,未导入音源,,,390934913
+190,Higher,R.E.D,Higher,184.0,https://y.qq.com/n/ryqq_v2/songDetail/553344573,未导入音源,,,553344573
+191,Higher,Erik Grönwall,Higher,216.0,https://y.qq.com/n/ryqq_v2/songDetail/1331218,未导入音源,,,1331218
+192,There For You,Martin Garrix / Troye Sivan,There For You,221.0,https://y.qq.com/n/ryqq_v2/songDetail/202440947,未导入音源,,,202440947
+193,热恋冰淇淋,yihuik苡慧,热恋冰淇淋,129.0,https://y.qq.com/n/ryqq_v2/songDetail/318381242,未导入音源,,,318381242
+194,做你的信徒,张德伊玲,做你的信徒,202.0,https://y.qq.com/n/ryqq_v2/songDetail/386529241,未导入音源,,,386529241
+195,病态,薛之谦,尘,279.0,https://y.qq.com/n/ryqq_v2/songDetail/233704414,未导入音源,,,233704414
+196,吟,刘美麟,吟,270.0,https://y.qq.com/n/ryqq_v2/songDetail/370706383,未导入音源,,,370706383
+197,神魂颠倒,邓典,神魂颠倒,168.0,https://y.qq.com/n/ryqq_v2/songDetail/333286322,未导入音源,,,333286322
+198,空空,王加一 / 陈婧霏,空空,185.0,https://y.qq.com/n/ryqq_v2/songDetail/373816222,未导入音源,,,373816222
+199,等不到的等待,檀健次,长相思 影视原声带,259.0,https://y.qq.com/n/ryqq_v2/songDetail/427805843,未导入音源,,,427805843
+200,有我,周深,有我,243.0,https://y.qq.com/n/ryqq_v2/songDetail/353729673,未导入音源,,,353729673
+201,心如止水,Ice Paper,成语接龙,185.0,https://y.qq.com/n/ryqq_v2/songDetail/231571087,未导入音源,,,231571087
+202,Famous,Ivy Adara / Jon Hume / Lindsey Raymond Jackson / Jean Sebastian,Famous,223.0,https://y.qq.com/n/ryqq_v2/songDetail/212066907,未导入音源,,,212066907
+203,炽心,希林娜依高,与凤行 电视剧原声带,215.0,https://y.qq.com/n/ryqq_v2/songDetail/476897073,未导入音源,,,476897073
+204,晚风作酒,L（桃籽） / 周林枫 / 三楠,晚风作酒,166.0,https://y.qq.com/n/ryqq_v2/songDetail/354582919,未导入音源,,,354582919
+205,深陷,金渔,自游,214.0,https://y.qq.com/n/ryqq_v2/songDetail/357657458,未导入音源,,,357657458
+206,风催雨,灼夭,风催雨,178.0,https://y.qq.com/n/ryqq_v2/songDetail/339568743,未导入音源,,,339568743
+207,鲸语,刘至佳,鲸语,199.0,https://y.qq.com/n/ryqq_v2/songDetail/338997832,未导入音源,,,338997832
+208,志铭,犬儒乐队,犬儒,306.0,https://y.qq.com/n/ryqq_v2/songDetail/393171907,未导入音源,,,393171907
+209,循梦,余又,循梦,219.0,https://y.qq.com/n/ryqq_v2/songDetail/412105442,未导入音源,,,412105442
+210,青印,张德伊玲,青印,191.0,https://y.qq.com/n/ryqq_v2/songDetail/359276310,未导入音源,,,359276310
+211,偏向,陈子晴,偏向,186.0,https://y.qq.com/n/ryqq_v2/songDetail/297384084,未导入音源,,,297384084
+212,Try,Colbie Caillat,Gypsy Heart Side A,224.0,https://y.qq.com/n/ryqq_v2/songDetail/6379886,未导入音源,,,6379886
+213,赐我,一只白羊,赐我,155.0,https://y.qq.com/n/ryqq_v2/songDetail/381363830,未导入音源,,,381363830
+214,谪居,浅影阿 / 汐音社,谪居,190.0,https://y.qq.com/n/ryqq_v2/songDetail/356187266,未导入音源,,,356187266
+215,借月,王天阳,借月,276.0,https://y.qq.com/n/ryqq_v2/songDetail/296934096,未导入音源,,,296934096
+216,堕,Zyboy忠宇,堕,183.0,https://y.qq.com/n/ryqq_v2/songDetail/356448017,未导入音源,,,356448017
+217,这一生关于你的风景,枯木逢春,这一生关于你的风景,261.0,https://y.qq.com/n/ryqq_v2/songDetail/230797506,未导入音源,,,230797506
+218,尘埃,林小珂,尘埃,283.0,https://y.qq.com/n/ryqq_v2/songDetail/272674335,未导入音源,,,272674335
+219,空空如也,胡66,空空如也,211.0,https://y.qq.com/n/ryqq_v2/songDetail/212437019,未导入音源,,,212437019
+220,触不可及,周深,触不可及,207.0,https://y.qq.com/n/ryqq_v2/songDetail/245327796,未导入音源,,,245327796
+221,时光生出繁花,唐语霏,时光生出繁花,261.0,https://y.qq.com/n/ryqq_v2/songDetail/492813835,未导入音源,,,492813835
+222,光的翅膀,程今,光的翅膀,260.0,https://y.qq.com/n/ryqq_v2/songDetail/411041362,未导入音源,,,411041362
+223,呓语 (Live),毛不易,我是唱作人 第4期,295.0,https://y.qq.com/n/ryqq_v2/songDetail/231911712,未导入音源,,,231911712
+224,行走的鱼,徐佳莹,联名,245.0,https://y.qq.com/n/ryqq_v2/songDetail/375285504,未导入音源,,,375285504
+225,我从崖边跌落,谢春花,算云烟,229.0,https://y.qq.com/n/ryqq_v2/songDetail/108103654,未导入音源,,,108103654
+226,平行恋人 (女版),刘至佳,平行恋人,215.0,https://y.qq.com/n/ryqq_v2/songDetail/278364095,未导入音源,,,278364095
+227,海与天,余又,海与天,242.0,https://y.qq.com/n/ryqq_v2/songDetail/378403177,未导入音源,,,378403177
+228,Escaping Gravity,TheFatRat / Cecilia Gault,Escaping Gravity,205.0,https://y.qq.com/n/ryqq_v2/songDetail/420382889,未导入音源,,,420382889
+229,两相欢,音阙诗听 / 昆玉,诗,225.0,https://y.qq.com/n/ryqq_v2/songDetail/292036986,未导入音源,,,292036986
+230,All My Life,Wild,All My Life,244.0,https://y.qq.com/n/ryqq_v2/songDetail/202780480,未导入音源,,,202780480
+231,Pretty Girl (Cheat Codes X CADE Remix),Maggie Lindemann / Cheat Codes / CADE,Pretty Girl (Cheat Codes X CADE Remix),193.0,https://y.qq.com/n/ryqq_v2/songDetail/202048019,未导入音源,,,202048019
+232,热恋情节,吴子健REmi / kiya,热恋情节,198.0,https://y.qq.com/n/ryqq_v2/songDetail/371715523,未导入音源,,,371715523
+233,Make You Mine,Tyron Hapi / Jordie Ireland / Cassadee Pope,Make You Mine,165.0,https://y.qq.com/n/ryqq_v2/songDetail/349492676,未导入音源,,,349492676
+234,白鸽,你的上好佳,白鸽,208.0,https://y.qq.com/n/ryqq_v2/songDetail/306961926,未导入音源,,,306961926
+235,孤独颂歌,陈文非,孤独颂歌,188.0,https://y.qq.com/n/ryqq_v2/songDetail/340479714,未导入音源,,,340479714
+236,等归人,祥嘞嘞,等归人,203.0,https://y.qq.com/n/ryqq_v2/songDetail/403080656,未导入音源,,,403080656
+237,江南烟雨色,杨树人,江南烟雨色,231.0,https://y.qq.com/n/ryqq_v2/songDetail/395316359,未导入音源,,,395316359
+238,野人,孟维来,野人,197.0,https://y.qq.com/n/ryqq_v2/songDetail/498172070,未导入音源,,,498172070
+239,Komorebi (叶隙间洒落的阳光),m-taku,SOUND NOVEL,212.0,https://y.qq.com/n/ryqq_v2/songDetail/105564586,未导入音源,,,105564586
+240,无人区玫瑰,一颗狼星,无人区玫瑰,240.0,https://y.qq.com/n/ryqq_v2/songDetail/393932347,未导入音源,,,393932347
+241,Nevada,Vicetone / Cozi Zuehlsdorff,Nevada,208.0,https://y.qq.com/n/ryqq_v2/songDetail/107535812,未导入音源,,,107535812
+242,海藏,周深,海藏,296.0,https://y.qq.com/n/ryqq_v2/songDetail/243510625,未导入音源,,,243510625
+243,Light That Fire,Oh The Larceny,Oh the Larceny,139.0,https://y.qq.com/n/ryqq_v2/songDetail/217711906,未导入音源,,,217711906
+244,带我去很远地方,黄霄雲,带我去很远地方,249.0,https://y.qq.com/n/ryqq_v2/songDetail/319352928,未导入音源,,,319352928
+245,Here With You,Asher Monroe,Here With You,225.0,https://y.qq.com/n/ryqq_v2/songDetail/241395043,未导入音源,,,241395043
+246,风过谢桃花,司南 / 国风新语 / 汐音社,风过谢桃花,194.0,https://y.qq.com/n/ryqq_v2/songDetail/304219356,未导入音源,,,304219356
+247,告白气球,周杰伦,周杰伦的床边故事,215.0,https://y.qq.com/n/ryqq_v2/songDetail/107192078,未导入音源,,,107192078
+248,三寸月光,邹秋实,三寸月光,209.0,https://y.qq.com/n/ryqq_v2/songDetail/347429861,未导入音源,,,347429861
+249,耗尽,薛之谦 / 郭聪明,天外来物,259.0,https://y.qq.com/n/ryqq_v2/songDetail/286223746,未导入音源,,,286223746
+250,唯我•念,希林娜依高,唯我•念,233.0,https://y.qq.com/n/ryqq_v2/songDetail/367897865,未导入音源,,,367897865
+251,Fire,Gavin DeGraw,Fire,228.0,https://y.qq.com/n/ryqq_v2/songDetail/7155491,未导入音源,,,7155491
+252,East of Eden,Zella Day,Zella Day,185.0,https://y.qq.com/n/ryqq_v2/songDetail/9059395,未导入音源,,,9059395
+253,不要忘记我爱你,张碧晨,不要忘记我爱你,225.0,https://y.qq.com/n/ryqq_v2/songDetail/293567226,未导入音源,,,293567226
+254,白日梦幻想,三叔说,白日梦幻想,231.0,https://y.qq.com/n/ryqq_v2/songDetail/386284227,未导入音源,,,386284227
+255,All For Love,Tungevaag / Raaban / Richard Smitt,All For Love,180.0,https://y.qq.com/n/ryqq_v2/songDetail/213398739,未导入音源,,,213398739
+256,落日与晚风,IN-K / 王忻辰 / 苏星婕,落日与晚风,175.0,https://y.qq.com/n/ryqq_v2/songDetail/315812068,未导入音源,,,315812068
+257,Walk Thru Fire,Meron Ryan / Vicetone,Monstercat Instinct Vol. 2,194.0,https://y.qq.com/n/ryqq_v2/songDetail/226803931,未导入音源,,,226803931
+258,你的名字,商潮,陌生人,188.0,https://y.qq.com/n/ryqq_v2/songDetail/370393818,未导入音源,,,370393818
+259,Cheap Thrills,Sia,This Is Acting,211.0,https://y.qq.com/n/ryqq_v2/songDetail/105389018,未导入音源,,,105389018
+260,Take Me Hand,DAISHI DANCE (ダイシ・ダンス) / Cécile Corbel,WONDER Tourism,259.0,https://y.qq.com/n/ryqq_v2/songDetail/101794245,未导入音源,,,101794245
+261,动物世界,薛之谦,渡 The Crossing,230.0,https://y.qq.com/n/ryqq_v2/songDetail/201452010,未导入音源,,,201452010
+262,阿嬷,周林枫,阿嬷,198.0,https://y.qq.com/n/ryqq_v2/songDetail/488748701,未导入音源,,,488748701
+263,念,薛之谦,守村人,308.0,https://y.qq.com/n/ryqq_v2/songDetail/422072002,未导入音源,,,422072002
+264,All Falls Down,Wild Cards,All Falls Down (Wild Cards Remix),183.0,https://y.qq.com/n/ryqq_v2/songDetail/213729717,未导入音源,,,213729717
+265,What Doesn't Kill You (Stronger),Kelly Clarkson,Auto Sound - Disco Club,220.0,https://y.qq.com/n/ryqq_v2/songDetail/236617873,未导入音源,,,236617873
+266,斗兽场,尹昔眠,,203.0,https://y.qq.com/n/ryqq_v2/songDetail/462964880,未导入音源,,专辑,462964880
+267,多远都要在一起,G.E.M.邓紫棋,新的心跳,217.0,https://y.qq.com/n/ryqq_v2/songDetail/102174489,未导入音源,,,102174489
+268,人间烟火,程响,人间烟火,233.0,https://y.qq.com/n/ryqq_v2/songDetail/347232874,未导入音源,,,347232874
+269,平行线 (Wish You Were Here),Vicetone / WILLIM缪维霖 / 黄霄雲,平行线 (Wish You Were Here),165.0,https://y.qq.com/n/ryqq_v2/songDetail/317833123,未导入音源,,,317833123
+270,Centuries,Fall Out Boy,Centuries,228.0,https://y.qq.com/n/ryqq_v2/songDetail/7254741,未导入音源,,,7254741
+271,救赎者,阮妍霏,救赎者,188.0,https://y.qq.com/n/ryqq_v2/songDetail/403082147,未导入音源,,,403082147
+272,传说,薛之谦,传说,272.0,https://y.qq.com/n/ryqq_v2/songDetail/435151,未导入音源,,,435151
+273,木偶戏,玥夏,木偶戏,174.0,https://y.qq.com/n/ryqq_v2/songDetail/378876201,未导入音源,,,378876201
+274,消愁 (Live),薛之谦 / 毛不易,“让幸福照亮你”江苏卫视2018跨年演唱会,173.0,https://y.qq.com/n/ryqq_v2/songDetail/212683130,未导入音源,,,212683130
+275,Waiting For Love (Live),Avicii / Martin Garrix / Simon Aldred,Waiting For Love,274.0,https://y.qq.com/n/ryqq_v2/songDetail/102321278,未导入音源,,,102321278
+276,Wolves,Selena Gomez / Marshmello,Wolves,197.0,https://y.qq.com/n/ryqq_v2/songDetail/205348257,未导入音源,,,205348257
+277,Move Your Body (Alan Walker Remix),Sia / Alan Walker,This Is Acting (Deluxe Version),217.0,https://y.qq.com/n/ryqq_v2/songDetail/108957328,未导入音源,,,108957328
+278,Wild,Monogem,Wild,215.0,https://y.qq.com/n/ryqq_v2/songDetail/200381286,未导入音源,,,200381286
+279,Salt,Ava Max,Salt,180.0,https://y.qq.com/n/ryqq_v2/songDetail/246908956,未导入音源,,,246908956
+280,All Falls Down,Alan Walker / Noah Cyrus / Digital Farm Animals / Juliander,All Falls Down,199.0,https://y.qq.com/n/ryqq_v2/songDetail/205127505,未导入音源,,,205127505
+281,Move Your Body,Sia,This Is Acting,247.0,https://y.qq.com/n/ryqq_v2/songDetail/105540738,未导入音源,,,105540738
+282,没有意外,吴瑭 / 覆予,没有意外,217.0,https://y.qq.com/n/ryqq_v2/songDetail/357878940,未导入音源,,,357878940
+283,Skin,Rag'n'Bone Man,Skin,239.0,https://y.qq.com/n/ryqq_v2/songDetail/200552768,未导入音源,,,200552768
+284,Wolves,Marshmello / Rita Ora,,194.0,https://y.qq.com/n/ryqq_v2/songDetail/329283592,未导入音源,,专辑,329283592
+285,骄傲的你,尹昔眠,骄傲的你,231.0,https://y.qq.com/n/ryqq_v2/songDetail/347695991,未导入音源,,,347695991
+286,无数,薛之谦,无数,330.0,https://y.qq.com/n/ryqq_v2/songDetail/375970422,未导入音源,,,375970422
+287,雾里,姚六一,雾里,252.0,https://y.qq.com/n/ryqq_v2/songDetail/295609327,未导入音源,,,295609327
+288,惊鸿一面,许嵩 / 黄龄,不如吃茶去,256.0,https://y.qq.com/n/ryqq_v2/songDetail/7102716,未导入音源,,,7102716
+289,Try Everything,Shakira,"Try Everything (From ""Zootopia"")",196.0,https://y.qq.com/n/ryqq_v2/songDetail/105509339,未导入音源,,,105509339
+290,Cruel Summer,Taylor Swift,Lover,178.0,https://y.qq.com/n/ryqq_v2/songDetail/235175529,未导入音源,,,235175529
+291,调查中 (Live),周深 / CORSAK胡梦周,天赐的声音第三季 第7期,243.0,https://y.qq.com/n/ryqq_v2/songDetail/354093400,未导入音源,,,354093400
+292,微光海洋,周深 / 王者荣耀,微光海洋,238.0,https://y.qq.com/n/ryqq_v2/songDetail/273809180,未导入音源,,,273809180
+293,故里逢春,萧子韶,故里逢春,217.0,https://y.qq.com/n/ryqq_v2/songDetail/317423875,未导入音源,,,317423875
+294,All Eyes on You,Smash Into Pieces,Godsent & All Eyes On You,187.0,https://y.qq.com/n/ryqq_v2/songDetail/253689171,未导入音源,,,253689171
+295,望,张碧晨 / 赵丽颖,望,256.0,https://y.qq.com/n/ryqq_v2/songDetail/202539565,未导入音源,,,202539565
+296,若梦,周深,若梦,244.0,https://y.qq.com/n/ryqq_v2/songDetail/297971384,未导入音源,,,297971384
+297,见怪,于冬然,见怪,212.0,https://y.qq.com/n/ryqq_v2/songDetail/376929708,未导入音源,,,376929708
+298,循迹,王子健,循迹,197.0,https://y.qq.com/n/ryqq_v2/songDetail/393418619,未导入音源,,,393418619
+299,年少的你啊,浩然H.R,年少的你啊,180.0,https://y.qq.com/n/ryqq_v2/songDetail/405506577,未导入音源,,,405506577
+300,等着我回来,戴羽彤,等着我回来,224.0,https://y.qq.com/n/ryqq_v2/songDetail/387845005,未导入音源,,,387845005
+301,Wake (Live),Hillsong Young & Free,We Are Young & Free (Live),275.0,https://y.qq.com/n/ryqq_v2/songDetail/5023716,未导入音源,,,5023716
+302,The Chainsmokers - something just like this (MaxiMuM Bootleg),MaxiMuM,something just like this（MaxiMuM bootleg）,183.0,https://y.qq.com/n/ryqq_v2/songDetail/238418892,未导入音源,,,238418892
+303,Look What You Made Me Do,Taylor Swift,reputation,211.0,https://y.qq.com/n/ryqq_v2/songDetail/203691607,未导入音源,,,203691607
+304,Revolution,The Score,Revolution,231.0,https://y.qq.com/n/ryqq_v2/songDetail/200535893,未导入音源,,,200535893
+305,Counting Stars,OneRepublic,Native (Deluxe Version),257.0,https://y.qq.com/n/ryqq_v2/songDetail/4796151,未导入音源,,,4796151
+306,星河叹,黄龄,星河叹,264.0,https://y.qq.com/n/ryqq_v2/songDetail/367882913,未导入音源,,,367882913
+307,野心,薛之谦,天外来物,220.0,https://y.qq.com/n/ryqq_v2/songDetail/288584812,未导入音源,,,288584812
+308,离别开出花,就是南方凯,离别开出花,230.0,https://y.qq.com/n/ryqq_v2/songDetail/420627190,未导入音源,,,420627190
+309,人间惊鸿宴,指尖笑,人间惊鸿宴,207.0,https://y.qq.com/n/ryqq_v2/songDetail/399039210,未导入音源,,,399039210
+310,我只愿朝着光,刘宇宁,做自己的光 电视剧影视原声带,219.0,https://y.qq.com/n/ryqq_v2/songDetail/422494090,未导入音源,,,422494090
+311,今年勇,许嵩,今年勇,204.0,https://y.qq.com/n/ryqq_v2/songDetail/200106989,未导入音源,,,200106989
+312,循迹 (女版),一只白羊,循迹 (女版),200.0,https://y.qq.com/n/ryqq_v2/songDetail/395918167,未导入音源,,,395918167
+313,我生来自由,王一佳,我生来自由,219.0,https://y.qq.com/n/ryqq_v2/songDetail/442081656,未导入音源,,,442081656
+314,诗魂,王一佳,诗魂,167.0,https://y.qq.com/n/ryqq_v2/songDetail/332046241,未导入音源,,,332046241
+315,字正腔圆,伦桑 / 张曦匀,字正腔圆,224.0,https://y.qq.com/n/ryqq_v2/songDetail/282977081,未导入音源,,,282977081
+316,离人赋 (治愈版),泽典,离人赋(治愈版),236.0,https://y.qq.com/n/ryqq_v2/songDetail/391041993,未导入音源,,,391041993
+317,画中游,王秋实,画中游,201.0,https://y.qq.com/n/ryqq_v2/songDetail/371457861,未导入音源,,,371457861
+318,摆渡,王天戈,摆渡,224.0,https://y.qq.com/n/ryqq_v2/songDetail/362300956,未导入音源,,,362300956
+319,是风动,王梓钰,是风动,263.0,https://y.qq.com/n/ryqq_v2/songDetail/354199071,未导入音源,,,354199071
+320,百鬼夜行,玥夏,百鬼夜行,197.0,https://y.qq.com/n/ryqq_v2/songDetail/389308481,未导入音源,,,389308481
+321,叹郁孤,霄磊,叹郁孤,206.0,https://y.qq.com/n/ryqq_v2/songDetail/228053309,未导入音源,,,228053309
+322,红色的河 (旅行团 & 吴青峰),旅行团乐队 / 吴青峰,红色的河 (旅行团 & 吴青峰),287.0,https://y.qq.com/n/ryqq_v2/songDetail/273082924,未导入音源,,,273082924
+323,Lifeline,Zeraphym,,313.0,https://y.qq.com/n/ryqq_v2/songDetail/107196623,未导入音源,,专辑,107196623
+324,我好像在哪见过你,薛之谦,初学者,279.0,https://y.qq.com/n/ryqq_v2/songDetail/107439472,未导入音源,,,107439472
+325,年少的风,瓶瓶瓶砸,年少的风,139.0,https://y.qq.com/n/ryqq_v2/songDetail/420388941,未导入音源,,,420388941
+326,你就是远方,就是南方凯,你就是远方,216.0,https://y.qq.com/n/ryqq_v2/songDetail/388466662,未导入音源,,,388466662
+327,满天星辰不及你,ycccc,满天星辰不及你,216.0,https://y.qq.com/n/ryqq_v2/songDetail/335005029,未导入音源,,,335005029
+328,Stronger (What Doesn't Kill You),Kelly Clarkson,2011年7月欧美新歌速递,221.0,https://y.qq.com/n/ryqq_v2/songDetail/880493,未导入音源,,,880493
+329,Wake,FrogMonster,Wake,230.0,https://y.qq.com/n/ryqq_v2/songDetail/351247400,未导入音源,,,351247400
+330,彩虹 (在夕阳下最后的拥抱),TimeZ,觉醒,239.0,https://y.qq.com/n/ryqq_v2/songDetail/106528328,未导入音源,,,106528328
+331,醉赤壁,林俊杰,JJ陆,281.0,https://y.qq.com/n/ryqq_v2/songDetail/105388642,未导入音源,,,105388642
+332,光的背面,虎妹Huu / 小皓,光的背面,210.0,https://y.qq.com/n/ryqq_v2/songDetail/380363377,未导入音源,,,380363377
+333,奢香夫人,凤凰传奇,最炫民族风,259.0,https://y.qq.com/n/ryqq_v2/songDetail/475408,未导入音源,,,475408
+334,Take Me to Your Heart,Michael Learns To Rock,Take Me to Your Heart,238.0,https://y.qq.com/n/ryqq_v2/songDetail/961465,未导入音源,,,961465
+335,Wolves (MOTi Remix),Selena Gomez / Marshmello,Wolves (MOTi Remix),184.0,https://y.qq.com/n/ryqq_v2/songDetail/213185242,未导入音源,,,213185242
+336,再见深海 (微亮的瞬间),唐汉霄,再见深海 (微亮的瞬间),263.0,https://y.qq.com/n/ryqq_v2/songDetail/392492653,未导入音源,,,392492653
+337,What Doesn't Kill You (Stronger),Kelly Clarkson,THE BEST MUSIC COLLECTION EVER,221.0,https://y.qq.com/n/ryqq_v2/songDetail/372383697,未导入音源,,,372383697
+338,寄清风于归途,泽典,寄清风于归途,203.0,https://y.qq.com/n/ryqq_v2/songDetail/397103333,未导入音源,,,397103333
+339,灯火千万,檀健次,灯火千万,242.0,https://y.qq.com/n/ryqq_v2/songDetail/371330313,未导入音源,,,371330313
+340,愿如长风,白敬亭 / 以冬,长风渡 影视原声带,256.0,https://y.qq.com/n/ryqq_v2/songDetail/416558737,未导入音源,,,416558737
+341,Shape of You,Ed Sheeran,Shape of You,233.0,https://y.qq.com/n/ryqq_v2/songDetail/200369396,未导入音源,,,200369396
+342,Good Time,Owl City / Carly Rae Jepsen,Good Time,205.0,https://y.qq.com/n/ryqq_v2/songDetail/1511180,未导入音源,,,1511180
+343,孤城,洛先生,孤城,247.0,https://y.qq.com/n/ryqq_v2/songDetail/319798950,未导入音源,,,319798950
+344,See You Again,see you again,See You Again,228.0,https://y.qq.com/n/ryqq_v2/songDetail/247708454,未导入音源,,,247708454
+345,Man on a Mission,Oh The Larceny,Oh the Larceny,211.0,https://y.qq.com/n/ryqq_v2/songDetail/217711907,未导入音源,,,217711907
+346,Wake,Simply Worship,Simply Worship,271.0,https://y.qq.com/n/ryqq_v2/songDetail/276869792,未导入音源,,,276869792
+347,愿与愁 (2023 JJ20世界巡回演唱会悉尼站),林俊杰,,188.0,https://y.qq.com/n/ryqq_v2/songDetail/406221998,未导入音源,,专辑,406221998
+348,葬仙_记狠人大帝,玖月歌,葬仙_记狠人大帝,277.0,https://y.qq.com/n/ryqq_v2/songDetail/235879329,未导入音源,,,235879329
+349,Waka Waka (Esto Es Africa) (K-Mix),Shakira,Sale el Sol,183.0,https://y.qq.com/n/ryqq_v2/songDetail/6573372,未导入音源,,,6573372
+350,Natural,Imagine Dragons,Origins (Deluxe),189.0,https://y.qq.com/n/ryqq_v2/songDetail/219123790,未导入音源,,,219123790
+351,Unstoppable,Sia,This Is Acting,217.0,https://y.qq.com/n/ryqq_v2/songDetail/105355378,未导入音源,,,105355378
+352,黎明前的黑暗 (Live),张韶涵 / 王晰,天赐的声音 第2期,248.0,https://y.qq.com/n/ryqq_v2/songDetail/254357327,未导入音源,,,254357327
+353,落在生命里的光,尹昔眠,落在生命里的光,217.0,https://y.qq.com/n/ryqq_v2/songDetail/331723843,未导入音源,,,331723843
+354,人间惊鸿客,Faye 詹雯婷,人间惊鸿客,248.0,https://y.qq.com/n/ryqq_v2/songDetail/357451956,未导入音源,,,357451956
+355,愿,毛不易,愿,263.0,https://y.qq.com/n/ryqq_v2/songDetail/389806357,未导入音源,,,389806357
+356,去有风的地方,郁可唯,去有风的地方 电视剧影视原声带,231.0,https://y.qq.com/n/ryqq_v2/songDetail/389979699,未导入音源,,,389979699
+357,小丑,毛不易,小丑,245.0,https://y.qq.com/n/ryqq_v2/songDetail/392423476,未导入音源,,,392423476
+358,人是_,周深,人是_,275.0,https://y.qq.com/n/ryqq_v2/songDetail/391610675,未导入音源,,,391610675
+359,落海,任然,落海,229.0,https://y.qq.com/n/ryqq_v2/songDetail/307167242,未导入音源,,,307167242
+360,时光背面的我,刘至佳 / 韩瞳,时光背面的我,181.0,https://y.qq.com/n/ryqq_v2/songDetail/316051220,未导入音源,,,316051220
+361,你的答案,阿冗,你的答案,219.0,https://y.qq.com/n/ryqq_v2/songDetail/244135851,未导入音源,,,244135851
+362,万物起舞,梁倩雨,万物起舞,163.0,https://y.qq.com/n/ryqq_v2/songDetail/368875360,未导入音源,,,368875360
+363,Believer,Imagine Dragons / Lil Wayne,Believer,219.0,https://y.qq.com/n/ryqq_v2/songDetail/227167821,未导入音源,,,227167821
+364,Monsters,Timeflies / Katie Sky,After Hours,225.0,https://y.qq.com/n/ryqq_v2/songDetail/5459273,未导入音源,,,5459273
+365,余情,周深,苍兰诀 东方幻想影视原声带,313.0,https://y.qq.com/n/ryqq_v2/songDetail/370388114,未导入音源,,,370388114
+366,寻一个你,刘宇宁,苍兰诀 东方幻想影视原声带,267.0,https://y.qq.com/n/ryqq_v2/songDetail/370388317,未导入音源,,,370388317
+367,玫瑰少年,五月天,玫瑰少年,235.0,https://y.qq.com/n/ryqq_v2/songDetail/235883438,未导入音源,,,235883438
+368,入海,毛不易,入海,369.0,https://y.qq.com/n/ryqq_v2/songDetail/265408076,未导入音源,,,265408076
+369,Past Lives,Slushii,Drowning,153.0,https://y.qq.com/n/ryqq_v2/songDetail/252737062,未导入音源,,,252737062
+370,Cool Kids,Echosmith,Talking Dreams (Deluxe Edition),237.0,https://y.qq.com/n/ryqq_v2/songDetail/5222758,未导入音源,,,5222758
+371,Dusk Till Dawn,ZAYN / Sia,Dusk Till Dawn,265.0,https://y.qq.com/n/ryqq_v2/songDetail/203787489,未导入音源,,,203787489
+372,碎银几两,轩东,碎银几两,242.0,https://y.qq.com/n/ryqq_v2/songDetail/311973093,未导入音源,,,311973093
+373,无名的人,毛不易,无名的人,282.0,https://y.qq.com/n/ryqq_v2/songDetail/336582682,未导入音源,,,336582682
+374,如果有一天我变得很有钱 (Live),毛不易,明日之子 第2期,139.0,https://y.qq.com/n/ryqq_v2/songDetail/202814514,未导入音源,,,202814514
+375,破茧,张韶涵,破茧(《斗罗大陆》动画2020年新主题曲),211.0,https://y.qq.com/n/ryqq_v2/songDetail/265649028,未导入音源,,,265649028
+376,夜空中最亮的星,逃跑计划,世界,252.0,https://y.qq.com/n/ryqq_v2/songDetail/5408217,未导入音源,,,5408217
+377,起风了,周深,起风了,311.0,https://y.qq.com/n/ryqq_v2/songDetail/127524204,未导入音源,,,127524204
+378,一纸山河,司南 / 国风新语,一纸山河,224.0,https://y.qq.com/n/ryqq_v2/songDetail/318650715,未导入音源,,,318650715
+379,一路生花,温奕心,一路生花,256.0,https://y.qq.com/n/ryqq_v2/songDetail/294095266,未导入音源,,,294095266
+380,不负人间,阿YueYue,不负人间,205.0,https://y.qq.com/n/ryqq_v2/songDetail/317238885,未导入音源,,,317238885
+381,探窗,国风新语 / 浮生梦 / 汐音社,探窗,217.0,https://y.qq.com/n/ryqq_v2/songDetail/313769345,未导入音源,,,313769345
+382,九千错,画久,九千错,222.0,https://y.qq.com/n/ryqq_v2/songDetail/315396064,未导入音源,,,315396064
+383,出山,花粥 / 王胜娚,粥请客 (四),200.0,https://y.qq.com/n/ryqq_v2/songDetail/217563282,未导入音源,,,217563282
+384,光的方向,王雨桐,光的方向,188.0,https://y.qq.com/n/ryqq_v2/songDetail/315589054,未导入音源,,,315589054
+385,归去来兮 (Live),叶炫清,由你音乐榜样 第5期,233.0,https://y.qq.com/n/ryqq_v2/songDetail/219284390,未导入音源,,,219284390
+386,酒家,小阿七,酒家,201.0,https://y.qq.com/n/ryqq_v2/songDetail/265548042,未导入音源,,,265548042
+387,归去来兮,花粥,一碗,206.0,https://y.qq.com/n/ryqq_v2/songDetail/231490541,未导入音源,,,231490541
+388,画皮,纸砚zyan,画皮,224.0,https://y.qq.com/n/ryqq_v2/songDetail/251020347,未导入音源,,,251020347
+389,一笑江湖,闻人听書_,一笑江湖,208.0,https://y.qq.com/n/ryqq_v2/songDetail/254114294,未导入音源,,,254114294
+390,长安姑娘,李常超（Lao乾妈）,长安姑娘,254.0,https://y.qq.com/n/ryqq_v2/songDetail/256340732,未导入音源,,,256340732
+391,虞兮叹,闻人听書_,虞兮叹,210.0,https://y.qq.com/n/ryqq_v2/songDetail/275520287,未导入音源,,,275520287
+392,起风了 (Live),创造营2021,创造营2021 第十期,271.0,https://y.qq.com/n/ryqq_v2/songDetail/307989552,未导入音源,,,307989552
+393,作为怪物 (Live),NexT1DE-胡烨韬 / 陆定昊 / 李沛洋 / 薛八一 / AK刘彰 / 田口馨也 / 曹左,创造营2021 第三期,162.0,https://y.qq.com/n/ryqq_v2/songDetail/299930768,未导入音源,,,299930768
+394,消愁 (2017酷狗星乐坊现场),毛不易,,171.0,https://y.qq.com/n/ryqq_v2/songDetail/212602717,未导入音源,,专辑,212602717
+395,莲 (Lit) (Live),力丸 / 罗言 / 李洛尔Zok / 任胤蓬 / 怿涵 / 刘宇 / ECAT-徐绍岚,创造营2021 第三期,182.0,https://y.qq.com/n/ryqq_v2/songDetail/299930771,未导入音源,,,299930771
+396,冒险计划 (Live),刘宇 / 伯远 / 吴海 / 羽生田挙武 (AMU) / 张欣尧 / 孟美岐,创造营2021 第八期,239.0,https://y.qq.com/n/ryqq_v2/songDetail/305203986,未导入音源,,,305203986
+397,璧 (Live),力丸 / 奥斯卡OZCARWANG / AK刘彰 / 尹浩宇Patrick / 周柯宇 / 张嘉元 / 刘些宁,创造营2021 第八期,231.0,https://y.qq.com/n/ryqq_v2/songDetail/305203985,未导入音源,,,305203985
+398,Head & Heart,Joel Corry / MNEK,Good Job (Explicit),166.0,https://y.qq.com/n/ryqq_v2/songDetail/308509933,未导入音源,,,308509933
+399,A Little Love,姚斯婷,Artist,207.0,https://y.qq.com/n/ryqq_v2/songDetail/4955348,未导入音源,,,4955348
+400,不染 (Live),毛不易,“用奋斗点亮幸福”江苏卫视2019跨年演唱会,319.0,https://y.qq.com/n/ryqq_v2/songDetail/226573463,未导入音源,,,226573463
+401,永不失联的爱,单依纯,永不失联的爱 (正式版),272.0,https://y.qq.com/n/ryqq_v2/songDetail/290885851,未导入音源,,,290885851
+402,来自天堂的魔鬼,Babystop_山竹,Babystop_山竹翻唱集,33.0,https://y.qq.com/n/ryqq_v2/songDetail/232965814,未导入音源,,,232965814
+403,心引力,Babystop_山竹,Babystop_山竹翻唱集,43.0,https://y.qq.com/n/ryqq_v2/songDetail/253611537,未导入音源,,,253611537
+404,何以歌,Babystop_山竹,Babystop_山竹翻唱集,24.0,https://y.qq.com/n/ryqq_v2/songDetail/255382768,未导入音源,,,255382768
+405,第三十八年夏至,Babystop_山竹,Babystop_山竹翻唱集,35.0,https://y.qq.com/n/ryqq_v2/songDetail/275337240,未导入音源,,,275337240
+406,喜欢你,Babystop_山竹,Babystop_山竹翻唱集,33.0,https://y.qq.com/n/ryqq_v2/songDetail/263498896,未导入音源,,,263498896
+407,光,Babystop_山竹,Babystop_山竹翻唱集,207.0,https://y.qq.com/n/ryqq_v2/songDetail/277707733,未导入音源,,,277707733
+408,云与海,Babystop_山竹,Babystop_山竹翻唱集,40.0,https://y.qq.com/n/ryqq_v2/songDetail/281252649,未导入音源,,,281252649
+409,踏山河,Babystop_山竹,Babystop_山竹翻唱集,34.0,https://y.qq.com/n/ryqq_v2/songDetail/290152633,未导入音源,,,290152633
+410,送你一朵小红花,赵英俊,送你一朵小红花 电影歌曲专辑,232.0,https://y.qq.com/n/ryqq_v2/songDetail/290321542,未导入音源,,,290321542
+411,天涯尽处,周深 / 胡夏,上阳赋 电视剧原声专辑,232.0,https://y.qq.com/n/ryqq_v2/songDetail/292803533,未导入音源,,,292803533
+412,掐指一算,天不赐我一卦 / 池绛不吃姜,掐指一算,202.0,https://y.qq.com/n/ryqq_v2/songDetail/305649484,未导入音源,,,305649484
+413,燕无歇,七叔（叶泽浩）,燕无歇,175.0,https://y.qq.com/n/ryqq_v2/songDetail/280863340,未导入音源,,,280863340
+414,浪子闲话 (DJ沈念版),花僮,浪子闲话,252.0,https://y.qq.com/n/ryqq_v2/songDetail/283084233,未导入音源,,,283084233
+415,木偶人,薛之谦,尘,286.0,https://y.qq.com/n/ryqq_v2/songDetail/233704216,未导入音源,,,233704216
+416,刚刚好,薛之谦,初学者,250.0,https://y.qq.com/n/ryqq_v2/songDetail/107192538,未导入音源,,,107192538
+417,缘起,周深,缘起,247.0,https://y.qq.com/n/ryqq_v2/songDetail/222592022,未导入音源,,,222592022
+418,那女孩对我说 (Live),李宇春,2020遇见美好 中国好声音演唱会,242.0,https://y.qq.com/n/ryqq_v2/songDetail/284619497,未导入音源,,,284619497
+419,Love Story,Taylor Swift Tribute Band,World's Greatest Valentines Day Love Songs - The Only Love Album You'll Ever Need (Deluxe Version),234.0,https://y.qq.com/n/ryqq_v2/songDetail/101893201,未导入音源,,,101893201
+420,李白,李荣浩,模特,273.0,https://y.qq.com/n/ryqq_v2/songDetail/5016168,未导入音源,,,5016168
+421,春庭雪,邓寓君(等什么君),春庭雪,240.0,https://y.qq.com/n/ryqq_v2/songDetail/271099605,未导入音源,,,271099605
+422,若我一舞定天下,苏名哲 / 糖爷,爱会不会疲惫,162.0,https://y.qq.com/n/ryqq_v2/songDetail/279836454,未导入音源,,,279836454
+423,游京,海伦,游京,214.0,https://y.qq.com/n/ryqq_v2/songDetail/232951555,未导入音源,,,232951555
+424,踏山河,七叔（叶泽浩）,踏山河,168.0,https://y.qq.com/n/ryqq_v2/songDetail/284726298,未导入音源,,,284726298
+425,像我这样的人 (Live),毛不易 / 徐航,嗨，唱起来 第12期,171.0,https://y.qq.com/n/ryqq_v2/songDetail/214702782,未导入音源,,,214702782
+426,星空剪影,蓝心羽,星空剪影,197.0,https://y.qq.com/n/ryqq_v2/songDetail/277696413,未导入音源,,,277696413
+427,飞鸟和蝉,任然,飞鸟和蝉,296.0,https://y.qq.com/n/ryqq_v2/songDetail/270283298,未导入音源,,,270283298
+428,最美的期待,周笔畅,最美的期待,210.0,https://y.qq.com/n/ryqq_v2/songDetail/212877015,未导入音源,,,212877015
+429,红玫瑰,陈奕迅,认了吧,239.0,https://y.qq.com/n/ryqq_v2/songDetail/1313990,未导入音源,,,1313990
+430,百战成诗,王者荣耀同人局,百战成诗（王者荣耀·100英雄群像献礼歌）,392.0,https://y.qq.com/n/ryqq_v2/songDetail/262249130,未导入音源,,,262249130
+431,红昭愿,音阙诗听,诗,173.0,https://y.qq.com/n/ryqq_v2/songDetail/200519549,未导入音源,,,200519549
+432,追梦赤子心 (Live),徐歌阳,中国新歌声 第3期,256.0,https://y.qq.com/n/ryqq_v2/songDetail/107832980,未导入音源,,,107832980
+433,是你的声音啊,刘三岁,编号2971006350,215.0,https://y.qq.com/n/ryqq_v2/songDetail/277711122,未导入音源,,,277711122
+434,一生等你,以冬,一生等你（Cover：袁娅维）,216.0,https://y.qq.com/n/ryqq_v2/songDetail/127502439,未导入音源,,,127502439
+435,化身孤岛的鲸,周深,化身孤岛的鲸,265.0,https://y.qq.com/n/ryqq_v2/songDetail/273465228,未导入音源,,,273465228
+436,小幸运,田馥甄,我的少女时代 电影原声带,263.0,https://y.qq.com/n/ryqq_v2/songDetail/104838718,未导入音源,,,104838718
+437,忆江南,叶洛洛 / 西瓜JUN,忆江南,209.0,https://y.qq.com/n/ryqq_v2/songDetail/107542325,未导入音源,,,107542325
+438,逆风,毛不易,筑梦情缘 电视剧原声带,290.0,https://y.qq.com/n/ryqq_v2/songDetail/231945239,未导入音源,,,231945239
+439,旧梦一场,阿悠悠,旧梦一场,174.0,https://y.qq.com/n/ryqq_v2/songDetail/259167484,未导入音源,,,259167484
+440,Ice Queen (纯享版),希林娜依高 / 李梦琦 / 孙珍妮 / 田京凡 / 一桥BLAIR / 仲菲菲 / 张云龙,创造营2020 第8期 (纯享版),182.0,https://y.qq.com/n/ryqq_v2/songDetail/269376881,未导入音源,,,269376881
+441,辞九门回忆,邓寓君(等什么君),辞九门回忆,240.0,https://y.qq.com/n/ryqq_v2/songDetail/230154448,未导入音源,,,230154448
+442,海底 (温油男版),Babystop_山竹,,255.0,https://y.qq.com/n/ryqq_v2/songDetail/268345064,未导入音源,,专辑,268345064
+443,Manta,刘柏辛Lexie,无限意识 Meta Ego,202.0,https://y.qq.com/n/ryqq_v2/songDetail/253334254,未导入音源,,,253334254
+444,烟花易冷,网络歌手,穿透灵魂的柔情女声·十大伤感女声,255.0,https://y.qq.com/n/ryqq_v2/songDetail/105560232,未导入音源,,,105560232
+445,步戏,五音Jw,聆音,287.0,https://y.qq.com/n/ryqq_v2/songDetail/105587622,未导入音源,,,105587622
+446,流光记,银临,流光记,285.0,https://y.qq.com/n/ryqq_v2/songDetail/217797489,未导入音源,,,217797489
+447,牵丝戏,排骨教主,牵丝戏,239.0,https://y.qq.com/n/ryqq_v2/songDetail/105053627,未导入音源,,,105053627
+448,芊芊,排骨教主 / 西瓜JUN,排骨教主翻唱作品,242.0,https://y.qq.com/n/ryqq_v2/songDetail/105564519,未导入音源,,,105564519
+449,南山南,排骨教主,排骨教主翻唱作品,261.0,https://y.qq.com/n/ryqq_v2/songDetail/106450742,未导入音源,,,106450742
+450,匆匆那年,排骨教主,排骨教主翻唱作品,247.0,https://y.qq.com/n/ryqq_v2/songDetail/106454066,未导入音源,,,106454066
+451,第三十八年夏至,排骨教主,排骨教主翻唱作品,263.0,https://y.qq.com/n/ryqq_v2/songDetail/106450764,未导入音源,,,106450764
+452,天涯,排骨教主,排骨教主翻唱作品,328.0,https://y.qq.com/n/ryqq_v2/songDetail/106450751,未导入音源,,,106450751
+453,鸿雁,排骨教主,排骨教主翻唱作品,258.0,https://y.qq.com/n/ryqq_v2/songDetail/106454065,未导入音源,,,106454065
+454,天边外,排骨教主,排骨教主翻唱作品,254.0,https://y.qq.com/n/ryqq_v2/songDetail/106454060,未导入音源,,,106454060
+455,同归,排骨教主,排骨教主翻唱作品,241.0,https://y.qq.com/n/ryqq_v2/songDetail/106454059,未导入音源,,,106454059
+456,从前慢,排骨教主,排骨教主翻唱作品,185.0,https://y.qq.com/n/ryqq_v2/songDetail/106450762,未导入音源,,,106450762
+457,月光,排骨教主,排骨教主翻唱作品,273.0,https://y.qq.com/n/ryqq_v2/songDetail/106450757,未导入音源,,,106450757
+458,梦太晚,排骨教主,排骨教主翻唱作品,254.0,https://y.qq.com/n/ryqq_v2/songDetail/106450741,未导入音源,,,106450741
+459,狂野想乡,排骨教主,排骨教主翻唱作品,231.0,https://y.qq.com/n/ryqq_v2/songDetail/106450740,未导入音源,,,106450740
+460,可念不可说,排骨教主,排骨教主翻唱作品,315.0,https://y.qq.com/n/ryqq_v2/songDetail/106450739,未导入音源,,,106450739
+461,江山雪,排骨教主,排骨教主翻唱作品,295.0,https://y.qq.com/n/ryqq_v2/songDetail/106450736,未导入音源,,,106450736
+462,红颜旧,排骨教主,排骨教主翻唱作品,218.0,https://y.qq.com/n/ryqq_v2/songDetail/106450733,未导入音源,,,106450733
+463,卷珠帘,排骨教主,排骨教主翻唱作品,169.0,https://y.qq.com/n/ryqq_v2/songDetail/106454064,未导入音源,,,106454064
+464,有情燕,排骨教主,排骨教主翻唱作品,303.0,https://y.qq.com/n/ryqq_v2/songDetail/106450756,未导入音源,,,106450756
+465,丑八怪,排骨教主,排骨教主翻唱作品,244.0,https://y.qq.com/n/ryqq_v2/songDetail/106450761,未导入音源,,,106450761
+466,他和她,排骨教主,排骨教主翻唱作品,230.0,https://y.qq.com/n/ryqq_v2/songDetail/106454061,未导入音源,,,106454061
+467,霜雪千年,排骨教主,排骨教主翻唱作品,240.0,https://y.qq.com/n/ryqq_v2/songDetail/106450749,未导入音源,,,106450749
+468,白石溪,排骨教主,排骨教主翻唱作品,331.0,https://y.qq.com/n/ryqq_v2/songDetail/106450760,未导入音源,,,106450760
+469,锦鲤抄,排骨教主 / 西瓜JUN,排骨教主翻唱作品,245.0,https://y.qq.com/n/ryqq_v2/songDetail/106450737,未导入音源,,,106450737
+470,归去来兮,曼殊,归去来兮,205.0,https://y.qq.com/n/ryqq_v2/songDetail/234143689,未导入音源,,,234143689
+471,《归去来兮》3DO音效耳机版，3D双声回音环绕,自由者音效,自由者音效,206.0,https://y.qq.com/n/ryqq_v2/songDetail/235882832,未导入音源,,,235882832
+472,青衫薄,KBShinya / 哦漏 / 排骨教主 / 萧忆情Alex,青衫薄,228.0,https://y.qq.com/n/ryqq_v2/songDetail/217185670,未导入音源,,,217185670
+473,小城谣,泥鳅Niko / 翘课迟到少恭桑,,259.0,https://y.qq.com/n/ryqq_v2/songDetail/108341390,未导入音源,,专辑,108341390
+474,伶仃谣,河图,风起天阑,255.0,https://y.qq.com/n/ryqq_v2/songDetail/1647648,未导入音源,,,1647648
+475,后继者,任然,后继者,242.0,https://y.qq.com/n/ryqq_v2/songDetail/109391882,未导入音源,,,109391882
+476,九万字 (念白版),黄诗扶,人间不值得,232.0,https://y.qq.com/n/ryqq_v2/songDetail/229918550,未导入音源,,,229918550
+477,慕夏,邓寓君(等什么君),慕夏,170.0,https://y.qq.com/n/ryqq_v2/songDetail/235106071,未导入音源,,,235106071
+478,美卷入画,小可乐,美卷入画,199.0,https://y.qq.com/n/ryqq_v2/songDetail/236179668,未导入音源,,,236179668
+479,腐草为萤,银临,腐草为萤,280.0,https://y.qq.com/n/ryqq_v2/songDetail/5172624,未导入音源,,,5172624
+480,韶华未既,双笙 (陈元汐),翻唱歌曲合集,254.0,https://y.qq.com/n/ryqq_v2/songDetail/106350839,未导入音源,,,106350839
+481,半世游,伦桑 / 奇然 / 张承煜（小魂） / 小曲儿,半世游,257.0,https://y.qq.com/n/ryqq_v2/songDetail/230905699,未导入音源,,,230905699
+482,寄明月,西瓜JUN / KBShinya / 哦漏 / 萧忆情Alex,萧忆情歌曲合集,229.0,https://y.qq.com/n/ryqq_v2/songDetail/213014557,未导入音源,,,213014557
+483,苏幕遮,张晓棠,苏幕遮,199.0,https://y.qq.com/n/ryqq_v2/songDetail/104165640,未导入音源,,,104165640
+484,念旧,阿悠悠,念旧,229.0,https://y.qq.com/n/ryqq_v2/songDetail/236808711,未导入音源,,,236808711
+485,勇敢的人会拥有翅膀,牛奶咖啡,勇敢的人会拥有翅膀,262.0,https://y.qq.com/n/ryqq_v2/songDetail/229525975,未导入音源,,,229525975
+486,山有木兮,橙光音乐,人鱼传说之长生烛·主题曲,253.0,https://y.qq.com/n/ryqq_v2/songDetail/108029770,未导入音源,,,108029770
+487,千梦,玄觞 / 双笙 (陈元汐),玄觞翻唱合集,231.0,https://y.qq.com/n/ryqq_v2/songDetail/202721529,未导入音源,,,202721529
+488,牵丝戏,银临 / Aki阿杰,牵丝戏,239.0,https://y.qq.com/n/ryqq_v2/songDetail/104139965,未导入音源,,,104139965
+489,戏影,彭十六,戏影,220.0,https://y.qq.com/n/ryqq_v2/songDetail/231979282,未导入音源,,,231979282
+490,解语花,妖言君,解语花,243.0,https://y.qq.com/n/ryqq_v2/songDetail/102691096,未导入音源,,,102691096
+491,阴阳诀,双笙 (陈元汐),阴阳诀,237.0,https://y.qq.com/n/ryqq_v2/songDetail/215899248,未导入音源,,,215899248
+492,圣殿骑士,汪苏泷 / 王者荣耀,圣殿骑士,201.0,https://y.qq.com/n/ryqq_v2/songDetail/256285193,未导入音源,,,256285193
+493,借 (Live),毛不易,明日之子 第11期,214.0,https://y.qq.com/n/ryqq_v2/songDetail/203705594,未导入音源,,,203705594
+494,武汉伢,陈戈 / 陈晶晶 / 陈思同 / 陈志斌 / 段思思 / 胡皓波 / 刘思言 / 莫艳琳 / 谭旋 / 谭一一 / 吴倩 / 向鹰 / 徐勤文 / 袁姗姗 / 严伟冬 / 张峰瑞 / 朱文婷,武汉伢,214.0,https://y.qq.com/n/ryqq_v2/songDetail/252524249,未导入音源,,,252524249
+495,句号,G.E.M.邓紫棋,摩天动物园,235.0,https://y.qq.com/n/ryqq_v2/songDetail/247347346,未导入音源,,,247347346
+496,不能后退,朱克,不能后退,258.0,https://y.qq.com/n/ryqq_v2/songDetail/7152282,未导入音源,,,7152282
+497,江雪 (Live),宝石Gem,经典咏流传第三季 第2期,232.0,https://y.qq.com/n/ryqq_v2/songDetail/251777316,未导入音源,,,251777316
+498,广寒宫,丸子呦,广寒宫,212.0,https://y.qq.com/n/ryqq_v2/songDetail/231776349,未导入音源,,,231776349
+499,春泥,庾澄庆,哈林天堂,256.0,https://y.qq.com/n/ryqq_v2/songDetail/14988,未导入音源,,,14988
+500,一颗星的夜,尤长靖,一颗星的夜,253.0,https://y.qq.com/n/ryqq_v2/songDetail/232224812,未导入音源,,,232224812
+501,下山,徐泽（要不要买菜）,下山,173.0,https://y.qq.com/n/ryqq_v2/songDetail/245340206,未导入音源,,,245340206
+502,余年,肖战,余年,265.0,https://y.qq.com/n/ryqq_v2/songDetail/245783925,未导入音源,,,245783925
+503,烟花易冷 (Live),刘宇宁 / Ghost (王琳凯),中国梦之声·我们的歌 第8期,211.0,https://y.qq.com/n/ryqq_v2/songDetail/248052879,未导入音源,,,248052879
+504,赤伶,HITA,赤伶,266.0,https://y.qq.com/n/ryqq_v2/songDetail/217598434,未导入音源,,,217598434
+505,空城,杨坤,杨坤 同名专辑,277.0,https://y.qq.com/n/ryqq_v2/songDetail/7109064,未导入音源,,,7109064
+506,我好想你 (苏打绿版),苏打绿,秋：故事（苏打绿版）,329.0,https://y.qq.com/n/ryqq_v2/songDetail/4884947,未导入音源,,,4884947
+507,宿命,少司命 / CRITTY,以剑之名,267.0,https://y.qq.com/n/ryqq_v2/songDetail/1782138,未导入音源,,,1782138
+508,星辰大海,周冬雨 / 王俊凯 / 易烊千玺 / 刘昊然 / 陈飞宇 / 许魏洲 / 宋祖儿 / 陈学冬 / 董子健 / 谷嘉诚 / 尚语贤 / 曾舜晞 / 张雪迎 / 张哲瀚 / 蓝盈莹 / 李鸿其 / 王森 / 张慧雯 / 金晨 / 王嘉 / 李蔓瑄 / 周也 / 王紫璇 / 易恒 / 匡牧野 / 朱颜曼滋 / 孙嘉灵 / 王锵 / 张海宇 / 王西 / 张婧仪 / 陈都灵,星辰大海,240.0,https://y.qq.com/n/ryqq_v2/songDetail/245252391,未导入音源,,,245252391
+509,寻人启事 (Live),肖蔷,2019中国好声音 第11期,315.0,https://y.qq.com/n/ryqq_v2/songDetail/239704999,未导入音源,,,239704999
+510,浪人琵琶,胡66,浪人琵琶,224.0,https://y.qq.com/n/ryqq_v2/songDetail/214003654,未导入音源,,,214003654
+511,魔童传——《哪吒之魔童降世》,洛少爷 / 籽三,魔童传——《哪吒之魔童降世》,244.0,https://y.qq.com/n/ryqq_v2/songDetail/236068561,未导入音源,,,236068561
+512,哪吒,GAI周延 / 大痒痒,哪吒,163.0,https://y.qq.com/n/ryqq_v2/songDetail/234428361,未导入音源,,,234428361
+513,今后我与自己流浪,张碧晨,今后我与自己流浪,277.0,https://y.qq.com/n/ryqq_v2/songDetail/234706815,未导入音源,,,234706815
+514,缘分一道桥,王力宏 / 谭维维,A.I. 爱,246.0,https://y.qq.com/n/ryqq_v2/songDetail/109181039,未导入音源,,,109181039
+515,血如墨,张碧晨,血如墨,245.0,https://y.qq.com/n/ryqq_v2/songDetail/214172917,未导入音源,,,214172917
+516,故事中的故人,黄麒Eros,故事中的故人,271.0,https://y.qq.com/n/ryqq_v2/songDetail/232033733,未导入音源,,,232033733
+517,岁月神偷,周笔畅,岁月神偷,250.0,https://y.qq.com/n/ryqq_v2/songDetail/202864131,未导入音源,,,202864131
+518,何须问 (阿宣版),郭好为,白蛇：缘起 电影原声带,81.0,https://y.qq.com/n/ryqq_v2/songDetail/227424889,未导入音源,,,227424889
+519,摩天轮的眼泪,张紫宁 / Sunnee杨芸晴 / 蒋申 / 陈意涵Estelle / 魏瑾 / 强东玥,创造101 第8期,238.0,https://y.qq.com/n/ryqq_v2/songDetail/214080354,未导入音源,,,214080354
+520,西海情歌,刀郎,刀郎Ⅲ,343.0,https://y.qq.com/n/ryqq_v2/songDetail/169241,未导入音源,,,169241
+521,折子戏,李维,秋天的故事,295.0,https://y.qq.com/n/ryqq_v2/songDetail/104791770,未导入音源,,,104791770
+522,雪诉离歌,梦岚 / 凌之轩,雪诉离歌,199.0,https://y.qq.com/n/ryqq_v2/songDetail/108103411,未导入音源,,,108103411
+523,故人叹,排骨教主 / CV王胖子 / 西瓜JUN,排骨教主翻唱作品,328.0,https://y.qq.com/n/ryqq_v2/songDetail/105392041,未导入音源,,,105392041
+524,海棠,玄觞,茉莉花开,290.0,https://y.qq.com/n/ryqq_v2/songDetail/108276524,未导入音源,,,108276524
+525,岁月神偷 (Demo),金玟岐,金玟岐作品集,165.0,https://y.qq.com/n/ryqq_v2/songDetail/5233361,未导入音源,,,5233361
+526,大浪淘沙,玄觞,茉莉花开,205.0,https://y.qq.com/n/ryqq_v2/songDetail/109009810,未导入音源,,,109009810
+527,新贵妃醉酒,李玉刚,新贵妃醉酒,279.0,https://y.qq.com/n/ryqq_v2/songDetail/9108824,未导入音源,,,9108824
+528,一百万个可能,虎二,一百万个可能,242.0,https://y.qq.com/n/ryqq_v2/songDetail/217181700,未导入音源,,,217181700
+529,百妖诀,奇然,百妖诀,249.0,https://y.qq.com/n/ryqq_v2/songDetail/217924720,未导入音源,,,217924720
+530,知否知否,胡夏 / 郁可唯,知否知否应是绿肥红瘦 电视剧原声带,276.0,https://y.qq.com/n/ryqq_v2/songDetail/225716644,未导入音源,,,225716644
+531,归去来兮,叶炫清,归去来兮,238.0,https://y.qq.com/n/ryqq_v2/songDetail/218277339,未导入音源,,,218277339
+532,自饰者,张碧晨,开往早晨的午夜,215.0,https://y.qq.com/n/ryqq_v2/songDetail/109210069,未导入音源,,,109210069
+533,君不见 (剧情版),艾辰 / 璟年 / 屿汐学长 / 麓七,君不见（剧情版）,371.0,https://y.qq.com/n/ryqq_v2/songDetail/216002492,未导入音源,,,216002492
+534,清明上河图,李玉刚,新贵妃醉酒,274.0,https://y.qq.com/n/ryqq_v2/songDetail/106696579,未导入音源,,,106696579
+535,一吻天荒,胡歌,轩辕剑之天之痕 电视剧原声带,252.0,https://y.qq.com/n/ryqq_v2/songDetail/1439470,未导入音源,,,1439470
+536,差一步,大壮,差一步,245.0,https://y.qq.com/n/ryqq_v2/songDetail/209378295,未导入音源,,,209378295
+537,故人叹,玄觞,,325.0,https://y.qq.com/n/ryqq_v2/songDetail/212587980,未导入音源,,专辑,212587980
+538,何以歌,Aki阿杰,何以歌,273.0,https://y.qq.com/n/ryqq_v2/songDetail/214973781,未导入音源,,,214973781
+539,却邪,小曲儿,却邪,211.0,https://y.qq.com/n/ryqq_v2/songDetail/102219379,未导入音源,,,102219379
+540,沉浮,清莞,清影独步 莞尔长歌,237.0,https://y.qq.com/n/ryqq_v2/songDetail/4752103,未导入音源,,,4752103
+541,风起天阑,河图,风起天阑,328.0,https://y.qq.com/n/ryqq_v2/songDetail/1647643,未导入音源,,,1647643
+542,峥嵘,徒有琴,有情霹雳II,231.0,https://y.qq.com/n/ryqq_v2/songDetail/105763408,未导入音源,,,105763408
+543,不害怕,张韶涵,全面沦陷,231.0,https://y.qq.com/n/ryqq_v2/songDetail/107673983,未导入音源,,,107673983
+544,启程,水木年华,启程,292.0,https://y.qq.com/n/ryqq_v2/songDetail/679329,未导入音源,,,679329
+545,梦开始的原点,薛之谦,深深爱过你,292.0,https://y.qq.com/n/ryqq_v2/songDetail/1257205,未导入音源,,,1257205
+546,前方,第一乐章,前方,200.0,https://y.qq.com/n/ryqq_v2/songDetail/228982759,未导入音源,,,228982759
+547,We Try,Chris Medina,We Try,184.0,https://y.qq.com/n/ryqq_v2/songDetail/227970550,未导入音源,,,227970550
+548,光年之外,G.E.M.邓紫棋,光年之外,235.0,https://y.qq.com/n/ryqq_v2/songDetail/200255722,未导入音源,,,200255722
+549,双刀 (Live),李瑞轩,中国新歌声 第4期,202.0,https://y.qq.com/n/ryqq_v2/songDetail/107902403,未导入音源,,,107902403
+550,时间的远方,张杰,时间的远方,264.0,https://y.qq.com/n/ryqq_v2/songDetail/228530683,未导入音源,,,228530683
+551,追梦人 (Live),张韶涵,歌手第二季 第7期,312.0,https://y.qq.com/n/ryqq_v2/songDetail/213196781,未导入音源,,,213196781
+552,追梦赤子心 (Live),张韶涵,歌手第二季 第9期,266.0,https://y.qq.com/n/ryqq_v2/songDetail/213374281,未导入音源,,,213374281
+553,一路之下 (Live),张靓颖,梦想的声音第三季 第12期,253.0,https://y.qq.com/n/ryqq_v2/songDetail/227524059,未导入音源,,,227524059
+554,东西 (Live),张靓颖,梦想的声音第三季 第11期,240.0,https://y.qq.com/n/ryqq_v2/songDetail/226852444,未导入音源,,,226852444
+555,听雪,张碧晨,烈火如歌 电视剧原声带,235.0,https://y.qq.com/n/ryqq_v2/songDetail/213291415,未导入音源,,,213291415
+556,倒数,G.E.M.邓紫棋,另一个童话,229.0,https://y.qq.com/n/ryqq_v2/songDetail/215540451,未导入音源,,,215540451
+557,去年夏天,王大毛,去年夏天,245.0,https://y.qq.com/n/ryqq_v2/songDetail/213910991,未导入音源,,,213910991
+558,38度6,黑龙,38度6,191.0,https://y.qq.com/n/ryqq_v2/songDetail/215686423,未导入音源,,,215686423
+559,孤勇者,陈奕迅,孤勇者,256.0,https://y.qq.com/n/ryqq_v2/songDetail/331839675,未导入音源,,,331839675
+560,可不可以,张紫豪,可不可以,240.0,https://y.qq.com/n/ryqq_v2/songDetail/213958134,未导入音源,,,213958134
+561,"Try Everything (From ""Zootopia""|Soundtrack)",Shakira,Zootopia (Original Motion Picture Soundtrack),196.0,https://y.qq.com/n/ryqq_v2/songDetail/105591618,未导入音源,,,105591618
+562,遥远的你,221小伙伴,遥远的你,216.0,https://y.qq.com/n/ryqq_v2/songDetail/223917676,未导入音源,,,223917676
+563,狐言,辰小弦 / 双笙 (陈元汐),狐言,221.0,https://y.qq.com/n/ryqq_v2/songDetail/202162194,未导入音源,,,202162194
+564,Faded,Alan Walker / Iselin Solheim,BRIT Awards 2017,212.0,https://y.qq.com/n/ryqq_v2/songDetail/200829959,未导入音源,,,200829959
+565,魑魅魍魉,茶理理理子,赵小肥的编曲作品集,211.0,https://y.qq.com/n/ryqq_v2/songDetail/201445586,未导入音源,,,201445586
+566,离人殇,赵方婧 / 音阙诗听,离人殇,201.0,https://y.qq.com/n/ryqq_v2/songDetail/202833118,未导入音源,,,202833118
+567,断弦歌,叶洛洛,断弦歌,273.0,https://y.qq.com/n/ryqq_v2/songDetail/220449973,未导入音源,,,220449973
+568,何曾惧,Vk / 五音Jw / Aki阿杰,何曾惧,194.0,https://y.qq.com/n/ryqq_v2/songDetail/213721751,未导入音源,,,213721751
+569,半途风华 (剧情版),O2O男团,默认专辑,280.0,https://y.qq.com/n/ryqq_v2/songDetail/214253263,未导入音源,,,214253263
+570,初心,张赫煊,镇魂 影视原声大碟,232.0,https://y.qq.com/n/ryqq_v2/songDetail/214161509,未导入音源,,,214161509
+571,千秋令,银临 / KBShinya,千秋令,201.0,https://y.qq.com/n/ryqq_v2/songDetail/213507242,未导入音源,,,213507242
+572,谢芳菲,双笙 (陈元汐),谢芳菲,216.0,https://y.qq.com/n/ryqq_v2/songDetail/224322445,未导入音源,,,224322445
+573,蓬蒿行,卡修Rui,卡修古风作品集,229.0,https://y.qq.com/n/ryqq_v2/songDetail/213446181,未导入音源,,,213446181
+574,说书人,香辣蟹老板,说书人,179.0,https://y.qq.com/n/ryqq_v2/songDetail/224430897,未导入音源,,,224430897
+575,愿望,胡彦斌,音乐密码,235.0,https://y.qq.com/n/ryqq_v2/songDetail/101592,未导入音源,,,101592
+576,楚留香《不染》,河图,楚留香《不染》,236.0,https://y.qq.com/n/ryqq_v2/songDetail/212971696,未导入音源,,,212971696
+577,昙华愿,少司命,昙华愿,235.0,https://y.qq.com/n/ryqq_v2/songDetail/213767168,未导入音源,,,213767168
+578,惊蛰,音阙诗听 / 王梓钰,二十四节气,241.0,https://y.qq.com/n/ryqq_v2/songDetail/214103695,未导入音源,,,214103695
+579,野子 (Live),苏运莹,第二季中国好歌曲十大金曲,268.0,https://y.qq.com/n/ryqq_v2/songDetail/102877693,未导入音源,,,102877693
+580,不说再见,好妹妹乐队,不说再见,296.0,https://y.qq.com/n/ryqq_v2/songDetail/105460886,未导入音源,,,105460886
+581,倔强,五月天,步步 自选作品辑 the Best of 1999-2013,263.0,https://y.qq.com/n/ryqq_v2/songDetail/5131925,未导入音源,,,5131925
+582,追梦赤子心,GALA,追梦痴子心,317.0,https://y.qq.com/n/ryqq_v2/songDetail/106682208,未导入音源,,,106682208
+583,年少有为,李荣浩,耳朵,279.0,https://y.qq.com/n/ryqq_v2/songDetail/218224537,未导入音源,,,218224537
+584,星星,牛奶咖啡,时间的光,251.0,https://y.qq.com/n/ryqq_v2/songDetail/7161343,未导入音源,,,7161343
+585,正义之道,黄渤,正义之道,214.0,https://y.qq.com/n/ryqq_v2/songDetail/101800745,未导入音源,,,101800745
+586,沙漠骆驼,展展与罗罗,沙漠骆驼,338.0,https://y.qq.com/n/ryqq_v2/songDetail/202827116,未导入音源,,,202827116
+587,望,张碧晨 / 赵丽颖,楚乔传 电视剧原声带,256.0,https://y.qq.com/n/ryqq_v2/songDetail/202908080,未导入音源,,,202908080
+588,半途风华 (纯歌版),O2O男团,【魔道祖师】半途风华【男角色群像原创曲】,256.0,https://y.qq.com/n/ryqq_v2/songDetail/204364432,未导入音源,,,204364432
+589,落（我拈来一缕春风）,艾辰,落,243.0,https://y.qq.com/n/ryqq_v2/songDetail/217600346,未导入音源,,,217600346
+590,凉城,任然,后继者,232.0,https://y.qq.com/n/ryqq_v2/songDetail/109391881,未导入音源,,,109391881
+591,可能否,珞晴,可能否,205.0,https://y.qq.com/n/ryqq_v2/songDetail/214341594,未导入音源,,,214341594
+592,太阳和野花,左卡乐队,我听见世界在说个不停,285.0,https://y.qq.com/n/ryqq_v2/songDetail/104949820,未导入音源,,,104949820
+593,理想,赵雷,吉姆餐厅,313.0,https://y.qq.com/n/ryqq_v2/songDetail/100641069,未导入音源,,,100641069
+594,海风,郝云,北京,244.0,https://y.qq.com/n/ryqq_v2/songDetail/1286525,未导入音源,,,1286525
+595,暗河,冯佳界,冯佳界作品2014,327.0,https://y.qq.com/n/ryqq_v2/songDetail/102445592,未导入音源,,,102445592
+596,大梦想家 (Live),TFBOYS,1826+开始·想象TFBOYS五周年演唱会,225.0,https://y.qq.com/n/ryqq_v2/songDetail/216386449,未导入音源,,,216386449
+597,We Won't be Falling,陈雪燃,镇魂 影视原声大碟,191.0,https://y.qq.com/n/ryqq_v2/songDetail/214089700,未导入音源,,,214089700
+598,改变,张靓颖,改变,227.0,https://y.qq.com/n/ryqq_v2/songDetail/972567,未导入音源,,,972567
+599,时间飞行,白宇 / 朱一龙,镇魂 影视原声大碟,186.0,https://y.qq.com/n/ryqq_v2/songDetail/214053967,未导入音源,,,214053967
+600,重生,王博文,重生,237.0,https://y.qq.com/n/ryqq_v2/songDetail/9068240,未导入音源,,,9068240
+601,纸短情长,烟把儿乐队,纸短情长,300.0,https://y.qq.com/n/ryqq_v2/songDetail/213470055,未导入音源,,,213470055
+602,带你去旅行,校长（张驰）,带你去旅行,225.0,https://y.qq.com/n/ryqq_v2/songDetail/203617292,未导入音源,,,203617292
+603,离人愁,李袁杰,离人愁,248.0,https://y.qq.com/n/ryqq_v2/songDetail/213107448,未导入音源,,,213107448
+604,逆光飞翔,范逸臣 Van Fan,爱闪亮 电视剧原声带,251.0,https://y.qq.com/n/ryqq_v2/songDetail/5075696,未导入音源,,,5075696
+605,学不会,香香,学不会,256.0,https://y.qq.com/n/ryqq_v2/songDetail/202660760,未导入音源,,,202660760
+606,因为一个人,张磊,因为一个人,316.0,https://y.qq.com/n/ryqq_v2/songDetail/202891299,未导入音源,,,202891299
+607,星月,王铮亮 / 郁可唯,楚乔传 电视剧原声带,275.0,https://y.qq.com/n/ryqq_v2/songDetail/202908082,未导入音源,,,202908082
+608,奇书,钟汉良,奇书,172.0,https://y.qq.com/n/ryqq_v2/songDetail/102705147,未导入音源,,,102705147
+609,信仰,梁凡 / 乌拉多恩,信仰,239.0,https://y.qq.com/n/ryqq_v2/songDetail/108788446,未导入音源,,,108788446
+610,我最响亮 (高潮版),许飞,雨夜,94.0,https://y.qq.com/n/ryqq_v2/songDetail/418727,未导入音源,,,418727
+611,整座城市的安慰,陈势安,非你不可,274.0,https://y.qq.com/n/ryqq_v2/songDetail/5030318,未导入音源,,,5030318
+612,从你的全世界路过,牛奶咖啡,从你的全世界路过,297.0,https://y.qq.com/n/ryqq_v2/songDetail/105561979,未导入音源,,,105561979
+613,逆流的泪,温岚,温岚 同名概念专辑,277.0,https://y.qq.com/n/ryqq_v2/songDetail/5028569,未导入音源,,,5028569
+614,谢谢你,李代沫,谢谢你,246.0,https://y.qq.com/n/ryqq_v2/songDetail/105036859,未导入音源,,,105036859
+615,暧昧,薛之谦,渡 The Crossing,312.0,https://y.qq.com/n/ryqq_v2/songDetail/201697348,未导入音源,,,201697348
+616,蒹葭,孙奇,我很酷,201.0,https://y.qq.com/n/ryqq_v2/songDetail/102357822,未导入音源,,,102357822
+617,光荣,BOBO,光荣,212.0,https://y.qq.com/n/ryqq_v2/songDetail/409173,未导入音源,,,409173
+618,剑心,张杰,古剑奇谭 电视原声带,252.0,https://y.qq.com/n/ryqq_v2/songDetail/7023937,未导入音源,,,7023937
+619,刚好遇见你,李玉刚,刚好遇见你,200.0,https://y.qq.com/n/ryqq_v2/songDetail/109191643,未导入音源,,,109191643
+620,唐人街,李宇春,唐人街,271.0,https://y.qq.com/n/ryqq_v2/songDetail/105404155,未导入音源,,,105404155
+621,梦一场,萧敬腾,爱的时刻自选辑,226.0,https://y.qq.com/n/ryqq_v2/songDetail/7096833,未导入音源,,,7096833
+622,囚鸟 (Remastered),彭羚,囚鸟 (Remastered),288.0,https://y.qq.com/n/ryqq_v2/songDetail/6978,未导入音源,,,6978
+623,浴火重生,阿兰,浴火重生,251.0,https://y.qq.com/n/ryqq_v2/songDetail/104779778,未导入音源,,,104779778
+624,会飞的鱼,陈昕,积木鱼陈昕歌曲精选,286.0,https://y.qq.com/n/ryqq_v2/songDetail/1952726,未导入音源,,,1952726
+625,梦不落,孙燕姿,完美的一天,226.0,https://y.qq.com/n/ryqq_v2/songDetail/97260,未导入音源,,,97260
+626,成长,胡彦斌,太歌,254.0,https://y.qq.com/n/ryqq_v2/songDetail/5127979,未导入音源,,,5127979
+627,追光者,岑宁儿,夏至未至 电视剧原声带,235.0,https://y.qq.com/n/ryqq_v2/songDetail/202773258,未导入音源,,,202773258
+628,裂缝中的阳光,林俊杰,因你 而在,228.0,https://y.qq.com/n/ryqq_v2/songDetail/5063367,未导入音源,,,5063367
+629,向世界尽头,羽泉,很羽泉,276.0,https://y.qq.com/n/ryqq_v2/songDetail/479175,未导入音源,,,479175
+630,消愁 (Live),毛不易,明日之子 第7期,179.0,https://y.qq.com/n/ryqq_v2/songDetail/203451421,未导入音源,,,203451421
+631,大鱼,双笙 (陈元汐),翻唱歌曲合集,319.0,https://y.qq.com/n/ryqq_v2/songDetail/107195909,未导入音源,,,107195909
+632,父亲,筷子兄弟,父亲,280.0,https://y.qq.com/n/ryqq_v2/songDetail/4829977,未导入音源,,,4829977
+633,向着光亮那方,许魏洲,向着光亮那方,270.0,https://y.qq.com/n/ryqq_v2/songDetail/106237038,未导入音源,,,106237038
+634,追,香香,追鱼传奇 电视剧原声带,277.0,https://y.qq.com/n/ryqq_v2/songDetail/104141231,未导入音源,,,104141231
+635,珍惜,李宇春,陆贞传奇 电视剧原声带,300.0,https://y.qq.com/n/ryqq_v2/songDetail/4814942,未导入音源,,,4814942
+636,你是谁,刘美麟 / Vai Mahina / Olivia Foa'i / Opetaia Foa'i / Matthew Ineleo,Moana (Original Motion Picture Soundtrack/Deluxe Edition),72.0,https://y.qq.com/n/ryqq_v2/songDetail/109295547,未导入音源,,,109295547
+637,潘帕斯之舞,李宇春,我的,246.0,https://y.qq.com/n/ryqq_v2/songDetail/410615,未导入音源,,,410615
+638,Fighter,Christina Aguilera,The Collection,251.0,https://y.qq.com/n/ryqq_v2/songDetail/1650702,未导入音源,,,1650702
+639,信仰之名,TFBOYS,青春修炼手册,226.0,https://y.qq.com/n/ryqq_v2/songDetail/9066745,未导入音源,,,9066745
+640,蜀绣 (春晚版),李宇春,蜀绣,281.0,https://y.qq.com/n/ryqq_v2/songDetail/102171692,未导入音源,,,102171692
+641,丑八怪,薛之谦,意外,248.0,https://y.qq.com/n/ryqq_v2/songDetail/5106429,未导入音源,,,5106429
+642,自己,蓬岛以左煮雪烧茶,自己,223.0,https://y.qq.com/n/ryqq_v2/songDetail/202982036,未导入音源,,,202982036
+643,认真的雪,薛之谦,薛之谦,259.0,https://y.qq.com/n/ryqq_v2/songDetail/1333803,未导入音源,,,1333803
+644,小幸运,双笙 (陈元汐),翻唱歌曲合集,290.0,https://y.qq.com/n/ryqq_v2/songDetail/105603181,未导入音源,,,105603181
+645,"Let It Go (From ""Frozen""|Single Version)",Demi Lovato,"Let It Go (from ""Frozen"")",226.0,https://y.qq.com/n/ryqq_v2/songDetail/5477052,未导入音源,,,5477052
+646,缘因我,金瀚,锦绣未央 电视剧原声带,231.0,https://y.qq.com/n/ryqq_v2/songDetail/109191360,未导入音源,,,109191360
+647,繁花,董真,三生三世十里桃花 电视剧原声专辑,225.0,https://y.qq.com/n/ryqq_v2/songDetail/200621546,未导入音源,,,200621546
+648,The Show,Lenka,Lenka,235.0,https://y.qq.com/n/ryqq_v2/songDetail/442826,未导入音源,,,442826
+649,长生,松阪牛,择天记 动画原声带,283.0,https://y.qq.com/n/ryqq_v2/songDetail/109131754,未导入音源,,,109131754
+650,怒放的生命 (2017新编曲版),汪峰,汪峰2017经典歌曲新编精选集,298.0,https://y.qq.com/n/ryqq_v2/songDetail/202163164,未导入音源,,,202163164
+651,蜗牛 (Live),周杰伦,范特西PLUS,238.0,https://y.qq.com/n/ryqq_v2/songDetail/718273,未导入音源,,,718273
+652,春天里,汪峰,信仰在空中飘扬,279.0,https://y.qq.com/n/ryqq_v2/songDetail/618107,未导入音源,,,618107
+653,南屏晚钟,徐小凤,别亦难,222.0,https://y.qq.com/n/ryqq_v2/songDetail/1405640,未导入音源,,,1405640
+654,Happy Hour,李宇春,我的,194.0,https://y.qq.com/n/ryqq_v2/songDetail/410612,未导入音源,,,410612
+655,逆世成局,马里奥,择天记 动画原声带,314.0,https://y.qq.com/n/ryqq_v2/songDetail/109131756,未导入音源,,,109131756
+656,注定,周笔畅 / 白举纲,择天记 电视剧原声带,241.0,https://y.qq.com/n/ryqq_v2/songDetail/202286212,未导入音源,,,202286212
+657,星辰,张杰,择天记 电视剧原声带,249.0,https://y.qq.com/n/ryqq_v2/songDetail/202286213,未导入音源,,,202286213
+658,你还要我怎样,薛之谦,意外,310.0,https://y.qq.com/n/ryqq_v2/songDetail/5106430,未导入音源,,,5106430
+659,微微一笑很倾城,杨洋,微微一笑很倾城 电视剧原声带,204.0,https://y.qq.com/n/ryqq_v2/songDetail/107903929,未导入音源,,,107903929
+660,一笑倾城,汪苏泷,微微一笑很倾城 电视剧原声带,231.0,https://y.qq.com/n/ryqq_v2/songDetail/108172834,未导入音源,,,108172834
+661,忘情水 (Live),刘德华,精彩音乐汇,202.0,https://y.qq.com/n/ryqq_v2/songDetail/201218688,未导入音源,,,201218688
+662,画心,张靓颖,画心,432.0,https://y.qq.com/n/ryqq_v2/songDetail/441134,未导入音源,,,441134
+663,蓝莲花,许巍,"时光, 漫步",270.0,https://y.qq.com/n/ryqq_v2/songDetail/1007827,未导入音源,,,1007827
+664,逆战,张杰,One Chance新歌+精选&2011这就是爱成都演唱会,231.0,https://y.qq.com/n/ryqq_v2/songDetail/5166863,未导入音源,,,5166863
+665,长安忆,双笙 (陈元汐),翻唱歌曲合集,280.0,https://y.qq.com/n/ryqq_v2/songDetail/102973047,未导入音源,,,102973047
+666,少年中国,李宇春,少年中国,283.0,https://y.qq.com/n/ryqq_v2/songDetail/667539,未导入音源,,,667539
+667,勇敢的心,汪峰,勇敢的心,301.0,https://y.qq.com/n/ryqq_v2/songDetail/398016,未导入音源,,,398016
+668,破晓,KANATA雪,破晓,252.0,https://y.qq.com/n/ryqq_v2/songDetail/107324577,未导入音源,,,107324577
+669,倔强的梦想,李行亮,点亮,285.0,https://y.qq.com/n/ryqq_v2/songDetail/5224989,未导入音源,,,5224989
+670,Be Strong,派伟俊,Be Strong,194.0,https://y.qq.com/n/ryqq_v2/songDetail/107408033,未导入音源,,,107408033
+671,我的功夫,李宇春,我的,271.0,https://y.qq.com/n/ryqq_v2/songDetail/410618,未导入音源,,,410618
+672,学会,孙燕姿,未完成,258.0,https://y.qq.com/n/ryqq_v2/songDetail/8139,未导入音源,,,8139
+673,帝都,萌萌哒天团,帝都,183.0,https://y.qq.com/n/ryqq_v2/songDetail/101835195,未导入音源,,,101835195
+674,白日梦想家,魏晨,白日梦想家,198.0,https://y.qq.com/n/ryqq_v2/songDetail/105394961,未导入音源,,,105394961
+675,存在,汪峰,生无所求,284.0,https://y.qq.com/n/ryqq_v2/songDetail/4829602,未导入音源,,,4829602
+676,心之焰,G.E.M.邓紫棋,心之焰,148.0,https://y.qq.com/n/ryqq_v2/songDetail/202612961,未导入音源,,,202612961
+677,阳光总在风雨后,许美静,都是夜归人,303.0,https://y.qq.com/n/ryqq_v2/songDetail/4830471,未导入音源,,,4830471
+678,山水之间,许嵩,不如吃茶去,276.0,https://y.qq.com/n/ryqq_v2/songDetail/7062415,未导入音源,,,7062415
+679,玉烛宝典,崔子格,锦绣未央 电视剧原声带,113.0,https://y.qq.com/n/ryqq_v2/songDetail/109191361,未导入音源,,,109191361
+680,天赋,唐嫣 / 罗晋,锦绣未央 电视剧原声带,277.0,https://y.qq.com/n/ryqq_v2/songDetail/109191357,未导入音源,,,109191357
+681,What Makes You Beautiful,One Direction,What Makes You Beautiful,198.0,https://y.qq.com/n/ryqq_v2/songDetail/963579,未导入音源,,,963579
+682,凉凉,杨宗纬 / 张碧晨,三生三世十里桃花 电视剧原声专辑,333.0,https://y.qq.com/n/ryqq_v2/songDetail/200380820,未导入音源,,,200380820
+683,思慕,郁可唯,三生三世十里桃花 电视剧原声专辑,307.0,https://y.qq.com/n/ryqq_v2/songDetail/200487081,未导入音源,,,200487081
+684,三生三世,张杰,三生三世十里桃花 电视剧原声专辑,257.0,https://y.qq.com/n/ryqq_v2/songDetail/200397365,未导入音源,,,200397365
+685,习惯了寂寞,牛奶咖啡,习惯了寂寞,305.0,https://y.qq.com/n/ryqq_v2/songDetail/644255,未导入音源,,,644255
+686,能走多远,刘美麟,Moana (Original Motion Picture Soundtrack/Deluxe Edition),163.0,https://y.qq.com/n/ryqq_v2/songDetail/109295540,未导入音源,,,109295540
+687,稻香,周杰伦,魔杰座,223.0,https://y.qq.com/n/ryqq_v2/songDetail/449205,未导入音源,,,449205
+688,青花瓷,周杰伦,我很忙,239.0,https://y.qq.com/n/ryqq_v2/songDetail/410316,未导入音源,,,410316
+689,年轮,张碧晨,花千骨 电视剧原声带,274.0,https://y.qq.com/n/ryqq_v2/songDetail/102677326,未导入音源,,,102677326
+690,难以启齿的柔弱,金志文,爱比不爱更寂寞,250.0,https://y.qq.com/n/ryqq_v2/songDetail/462620,未导入音源,,,462620
+691,越长大越孤单,牛奶咖啡,越长大越孤单,268.0,https://y.qq.com/n/ryqq_v2/songDetail/421379,未导入音源,,,421379
+692,彩云追月,石叔诚,中国管弦乐及小品系列-牧童短笛(中国钢琴作品),178.0,https://y.qq.com/n/ryqq_v2/songDetail/1383402,未导入音源,,,1383402
+693,桃花诺,G.E.M.邓紫棋,上古情歌 电视剧原声带,219.0,https://y.qq.com/n/ryqq_v2/songDetail/202553248,未导入音源,,,202553248
+694,我是莫阿娜,李琪 / 刘美麟,Moana (Original Motion Picture Soundtrack/Deluxe Edition),162.0,https://y.qq.com/n/ryqq_v2/songDetail/109295546,未导入音源,,,109295546
+695,再相遇,吴奇隆,孤星119,293.0,https://y.qq.com/n/ryqq_v2/songDetail/102483,未导入音源,,,102483
+696,天高地厚,信乐团,天高地厚,300.0,https://y.qq.com/n/ryqq_v2/songDetail/106643766,未导入音源,,,106643766
+697,青春年华,朱元冰,青春年华,275.0,https://y.qq.com/n/ryqq_v2/songDetail/105621772,未导入音源,,,105621772
+698,半壶纱,刘珂矣,半壶纱,221.0,https://y.qq.com/n/ryqq_v2/songDetail/7048773,未导入音源,,,7048773
+699,Everything Will Say Goodbye,张杰,Everything Will Say Goodbye,230.0,https://y.qq.com/n/ryqq_v2/songDetail/109566128,未导入音源,,,109566128
+700,Price Tag,Jessie J / B.o.B,Price Tag,222.0,https://y.qq.com/n/ryqq_v2/songDetail/1223401,未导入音源,,,1223401
+701,Green,李宇春 / 麦田守望者,Green,364.0,https://y.qq.com/n/ryqq_v2/songDetail/470774,未导入音源,,,470774
+702,向往,李健,为你而来,239.0,https://y.qq.com/n/ryqq_v2/songDetail/155116,未导入音源,,,155116
+703,海阔天空,信乐团,挑信 (新歌+精选),277.0,https://y.qq.com/n/ryqq_v2/songDetail/237154,未导入音源,,,237154
+704,一路逆风,G.E.M.邓紫棋,新的心跳,225.0,https://y.qq.com/n/ryqq_v2/songDetail/104895861,未导入音源,,,104895861
+705,Everything At Once,Lenka,538 Hitzone 64,158.0,https://y.qq.com/n/ryqq_v2/songDetail/4742701,未导入音源,,,4742701
+706,栀子花开,何炅 / 王诗龄,栀子花开 电影原声带,251.0,https://y.qq.com/n/ryqq_v2/songDetail/102699495,未导入音源,,,102699495
+707,忘了,孟庭苇,风中有朵雨做的云,259.0,https://y.qq.com/n/ryqq_v2/songDetail/106708882,未导入音源,,,106708882
+708,Unstoppable,Camila Mora,Ballerina (Original Motion Picture Soundtrack) [Explicit],256.0,https://y.qq.com/n/ryqq_v2/songDetail/200518781,未导入音源,,,200518781
+709,愿得一人心,李行亮,愿得一人心,277.0,https://y.qq.com/n/ryqq_v2/songDetail/4830911,未导入音源,,,4830911
+710,没有到不了的地方,魏晨,白日梦想家 II,201.0,https://y.qq.com/n/ryqq_v2/songDetail/105562039,未导入音源,,,105562039
+711,梦的颜色,井柏然,我和我的十七岁 电视原声带,203.0,https://y.qq.com/n/ryqq_v2/songDetail/107345993,未导入音源,,,107345993
+712,天若有情,A-Lin,天若有情,257.0,https://y.qq.com/n/ryqq_v2/songDetail/109009325,未导入音源,,,109009325
+713,青茫,白敬亭 / 李宏毅 / 丁冠森 / 赵文龙,青茫,276.0,https://y.qq.com/n/ryqq_v2/songDetail/106098085,未导入音源,,,106098085
+714,站在风的面前,多亮,没有更悲的伤,226.0,https://y.qq.com/n/ryqq_v2/songDetail/101185987,未导入音源,,,101185987
+715,曾经的你,许巍,每一刻都是崭新的,261.0,https://y.qq.com/n/ryqq_v2/songDetail/95199,未导入音源,,,95199
+716,野蛮生长,李宇春,长,215.0,https://y.qq.com/n/ryqq_v2/songDetail/105462126,未导入音源,,,105462126
+717,追 (Live),徐漫侨（徐苑）,中国好歌曲第三季 第4期,158.0,https://y.qq.com/n/ryqq_v2/songDetail/105588685,未导入音源,,,105588685
+718,宁夏 (Live),梁静茹,梦想星搭档第二季 公益盛典,202.0,https://y.qq.com/n/ryqq_v2/songDetail/102174363,未导入音源,,,102174363
+719,飞越的心,孙楠,飞越的心,227.0,https://y.qq.com/n/ryqq_v2/songDetail/5106688,未导入音源,,,5106688
+720,光 (Live),光良,台北下着雨的星期天,206.0,https://y.qq.com/n/ryqq_v2/songDetail/1198788,未导入音源,,,1198788
+721,那个远方,陈楚生,旋风少女 电视剧原声带,276.0,https://y.qq.com/n/ryqq_v2/songDetail/102702337,未导入音源,,,102702337
+722,See You Again,Wiz Khalifa / Charlie Puth,Nine Track Mind,229.0,https://y.qq.com/n/ryqq_v2/songDetail/105539549,未导入音源,,,105539549
+723,日不落,蔡依林,特务J,228.0,https://y.qq.com/n/ryqq_v2/songDetail/407046,未导入音源,,,407046
+724,匆匆那年,王菲,匆匆那年,240.0,https://y.qq.com/n/ryqq_v2/songDetail/9103820,未导入音源,,,9103820
+725,时间煮雨,吴亦凡,小时代3：刺金时代 电影原声带,248.0,https://y.qq.com/n/ryqq_v2/songDetail/7079906,未导入音源,,,7079906
+726,青春修炼手册,TFBOYS,青春修炼手册,263.0,https://y.qq.com/n/ryqq_v2/songDetail/7094168,未导入音源,,,7094168
+727,随它吧 (Mandarin End Credit Version),姚贝娜,Let It Go The Complete Set (From “Frozen”),227.0,https://y.qq.com/n/ryqq_v2/songDetail/5335249,未导入音源,,,5335249
+728,Baby,Justin Bieber / Ludacris,Ultimate R&B Love 2012: The Essential Collection,216.0,https://y.qq.com/n/ryqq_v2/songDetail/4781157,未导入音源,,,4781157
+729,魔法城堡,TFBOYS,魔法城堡,257.0,https://y.qq.com/n/ryqq_v2/songDetail/5224172,未导入音源,,,5224172
+730,梦想起航,TFBOYS,Heart梦·出发,244.0,https://y.qq.com/n/ryqq_v2/songDetail/5658166,未导入音源,,,5658166
+731,左手右手,杨沛宜,喜羊羊与灰太狼之虎虎生威 电影原声大碟,161.0,https://y.qq.com/n/ryqq_v2/songDetail/650973,未导入音源,,,650973
+732,再不疯狂我们就老了 (Live),李宇春,2013江苏卫视春晚,78.0,https://y.qq.com/n/ryqq_v2/songDetail/4748163,未导入音源,,,4748163
+733,下个，路口，见,李宇春,Chris Lee 同名专辑,210.0,https://y.qq.com/n/ryqq_v2/songDetail/625008,未导入音源,,,625008
+734,滴答,侃侃,北京爱情故事 电视剧原声带,228.0,https://y.qq.com/n/ryqq_v2/songDetail/1113312,未导入音源,,,1113312
+735,You Know It's About You,Magical Thinker / Wrabel,Ballerina (Original Motion Picture Soundtrack) [Explicit],223.0,https://y.qq.com/n/ryqq_v2/songDetail/200518777,未导入音源,,,200518777
+736,我要的世界,萧亚轩,1087,262.0,https://y.qq.com/n/ryqq_v2/songDetail/105304294,未导入音源,,,105304294
+737,我最响亮,许飞,也许，飞,247.0,https://y.qq.com/n/ryqq_v2/songDetail/106507603,未导入音源,,,106507603
+738,我的天空 (Unplugged),南征北战NZBZ,我的天空,238.0,https://y.qq.com/n/ryqq_v2/songDetail/102791599,未导入音源,,,102791599
+739,梦想启动,周杰伦,十二新作,205.0,https://y.qq.com/n/ryqq_v2/songDetail/3586264,未导入音源,,,3586264
+740,光芒,F.I.R.飞儿乐团,飞儿乐团,217.0,https://y.qq.com/n/ryqq_v2/songDetail/233558,未导入音源,,,233558
+741,北京东路的日子,南京外国语学校2010届高三(6)班学生,,,,未导入音源,,QQ 标识、专辑、时长、QQ 链接,87521492
+742,Lemon Tree,Fool's Garden,Lemon Tree,191.0,https://y.qq.com/n/ryqq_v2/songDetail/9177047,未导入音源,,,9177047
+743,A Little Love,郝红叶,,,,未导入音源,,QQ 标识、专辑、时长、QQ 链接,211211132
+744,Shine Your Way,Owl City / Yuna,The Croods,207.0,https://y.qq.com/n/ryqq_v2/songDetail/102443074,未导入音源,,,102443074
+745,Never Say Never (Acoustic Version),Justin Bieber / Jaden,My Worlds - The Collection,223.0,https://y.qq.com/n/ryqq_v2/songDetail/1208935,未导入音源,,,1208935
+746,Fly,Avril Lavigne,Fly,186.0,https://y.qq.com/n/ryqq_v2/songDetail/102951864,未导入音源,,,102951864
+747,最初的梦想,范玮琪,最初的梦想,296.0,https://y.qq.com/n/ryqq_v2/songDetail/99247,未导入音源,,,99247
+748,最后一击,陈梓童,最后一击,210.0,https://y.qq.com/n/ryqq_v2/songDetail/6394638,未导入音源,,,6394638
+749,Someone's Watching Over Me,Hilary Duff,Hilary Duff,251.0,https://y.qq.com/n/ryqq_v2/songDetail/914562,未导入音源,,,914562
+750,多亮,多亮,多亮,184.0,https://y.qq.com/n/ryqq_v2/songDetail/109716016,未导入音源,,,109716016
+751,仰望星空,张杰,明天过后,264.0,https://y.qq.com/n/ryqq_v2/songDetail/440823,未导入音源,,,440823
+752,隐形的翅膀,张韶涵,潘朵拉,224.0,https://y.qq.com/n/ryqq_v2/songDetail/100378,未导入音源,,,100378
+753,明天会更好,卓依婷,校园青春乐2,279.0,https://y.qq.com/n/ryqq_v2/songDetail/653049,未导入音源,,,653049
+754,明天，你好 (Live),莫茜茜,中国新声代第一季 第6期,209.0,https://y.qq.com/n/ryqq_v2/songDetail/4977623,未导入音源,,,4977623
+755,淋雨一直走,张韶涵,有形的翅膀,204.0,https://y.qq.com/n/ryqq_v2/songDetail/4830917,未导入音源,,,4830917
+756,看得最远的地方,张韶涵,第5季,247.0,https://y.qq.com/n/ryqq_v2/songDetail/633543,未导入音源,,,633543
+757,最初的信仰,沙宝亮,男人好难,233.0,https://y.qq.com/n/ryqq_v2/songDetail/5015772,未导入音源,,,5015772
+758,坚强,马天宇,飞,254.0,https://y.qq.com/n/ryqq_v2/songDetail/419767,未导入音源,,,419767
+759,梦在前方,林志颖,梦在前方,221.0,https://y.qq.com/n/ryqq_v2/songDetail/4866139,未导入音源,,,4866139
+760,追风少年,吴奇隆,追风少年,229.0,https://y.qq.com/n/ryqq_v2/songDetail/105732102,未导入音源,,,105732102
+761,勋章,鹿晗,勋章,215.0,https://y.qq.com/n/ryqq_v2/songDetail/104780330,未导入音源,,,104780330
+762,We Are Young (feat. Janelle Monáe),Fun. / Janelle Monáe,Some Nights,250.0,https://y.qq.com/n/ryqq_v2/songDetail/4830625,未导入音源,,,4830625
+763,和你一样,李宇春,N+1 Evolution,307.0,https://y.qq.com/n/ryqq_v2/songDetail/459684,未导入音源,,,459684
+764,我的梦,张靓颖,我的梦,219.0,https://y.qq.com/n/ryqq_v2/songDetail/105044366,未导入音源,,,105044366
+765,无畏,关喆,足矣,273.0,https://y.qq.com/n/ryqq_v2/songDetail/109240707,未导入音源,,,109240707
+766,海洋之心 (吉克隽逸版),吉克隽逸,Moana (Original Motion Picture Soundtrack/Deluxe Edition),175.0,https://y.qq.com/n/ryqq_v2/songDetail/109295551,未导入音源,,,109295551
+767,离天空最近的地方,张恒远,黑色翅膀,230.0,https://y.qq.com/n/ryqq_v2/songDetail/108882001,未导入音源,,,108882001

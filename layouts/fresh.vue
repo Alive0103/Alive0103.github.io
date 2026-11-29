@@ -3,10 +3,6 @@ import type { Post } from 'valaxy'
 import { useFrontmatter, usePostTitle, useSiteConfig } from 'valaxy'
 import { computed } from 'vue'
 
-/**
- * 新鲜事板块：按 pages/<folder>/ 下的日期命名 md 聚合为倒序时间轴。
- * md 里写 `layout: fresh` + `folder: fresh` 即可。
- */
 const fm = useFrontmatter<{
   folder?: string
   description?: string
@@ -20,10 +16,11 @@ const folder = computed(() => fm.value.folder || 'fresh')
 <template>
   <YunLayoutWrapper>
     <div class="fresh-page">
-      <YunPageHeader :title="title" :icon="fm.icon || 'i-ri-newspaper-line'" />
-      <p v-if="fm.description" class="fresh-page__desc">
-        {{ fm.description }}
-      </p>
+      <header class="fresh-page__header">
+        <p class="fresh-page__eyebrow">科技 · 商业 · 市场</p>
+        <h1>{{ title }}</h1>
+        <p class="fresh-page__desc">{{ fm.description }}</p>
+      </header>
 
       <FreshTimeline :folder="folder" />
 
@@ -38,15 +35,32 @@ const folder = computed(() => fm.value.folder || 'fresh')
 <style lang="scss">
 .fresh-page {
   width: 100%;
-  max-width: 960px;
+  max-width: 1040px;
   margin: 0 auto;
   padding: 0 1.25rem;
 
-  &__desc {
-    margin-bottom: 1.75rem;
+  &__header {
+    padding: 3.5rem 0 2.5rem;
     text-align: center;
+
+    h1 {
+      margin: 0.75rem 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+  }
+
+  &__eyebrow {
+    color: var(--va-c-primary);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+  }
+
+  &__desc {
     color: var(--va-c-text-light);
     font-size: 0.875rem;
+    line-height: 1.8;
   }
 
   &__comment {

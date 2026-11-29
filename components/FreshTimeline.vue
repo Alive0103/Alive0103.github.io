@@ -1,370 +1,246 @@
-<script lang="ts" setup>
+<script setup lang="ts">
 import type { Post } from 'valaxy'
 import { usePageList, useValaxyI18n } from 'valaxy'
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 
-/**
- * 日报 frontmatter 字段：
- * - description  一句话导语（卡片背面标题）
- * - highlights   当日热点标题数组，展示在卡片正面
- */
-type FreshPost = Post & { description?: string, highlights?: string[] }
-
-const props = defineProps<{
-  /** 要聚合的目录（相对 pages 根） */
-  folder: string
-}>()
-
-/** 正面最多展示的热点条数 */
-const VISIBLE = 4
-
-interface Entry {
-  path: string
-  day: string
-  month: string
-  weekday: string
-  year: number
-  headline: string
-  highlights: string[]
-  rest: number
-  digest: string
+type FreshPost = Post & {
+  type?: 'daily' | 'weekly'
+  description?: string
+  highlights?: string[]
+  topics?: string[]
+  itemCount?: number
+  periodStart?: string
+  periodEnd?: string
 }
 
+const props = defineProps<{ folder: string }>()
 const { $tO } = useValaxyI18n()
 const pageList = usePageList()
+const edition = ref('全部')
+const topic = ref('全部领域')
+const editions = ['全部', '日报', '周报']
+const topics = ['全部领域', '大模型', '程序员', '科技', '客服与对话', '投资', '股票证券']
+const formatDate = (value: string | Date) => new Date(value).toLocaleDateString('zh-CN', {
+  timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit',
+})
 
-const items = computed<Entry[]>(() => pageList.value
-  .filter(post => post.path?.startsWith(`/${props.folder}/`) && !post.path!.endsWith('/'))
+const items = computed(() => (pageList.value as FreshPost[])
+  .filter(post => post.path?.startsWith(`/${props.folder}/`) && !post.path.endsWith('/') && !post.draft)
   .sort((a, b) => +new Date(b.date!) - +new Date(a.date!))
-  .map((post: FreshPost) => {
-    const date = new Date(post.date!)
-    const highlights = post.highlights ?? []
-    return {
-      path: post.path!,
-      day: String(date.getDate()).padStart(2, '0'),
-      month: date.toLocaleDateString('zh-CN', { month: 'short' }),
-      weekday: date.toLocaleDateString('zh-CN', { weekday: 'short' }),
-      year: date.getFullYear(),
-      headline: post.description || $tO(post.title ?? ''),
-      highlights: highlights.slice(0, VISIBLE),
-      rest: Math.max(highlights.length - VISIBLE, 0),
-      digest: post.excerpt?.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() || '',
-    }
-  }))
+  .map(post => ({
+    path: post.path!,
+    title: $tO(post.title ?? ''),
+    edition: post.type === 'weekly' ? '周报' : '日报',
+    date: new Date(post.date!).toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai', year: 'numeric', month: 'long', day: 'numeric' }),
+    period: post.type === 'weekly' ? `${formatDate(post.periodStart!)} — ${formatDate(post.periodEnd!)}` : '',
+    description: post.description,
+    highlights: post.highlights ?? [],
+    topics: post.topics ?? [],
+    count: post.itemCount,
+  })))
 
-const groups = computed(() => [...items.value
-  .reduce((acc, item) => acc.set(item.year, [...acc.get(item.year) ?? [], item]), new Map<number, Entry[]>())
-  .entries()]
-  .sort((a, b) => b[0] - a[0]))
+const filtered = computed(() => items.value.filter(item =>
+  (edition.value === '全部' || item.edition === edition.value)
+  && (topic.value === '全部领域' || item.topics.includes(topic.value)),
+))
 </script>
 
 <template>
   <div class="fresh">
-    <section v-for="[year, list] in groups" :key="year" class="fresh__group">
-      <h2 class="fresh__year">
-        {{ year }}
-      </h2>
+    <div class="fresh__toolbar">
+      <div class="fresh__editions" role="group" aria-label="简报类型">
+        <button
+          v-for="label in editions" :key="label" type="button"
+          :aria-pressed="edition === label" @click="edition = label"
+        >
+          {{ label }}
+        </button>
+      </div>
+      <p>每日看热点 · 每周看趋势</p>
+    </div>
 
-      <AppLink v-for="item in list" :key="item.path" :to="item.path" class="fresh-card">
-        <div class="fresh-card__inner">
-          <div class="fresh-card__front">
-            <div class="fresh-card__date">
-              <span class="fresh-card__day">{{ item.day }}</span>
-              <span class="fresh-card__month">{{ item.month }}</span>
-              <span class="fresh-card__weekday">{{ item.weekday }}</span>
-            </div>
+    <div class="fresh__topics" role="group" aria-label="关注领域">
+      <button
+        v-for="label in topics" :key="label" type="button"
+        :aria-pressed="topic === label" @click="topic = label"
+      >
+        {{ label }}
+      </button>
+    </div>
 
-            <div class="fresh-card__main">
-              <ul class="fresh-card__highlights">
-                <li v-for="(topic, i) in item.highlights" :key="i">
-                  {{ topic }}
-                </li>
-              </ul>
-              <span v-if="item.rest" class="fresh-card__rest">还有 {{ item.rest }} 条</span>
-            </div>
-          </div>
-
-          <div class="fresh-card__back">
-            <span class="fresh-card__back-tag">{{ item.month }}{{ item.day }} 日报</span>
-            <p class="fresh-card__headline">
-              {{ item.headline }}
-            </p>
-            <p class="fresh-card__digest">
-              {{ item.digest }}
-            </p>
-            <span class="fresh-card__more">阅读全文 →</span>
-          </div>
+    <div class="fresh__issues" aria-live="polite">
+      <article
+        v-for="(item, index) in filtered" :key="item.path"
+        class="fresh-issue" :class="{ 'fresh-issue--lead': index === 0 }"
+      >
+        <div class="fresh-issue__meta">
+          <span class="fresh-issue__edition" :class="{ 'fresh-issue__edition--weekly': item.edition === '周报' }">
+            {{ item.edition }}
+          </span>
+          <span>{{ item.period || item.date }}</span>
+          <span v-if="item.count">{{ item.count }} 条要闻</span>
+          <span v-if="index === 0" class="fresh-issue__latest">最近一期</span>
         </div>
-      </AppLink>
-    </section>
 
-    <p v-if="!items.length" class="fresh__empty">
-      「{{ folder }}」下还没有日报，在 <code>pages/{{ folder }}/YYYY-MM-DD.md</code> 里写即可。
-    </p>
+        <h2><AppLink :to="item.path">{{ item.title }}</AppLink></h2>
+        <p class="fresh-issue__intro">{{ item.description }}</p>
+        <ul class="fresh-issue__headlines">
+          <li v-for="headline in item.highlights.slice(0, 6)" :key="headline">{{ headline }}</li>
+        </ul>
+
+        <div class="fresh-issue__footer">
+          <div class="fresh-issue__tags">
+            <span v-for="label in item.topics" :key="label">{{ label }}</span>
+          </div>
+          <AppLink :to="item.path" class="fresh-issue__read" :aria-label="`阅读${item.title}`">
+            阅读{{ item.edition }} <span aria-hidden="true">↗</span>
+          </AppLink>
+        </div>
+      </article>
+    </div>
+    <p v-if="!filtered.length" class="fresh__empty">这个栏目还没有简报，先看看其他领域。</p>
   </div>
 </template>
 
-<style lang="scss">
+<style scoped lang="scss">
 .fresh {
-  position: relative;
-  max-width: 720px;
-  margin: 0 auto;
-  padding-left: 2rem;
-
-  &::before {
-    content: '';
-    position: absolute;
-    top: 0.75rem;
-    bottom: 0.75rem;
-    left: 0.4rem;
-    width: 1px;
-    background-color: var(--va-c-bg-soft);
+  button {
+    cursor: pointer;
+    font: inherit;
   }
 
-  &__group + &__group {
-    margin-top: 2rem;
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--va-c-primary);
+    outline-offset: 4px;
   }
 
-  &__year {
-    position: relative;
-    margin: 0 0 1rem;
-    color: var(--va-c-text-light);
-    font-size: 0.8125rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--va-c-divider);
 
-    &::before {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: -1.75rem;
-      width: 0.5rem;
-      height: 0.5rem;
-      border: 2px solid var(--va-c-bg-light);
-      border-radius: 50%;
-      background-color: var(--va-c-primary);
-      transform: translate(-50%, -50%);
+    p {
+      color: var(--va-c-text-light);
+      font-size: 0.75rem;
     }
   }
 
-  &__empty {
-    padding: 3rem 1rem;
-    text-align: center;
-    color: var(--va-c-text-light);
-    font-size: 0.875rem;
+  &__editions,
+  &__topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    button {
+      padding: 0.375rem 0.875rem;
+      border-radius: 0.25rem;
+      color: var(--va-c-text-light);
+      font-size: 0.8125rem;
+    }
+
+    button[aria-pressed='true'] {
+      background: var(--va-c-bg-soft);
+      color: var(--va-c-primary);
+    }
   }
+
+  &__editions button { font-weight: 600; }
+  &__topics { padding: 1rem 0 1.5rem; }
+  &__issues { display: grid; gap: 1.5rem; }
+  &__empty { padding: 4rem 1rem; color: var(--va-c-text-light); text-align: center; }
 }
 
-.fresh-card {
-  position: relative;
-  display: block;
-  perspective: 1600px;
+.fresh-issue {
+  padding: 1.75rem;
+  border: 1px solid var(--va-c-divider);
+  border-radius: 0.75rem;
+  background: var(--va-c-bg-light);
 
-  & + & {
-    margin-top: 1rem;
-  }
+  &--lead { border-top: 3px solid var(--va-c-primary); }
 
-  &::before {
-    content: '';
-    position: absolute;
-    top: 2rem;
-    left: -1.75rem;
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background-color: var(--va-c-primary);
-    transform: translate(-50%, -50%);
-    transition: transform 0.3s ease;
-  }
-
-  &:hover::before {
-    transform: translate(-50%, -50%) scale(1.6);
-  }
-
-  &__inner {
-    position: relative;
-    height: 100%;
-    min-height: 11.5rem;
-    transform-style: preserve-3d;
-    transition: transform 0.6s cubic-bezier(0.4, 0.1, 0.2, 1);
-  }
-
-  &:hover &__inner {
-    transform: rotateY(180deg);
-  }
-
-  &__front,
-  &__back {
-    overflow: hidden;
-    border-radius: 0.875rem;
-    background-color: var(--va-c-bg-light);
-    box-shadow: 0 1px 3px rgb(0 0 0 / 8%);
-    -webkit-backface-visibility: hidden;
-    backface-visibility: hidden;
-    transition: box-shadow 0.3s ease;
-  }
-
-  &:hover &__front,
-  &:hover &__back {
-    box-shadow: 0 12px 30px rgb(0 0 0 / 14%);
-  }
-
-  &__front {
-    display: grid;
-    grid-template-columns: 4.25rem 1fr;
-    gap: 1.125rem;
-    height: 100%;
-    padding: 1.125rem 1.25rem;
-  }
-
-  &__date {
+  &__meta {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
-    padding-right: 1.125rem;
-    border-right: 1px solid var(--va-c-bg-soft);
-  }
-
-  &__day {
-    color: var(--va-c-text);
-    font-size: 1.75rem;
-    font-weight: 600;
-    line-height: 1.1;
-  }
-
-  &__month,
-  &__weekday {
+    gap: 0.75rem;
     color: var(--va-c-text-light);
-    font-size: 0.6875rem;
-    line-height: 1.6;
-  }
-
-  &__main {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.5rem;
-    min-width: 0;
-  }
-
-  &__highlights {
-    display: flex;
-    flex-direction: column;
-    gap: 0.375rem;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-
-    li {
-      position: relative;
-      padding-left: 0.875rem;
-      color: var(--va-c-text);
-      font-size: 0.875rem;
-      line-height: 1.6;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-
-      &::before {
-        content: '';
-        position: absolute;
-        top: 0.6rem;
-        left: 0;
-        width: 0.3125rem;
-        height: 0.3125rem;
-        border-radius: 50%;
-        background-color: var(--va-c-primary);
-      }
-    }
-  }
-
-  &__rest {
-    align-self: flex-start;
-    padding: 0.0625rem 0.5rem;
-    border-radius: 0.25rem;
-    background-color: var(--va-c-bg-soft);
-    color: var(--va-c-text-light);
-    font-size: 0.6875rem;
-  }
-
-  &__back {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 0.5rem;
-    padding: 1.25rem 1.5rem;
-    transform: rotateY(180deg);
-  }
-
-  &__back-tag {
-    align-self: flex-start;
-    padding: 0.125rem 0.5rem;
-    border-radius: 0.25rem;
-    background-color: var(--va-c-primary);
-    color: #fff;
-    font-size: 0.6875rem;
-    letter-spacing: 0.05em;
-  }
-
-  &__headline {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
-    color: var(--va-c-text);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    line-height: 1.5;
-  }
-
-  &__digest {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    overflow: hidden;
-    color: var(--va-c-text-light);
-    font-size: 0.8125rem;
-    line-height: 1.75;
-  }
-
-  &__more {
-    margin-top: 0.125rem;
-    color: var(--va-c-primary);
     font-size: 0.75rem;
   }
 
+  &__edition {
+    padding: 0.125rem 0.5rem;
+    background: var(--va-c-bg-soft);
+    color: var(--va-c-primary);
+    font-weight: 600;
+
+    &--weekly { color: var(--va-c-text); }
+  }
+
+  &__latest { margin-left: auto; color: var(--va-c-primary); }
+
+  h2 {
+    margin: 1rem 0 0.75rem;
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.5;
+    text-wrap: balance;
+
+    a { color: var(--va-c-text); }
+    a:hover { color: var(--va-c-primary); }
+  }
+
+  &__intro {
+    margin: 0;
+    color: var(--va-c-text-light);
+    font-size: 0.875rem;
+    line-height: 1.9;
+  }
+
+  &__headlines {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem 2rem;
+    margin: 1.25rem 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.875rem;
+    line-height: 1.7;
+
+    li { padding-left: 0.875rem; border-left: 2px solid var(--va-c-divider); }
+  }
+
+  &__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--va-c-divider);
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    color: var(--va-c-text-light);
+    font-size: 0.6875rem;
+  }
+
+  &__read { color: var(--va-c-primary); font-size: 0.8125rem; white-space: nowrap; }
+
   @media (max-width: 639px) {
-    &__front {
-      grid-template-columns: 3.25rem 1fr;
-      gap: 0.875rem;
-      padding: 1rem;
-    }
-
-    &__date {
-      padding-right: 0.75rem;
-    }
-
-    &__day {
-      font-size: 1.375rem;
-    }
-
-    &__back {
-      padding: 1rem 1.125rem;
-    }
+    padding: 1.125rem;
+    &__headlines { grid-template-columns: 1fr; }
+    &__latest { margin-left: 0; }
   }
 }
 
 @media (max-width: 639px) {
-  .fresh {
-    padding-left: 1.5rem;
-  }
-
-  .fresh-card::before,
-  .fresh__year::before {
-    left: -1.25rem;
-  }
+  .fresh__toolbar p { display: none; }
 }
 </style>

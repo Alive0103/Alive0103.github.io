@@ -1,14 +1,11 @@
 ---
-title: 世界
+layout: world
+title: 留言板
 icon: i-ri-earth-line
-comment: false
 sidebar: false
 aside: false
-categories: 世界
+description: 世界很大，很高兴在这里遇见你。留下一句话，让它成为这里的一道回声。
+# 背景图放到 public/images/ 后，在这里填写 /images/文件名。
+boardBackground: ''
 ---
-
-记录一些见闻与思考。
-
-> 每一段旅途都是一次与世界的对话。
-
 

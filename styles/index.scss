@@ -17,6 +17,21 @@
   }
 }
 
+.markdown-body.fresh-brief {
+  font-size: 0.9375rem;
+  line-height: 1.9;
+
+  h2 {
+    margin-top: 2.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--va-c-divider);
+    font-size: 1.25rem;
+  }
+
+  li + li { margin-top: 1rem; }
+  li > p { margin: 0.5rem 0; }
+}
+
 .site-author-intro {
   white-space: pre-line;
 }
