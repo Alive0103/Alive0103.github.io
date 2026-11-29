@@ -24,7 +24,7 @@
   margin-bottom: 0;
 }
 
-:global(html.dark) .podcast-thought {
+html.dark .podcast-thought {
   color: #c4a2ed;
 }
 </style>
