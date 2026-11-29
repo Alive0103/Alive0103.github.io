@@ -11,6 +11,7 @@ const safelist = [
   'i-ri-quill-pen-line',
   'i-ri-newspaper-line',
   'i-ri-book-2-line',
+  'i-ri-music-2-line',
   'i-ri-gallery-view',
   'i-ri-gallery-line',
   'i-ri-link',
@@ -65,6 +66,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         icon: 'i-ri-book-2-line',
       },
       {
+        text: '音乐',
+        link: '/music/',
+        icon: 'i-ri-music-2-line',
+      },
+      {
         text: '项目',
         link: '/projects/',
         icon: 'i-ri-code-box-line',
@@ -80,7 +86,7 @@ export default defineValaxyConfig<UserThemeConfig>({
         icon: 'i-ri-genderless-line',
       },
       {
-        text: '看世界',
+        text: '留言板',
         link: '/world/',
         icon: 'i-ri-earth-line',
       },
@@ -117,6 +123,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         color: '#B0793A',
       },
       {
+        name: '音乐',
+        url: '/music/',
+        icon: 'i-ri-music-2-line',
+        color: '#D2694A',
+      },
+      {
         name: '项目',
         url: '/projects/',
         icon: 'i-ri-code-box-line',
@@ -135,7 +147,7 @@ export default defineValaxyConfig<UserThemeConfig>({
         color: 'dodgerblue',
       },
       {
-        name: '看世界',
+        name: '留言板',
         url: '/world/',
         icon: 'i-ri-earth-line',
         color: '#E74C3C',
