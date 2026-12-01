@@ -1,12 +1,13 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
 import type { Component } from 'vue'
-import { useRoute } from 'vue-router'
+import { isNavigationFailure, NavigationFailureType, useRoute, useRouter } from 'vue-router'
 import { petLines } from '../data/pet-lines'
 
 type Point = { x: number, y: number }
 
 const route = useRoute()
+const router = useRouter()
 const stage = ref<HTMLElement>()
 const pet = ref<HTMLElement>()
 const handle = ref<HTMLButtonElement>()
@@ -25,6 +26,7 @@ let compact: MediaQueryList
 let motion: MediaQueryList
 let gesture: { id: number, origin: Point, offset: Point } | undefined
 let moved = false
+let stopGreetings: () => void
 
 const dockStyle = computed(() => {
   const x = position.value.x * 100
@@ -79,16 +81,7 @@ function tuckAway() {
   handle.value?.focus({ preventScroll: true })
 }
 
-function interact(event: MouseEvent) {
-  if (moved && event.detail) return
-  if (!open.value) {
-    setOpen(true)
-    save()
-    return
-  }
-  if (status.value === 'error') return void load()
-  if (status.value !== 'ready') return
-  const group = petLines[route.path.split('/')[1]] ?? petLines.home
+function speak(group: string[]) {
   const choices = group.length > 1 ? group.filter(line => line !== previousLine) : group
   previousLine = choices[Math.floor(Math.random() * choices.length)]
   quiet()
@@ -96,6 +89,23 @@ function interact(event: MouseEvent) {
   pose.value = 'tap'
   poseTimer = window.setTimeout(() => { pose.value = 'idle' }, 800)
   bubbleTimer = window.setTimeout(() => { message.value = '' }, 5000)
+}
+
+function greet(path: string) {
+  const section = path.split('/')[1]
+  if (section === 'essays' || section === 'posts') speak(petLines[section])
+  else quiet()
+}
+
+function interact(event: MouseEvent) {
+  if (moved && event.detail) return
+  if (!open.value) {
+    setOpen(true)
+    save()
+  } else if (status.value === 'error') {
+    void load()
+  }
+  speak(petLines[route.path.split('/')[1]] ?? petLines.home)
 }
 
 function grab(event: PointerEvent) {
@@ -151,15 +161,20 @@ function look(event: PointerEvent) {
   })
 }
 
-watch(() => route.path, quiet)
 onMounted(() => {
   compact = matchMedia('(max-width: 640px)')
   motion = matchMedia('(prefers-reduced-motion: no-preference)')
   restore()
+  greet(route.path)
+  stopGreetings = router.afterEach((to, from, failure) => {
+    const reopened = !to.hash && isNavigationFailure(failure, NavigationFailureType.duplicated)
+    if ((!failure && to.path !== from.path) || reopened) greet(to.path)
+  })
   compact.addEventListener('change', restore)
   window.addEventListener('pointermove', look, { passive: true })
 })
 onBeforeUnmount(() => {
+  stopGreetings()
   quiet()
   cancelAnimationFrame(frame)
   compact.removeEventListener('change', restore)
