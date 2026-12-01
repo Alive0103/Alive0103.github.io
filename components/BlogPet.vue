@@ -1,13 +1,12 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import type { Component } from 'vue'
-import { isNavigationFailure, NavigationFailureType, useRoute, useRouter } from 'vue-router'
+import { useRoute } from 'vue-router'
 import { petLines } from '../data/pet-lines'
 
 type Point = { x: number, y: number }
 
 const route = useRoute()
-const router = useRouter()
 const stage = ref<HTMLElement>()
 const pet = ref<HTMLElement>()
 const handle = ref<HTMLButtonElement>()
@@ -26,7 +25,6 @@ let compact: MediaQueryList
 let motion: MediaQueryList
 let gesture: { id: number, origin: Point, offset: Point } | undefined
 let moved = false
-let stopGreetings: () => void
 
 const dockStyle = computed(() => {
   const x = position.value.x * 100
@@ -97,6 +95,12 @@ function greet(path: string) {
   else quiet()
 }
 
+function greetCurrentSection(event: MouseEvent) {
+  if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  const link = (event.target as Element).closest<HTMLAnchorElement>('a[href="/essays/"], a[href="/posts/"]')
+  if (link?.pathname === route.path && link.target !== '_blank') greet(route.path)
+}
+
 function interact(event: MouseEvent) {
   if (moved && event.detail) return
   if (!open.value) {
@@ -161,20 +165,18 @@ function look(event: PointerEvent) {
   })
 }
 
+watch(() => route.path, greet)
 onMounted(() => {
   compact = matchMedia('(max-width: 640px)')
   motion = matchMedia('(prefers-reduced-motion: no-preference)')
   restore()
   greet(route.path)
-  stopGreetings = router.afterEach((to, from, failure) => {
-    const reopened = !to.hash && isNavigationFailure(failure, NavigationFailureType.duplicated)
-    if ((!failure && to.path !== from.path) || reopened) greet(to.path)
-  })
+  document.addEventListener('click', greetCurrentSection, true)
   compact.addEventListener('change', restore)
   window.addEventListener('pointermove', look, { passive: true })
 })
 onBeforeUnmount(() => {
-  stopGreetings()
+  document.removeEventListener('click', greetCurrentSection, true)
   quiet()
   cancelAnimationFrame(frame)
   compact.removeEventListener('change', restore)
