@@ -1,0 +1,87 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "温铮的小站",
+    "home_page_url": "https://alive0103.github.io/",
+    "feed_url": "https://alive0103.github.io/feed.json",
+    "description": "我于荒颓中睁眼，亦在灰烬里重燃",
+    "icon": "http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png",
+    "author": {
+        "name": "王越洋",
+        "url": "https://valaxy.site"
+    },
+    "items": [
+        {
+            "id": "https://alive0103.github.io/posts/things/小站介绍",
+            "content_html": "<h2>hi!很高兴遇见你</h2>\n<p>这里有关于产品、设计、前后端、大模型相关的技术分享，还有关于人生、爱好、职业选择等等的思考。相信你可以找到有意思的东西～</p>\n<p>本站主要分享语言类服务 &amp; FBT(用户体验类</p>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/things/小站介绍\" target=\"_blank\">https://alive0103.github.io/posts/things/小站介绍</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/things/小站介绍",
+            "title": "小站介绍",
+            "date_modified": "2026-11-29T22:30:00.000Z",
+            "date_published": "2026-11-29T22:30:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
+            "id": "https://alive0103.github.io/posts/tech/「熵」的流动",
+            "content_html": "<p><strong>能否计算一句话里的信息量，进而判断一次会话的质量？</strong></p>\n<p>用户提出问题，客服给出回答，有的回答很长，却让人不知道下一步该怎么办；有的只有几句话，就把事情说清楚了。如果能用一个量把这种区别表示出来</p>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/tech/「熵」的流动\" target=\"_blank\">https://alive0103.github.io/posts/tech/「熵」的流动</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/tech/「熵」的流动",
+            "title": "「熵」的流动",
+            "date_modified": "2026-09-28T02:06:00.000Z",
+            "date_published": "2026-09-28T02:06:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
+            "id": "https://alive0103.github.io/posts/tech/本站复刻指南",
+            "content_html": "<p>这个小站不是一套固定的主题模板，而是 <strong>Valaxy + Yun 主题 + 一组本地 Vue 组件</strong>。正式文章、随笔、读书笔记、相册和新鲜事都放在仓库里；评论则交给独立后端保存。</p>\n<blockquote>\n<p>复刻时不需要一次学会所有前端知识。先跑起来，替换个人信息，写一篇自己的文章；需要调整布局和交互时，再进入 Vue 组件。</p>\n</blockquote>\n<p>本文以当前的 <strong>Valaxy 0.28.11 + valaxy-theme-yun 0.28.11</strong> 为基础。文件名均相对于仓库根目录，示例中的用户名、域名和图片路径请替换成自己的内容。</p>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/tech/本站复刻指南\" target=\"_blank\">https://alive0103.github.io/posts/tech/本站复刻指南</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/tech/本站复刻指南",
+            "title": "本站复刻指南",
+            "summary": "从本地运行到部署维护，介绍本站的目录结构、内容组织、自定义模块、评论后端与常用写作样式。",
+            "date_modified": "2026-09-28T01:30:00.000Z",
+            "date_published": "2026-09-28T01:30:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
+            "id": "https://alive0103.github.io/posts/things/实习小记",
+            "content_html": "<blockquote>\n<p>以下为本人参加的40场左右面试的面试官和几任mentor，从事职业多为后端开发，工作年限约为10年，主要针对就业环境，职业规划和工作细节展开。希望能给你带来一些思考。</p>\n</blockquote>\n<p>Q：当下后端就业市场的环</p>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/things/实习小记\" target=\"_blank\">https://alive0103.github.io/posts/things/实习小记</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/things/实习小记",
+            "title": "实习小记",
+            "date_modified": "2025-05-04T00:00:00.000Z",
+            "date_published": "2025-05-04T00:00:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
+            "id": "https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠",
+            "content_html": "<blockquote>\n<p>赠尔一缕剑气，愿尔所向披靡。</p>\n</blockquote>\n<p>此文写于本人经历艰难面试，即将正式入职之际，谨以此文纪念我完整的实习生涯，希望这篇文章能帮到正在迷茫焦虑的你。</p>\n<p>大致时间线：</p>\n<ul>\n<li>2024.11 - 2025</li>\n</ul>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠\" target=\"_blank\">https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠",
+            "title": "是啊，我也曾彻夜难眠",
+            "date_modified": "2025-05-04T00:00:00.000Z",
+            "date_published": "2025-05-04T00:00:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        },
+        {
+            "id": "https://alive0103.github.io/posts/things/纯粹的人",
+            "content_html": "<blockquote>\n<p>工作就只是工作吗？</p>\n</blockquote>\n<p>从找实习开始，这是我的固定问题之一。</p>\n<br/><p>访问 <a href=\"https://alive0103.github.io/posts/things/纯粹的人\" target=\"_blank\">https://alive0103.github.io/posts/things/纯粹的人</a> 阅读全文。</p>",
+            "url": "https://alive0103.github.io/posts/things/纯粹的人",
+            "title": "纯粹的人",
+            "date_modified": "2025-05-04T00:00:00.000Z",
+            "date_published": "2025-05-04T00:00:00.000Z",
+            "author": {
+                "name": "王越洋",
+                "url": "https://valaxy.site"
+            }
+        }
+    ]
+}
