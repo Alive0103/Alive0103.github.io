@@ -20,12 +20,12 @@
         <polyline points="560,60 480,60 560,140" stroke="var(--seed-bg)" stroke-width="1" fill="none" />
       </g>
       <g fill="var(--seed-bg)" opacity="0.9">
-        <text x="80" y="460" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="700" font-size="92" letter-spacing="-4">Design</text>
-        <text x="80" y="510" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-style="italic" font-size="32" letter-spacing="-1">/ principles over features</text>
+        <text x="80" y="460" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="700" style="font-size: 92px" letter-spacing="-4">Design</text>
+        <text x="80" y="510" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-style="italic" style="font-size: 32px" letter-spacing="-1">/ principles over features</text>
       </g>
     </g>
 
-    <g font-family="ui-monospace, monospace" font-size="11" fill="var(--seed-fg)" letter-spacing="2">
+    <g font-family="ui-monospace, monospace" style="font-size: 11px" fill="var(--seed-fg)" letter-spacing="2">
       <g>
         <rect x="600" y="108" width="14" height="14" fill="var(--seed-fg)" />
         <text x="620" y="120">SIMPLICITY</text>

@@ -172,7 +172,7 @@ function setupMagneticEffect() {
 <style scoped>
 .fleur-hero {
   position: relative;
-  height: 100vh;
+  height: calc(100svh - 48px);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -482,15 +482,18 @@ function setupMagneticEffect() {
   letter-spacing: 0.04em;
 }
 
-/* Mobile: left-align title like source */
+/* Keep the whole greeting visible at narrow widths. */
 @media (max-width: 768px) {
+  .fleur-hero__name-outline {
+    display: none;
+  }
   .fleur-hero__title-wrap {
-    align-items: flex-start;
+    width: 100%;
+    align-items: center;
   }
   .fleur-hero__title {
-    text-align: left;
-    font-size: clamp(120px, 36vw, 240px);
-    letter-spacing: 0.04em;
+    white-space: nowrap;
+    font-size: clamp(76px, 18vw, 138px);
   }
 }
 </style>

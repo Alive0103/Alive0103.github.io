@@ -37,8 +37,8 @@
         />
       </g>
 
-      <text x="60" y="430" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="500" font-size="76" fill="var(--seed-fg)" letter-spacing="-2">the human</text>
-      <text x="60" y="495" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="300" font-style="italic" font-size="46" fill="var(--seed-amber)" letter-spacing="-1">edge.</text>
+      <text x="60" y="430" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="500" style="font-size: 76px" fill="var(--seed-fg)" letter-spacing="-2">the human</text>
+      <text x="60" y="495" font-family='"Helvetica Neue", Inter, system-ui, sans-serif' font-weight="300" font-style="italic" style="font-size: 46px" fill="var(--seed-amber)" letter-spacing="-1">edge.</text>
     </svg>
   </div>
 </template>

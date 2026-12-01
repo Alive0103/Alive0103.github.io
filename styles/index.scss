@@ -49,6 +49,7 @@ html.fleur-route {
   .yun-bg,
   .yun-fireworks,
   .yun-back-to-top,
+  .back-to-top,
   .yun-footer,
   .yun-fullscreen-menu,
   .yun-page-header-gradient {
@@ -94,6 +95,24 @@ html.fleur-route {
     }
   }
 
+  .yun-main > .content > .yun-card {
+    background: transparent !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  .yun-main article.markdown-body {
+    padding: 0;
+  }
+
+  .yun-main .yun-card-body > div {
+    padding-bottom: 0 !important;
+  }
+
+  .yun-main .content > .mt-4 {
+    display: none;
+  }
+
   // Reset body/app to remove theme padding — FULL BLEED
   body,
   #app {
@@ -101,6 +120,10 @@ html.fleur-route {
     padding: 0;
     width: 100%;
     overflow-x: clip;
+  }
+
+  body {
+    background: #0b0a1e;
   }
 
   // Remove any container max-width constraints on fleur route

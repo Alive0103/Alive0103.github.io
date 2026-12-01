@@ -179,7 +179,7 @@ const works: Work[] = [
   position: relative;
   border-radius: var(--seed-radius-paper, 28px);
   overflow: hidden;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-divider);
   box-shadow: 0 16px 40px rgba(0,0,0,0.25);

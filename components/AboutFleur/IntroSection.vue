@@ -20,28 +20,12 @@
           喜爱多彩的生活和鲜活的人，相信你能找到感兴趣的话题，很高兴认识你～
         </p>
 
-        <!-- Annotation lines (like source site) -->
-        <div class="fleur-intro__annotations" aria-hidden>
-          <div class="fleur-intro__annotation fleur-intro__annotation--agents">
-            <svg class="fleur-intro__annotation-line" viewBox="0 0 140 50" fill="none">
-              <path d="M0 25 Q45 10 90 30 T140 40" stroke="var(--color-cool)" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
-              <circle cx="140" cy="40" r="3.5" fill="var(--seed-amber)" opacity="0.85"/>
-            </svg>
-            <span class="fleur-intro__annotation-label mono-caps">AGENTS</span>
-          </div>
-          <div class="fleur-intro__annotation fleur-intro__annotation--human">
-            <svg class="fleur-intro__annotation-line" viewBox="0 0 100 24" fill="none">
-              <path d="M0 12 Q35 6 70 14 T100 12" stroke="var(--color-fg-muted)" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
-              <circle cx="100" cy="12" r="3.5" fill="var(--seed-neon)" opacity="0.85"/>
-            </svg>
-            <span class="fleur-intro__annotation-label mono-caps">HUMAN</span>
-          </div>
-          <div class="fleur-intro__annotation fleur-intro__annotation--design">
-            <svg class="fleur-intro__annotation-line" viewBox="0 0 120 55" fill="none">
-              <path d="M0 48 Q35 38 65 18 T120 8" stroke="var(--color-fg-muted)" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
-              <circle cx="120" cy="8" r="3.5" fill="var(--seed-lavender)" opacity="0.85"/>
-            </svg>
-            <span class="fleur-intro__annotation-label mono-caps">DESIGN</span>
+        <div class="fleur-intro__focus">
+          <span class="fleur-intro__focus-label mono-caps">Currently exploring</span>
+          <div class="fleur-intro__focus-list">
+            <span class="fleur-intro__focus-item fleur-intro__focus-item--agents">Agents</span>
+            <span class="fleur-intro__focus-item fleur-intro__focus-item--human">Human</span>
+            <span class="fleur-intro__focus-item fleur-intro__focus-item--design">Design</span>
           </div>
         </div>
       </div>
@@ -56,7 +40,6 @@
             <img
               src="https://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png"
               alt="Portrait of 温铮"
-              loading="lazy"
               @error="avatarFailed = true"
               v-if="!avatarFailed"
             />
@@ -165,52 +148,47 @@ const avatarFailed = ref(false)
   font-size: clamp(14px, 0.6vw + 12px, 16px);
 }
 
-/* --- Annotations (inside copy area, bottom-right of text) --- */
-.fleur-intro__annotations {
-  position: relative;
-  margin-top: 36px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  align-items: flex-start;
+.fleur-intro__focus {
+  max-width: 760px;
+  margin-top: clamp(56px, 5vw, 88px);
 }
-
-.fleur-intro__annotation {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  opacity: 0;
-  animation: annotationIn 0.7s ease-out forwards;
-}
-
-.fleur-intro__annotation--agents { animation-delay: 1.0s; }
-.fleur-intro__annotation--human { animation-delay: 1.3s; }
-.fleur-intro__annotation--design { animation-delay: 1.6s; }
-
-@keyframes annotationIn {
-  from { opacity: 0; transform: translateX(12px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-
-.fleur-intro__annotation-label {
-  font-size: 9px;
-  letter-spacing: 0.16em;
+.fleur-intro__focus-label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
   color: var(--color-fg-muted);
-  white-space: nowrap;
 }
-
-.fleur-intro__annotation-line {
-  width: 100px;
-  height: 44px;
-  flex-shrink: 0;
+.fleur-intro__focus-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 24px;
 }
-.fleur-intro__annotation--agents .fleur-intro__annotation-line { width: 130px; height: 52px; }
-.fleur-intro__annotation--human .fleur-intro__annotation-line { width: 80px; height: 20px; }
-.fleur-intro__annotation--design .fleur-intro__annotation-line { width: 110px; height: 48px; }
-
-/* Hide annotations on mobile */
-@media (max-width: 900px) {
-  .fleur-intro__annotations { display: none; }
+.fleur-intro__focus-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 1.6vw, 30px);
+  font-weight: 500;
+  color: var(--color-fg);
+}
+.fleur-intro__focus-item::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--focus-color);
+  box-shadow: 0 0 18px var(--focus-color);
+}
+.fleur-intro__focus-item--agents { --focus-color: var(--seed-amber); }
+.fleur-intro__focus-item--human { --focus-color: var(--seed-neon); }
+.fleur-intro__focus-item--design { --focus-color: var(--seed-lavender); }
+@media (max-width: 600px) {
+  .fleur-intro__focus { margin-top: 40px; }
+  .fleur-intro__focus-list { gap: 12px; }
+  .fleur-intro__focus-item { gap: 6px; font-size: 15px; }
+  .fleur-intro__focus-item::before { width: 6px; height: 6px; }
 }
 
 /* --- Portrait area --- */
@@ -244,6 +222,7 @@ const avatarFailed = ref(false)
 .fleur-intro__polaroid {
   position: relative;
   z-index: 1;
+  width: min(100%, 400px);
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-divider);
   border-radius: 20px;

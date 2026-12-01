@@ -26,12 +26,12 @@
       text-anchor="middle"
       font-family='"Helvetica Neue", Inter, system-ui, sans-serif'
       font-weight="700"
-      font-size="200"
+      style="font-size: 200px"
       fill="url(#sm-ink)"
       letter-spacing="-6"
     >Ev∞lve</text>
 
-    <g font-family="ui-monospace, monospace" font-size="12" fill="var(--seed-fg)" opacity="0.7" letter-spacing="2">
+    <g font-family="ui-monospace, monospace" style="font-size: 12px" fill="var(--seed-fg)" opacity="0.7" letter-spacing="2">
       <text x="60" y="80">ADAPTIVE SYSTEMS</text>
       <text x="60" y="560">∞ — evolving with the user</text>
     </g>
