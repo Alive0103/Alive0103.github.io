@@ -186,7 +186,7 @@ onBeforeUnmount(() => {
           <span v-if="open && status === 'error'" class="pet-retry">点击重试</span>
         </button>
         <div v-if="open" class="pet-tools">
-          <a href="/pet/hijiki/NOTICE.txt" target="_blank" rel="noopener" title="模型署名和许可" aria-label="模型署名和许可">©</a>
+          <a href="https://ezrii.itch.io/live2d-little-cat-model" target="_blank" rel="noopener" title="Little Cat · Ezri" aria-label="查看小猫模型作者 Ezri 的作品页">©</a>
           <button type="button" title="收起海苔" aria-label="收起海苔" @click="tuckAway">−</button>
         </div>
         <p class="pet-bubble" role="status" :class="{ 'is-below': position.y < 0.5, 'align-right': position.x > 0.5 }">{{ message }}</p>

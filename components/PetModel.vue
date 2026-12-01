@@ -20,13 +20,12 @@ function loadCore() {
 <script setup lang="ts">
 import { Application } from 'pixi.js'
 import type { Cubism4InternalModel } from 'pixi-live2d-display/cubism4'
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { onBeforeUnmount, onMounted, ref } from 'vue'
 
 const props = defineProps<{ pose: 'idle' | 'tap' | 'drag', focus: { x: number, y: number } }>()
 const emit = defineEmits<{ ready: [], error: [] }>()
 const canvas = ref<HTMLCanvasElement>()
 let app: Application | undefined
-let playMotion: ((group: string) => void) | undefined
 let reduce: MediaQueryList
 
 function syncPlayback() {
@@ -34,41 +33,41 @@ function syncPlayback() {
   else app?.start()
 }
 
-watch(() => props.pose, (pose, last) => {
-  if (!playMotion || reduce.matches || (pose === 'idle' && last !== 'drag')) return
-  playMotion({ tap: 'Tap', drag: 'FlickUp', idle: 'FlickDown' }[pose])
-})
-
 onMounted(async () => {
   reduce = matchMedia('(prefers-reduced-motion: reduce)')
   try {
     await loadCore()
-    const { Live2DModel, MotionPriority } = await import('pixi-live2d-display/cubism4')
+    const { Live2DModel } = await import('pixi-live2d-display/cubism4')
     if (!canvas.value) return
     const scene = new Application({
       view: canvas.value, width: 152, height: 152, resolution: Math.min(devicePixelRatio, 2),
       autoStart: false, backgroundAlpha: 0, antialias: true, powerPreference: 'low-power',
     })
     app = scene
-    const cat = await Live2DModel.from('/pet/hijiki/hijiki.model3.json', { autoUpdate: false, autoInteract: false })
+    const cat = await Live2DModel.from('/pet/little-cat/cat.model3.json', { autoUpdate: false, autoInteract: false })
     if (!canvas.value) {
       cat.destroy()
       return
     }
-    // Hijiki uses the original Cubism parameter names for head and eye tracking.
     const rig = cat.internalModel as Cubism4InternalModel
-    rig.idParamAngleX = 'PARAM_ANGLE_X'
-    rig.idParamAngleY = 'PARAM_ANGLE_Y'
-    rig.idParamAngleZ = 'PARAM_ANGLE_Z'
-    rig.idParamBodyAngleX = 'PARAM_BODY_ANGLE_X'
-    rig.idParamEyeBallX = 'PARAM_EYE_BALL_X'
-    rig.idParamEyeBallY = 'PARAM_EYE_BALL_Y'
+    const parameters = rig.coreModel
+    // Blend the petting and pickup poses over the model's gaze, blink and physics.
+    let smile = 0
+    let lift = 0
+    rig.on('beforeModelUpdate', () => {
+      const blend = 1 - Math.exp(-scene.ticker.deltaMS / 110)
+      smile += (Number(props.pose === 'tap') - smile) * blend
+      lift += (Number(props.pose === 'drag') - lift) * blend
+      parameters.addParameterValueById('ParamEyeLOpen', -0.85 * smile)
+      parameters.addParameterValueById('ParamEyeROpen', -0.85 * smile)
+      parameters.addParameterValueById('ParamMouthOpenY', 0.45 * smile)
+      parameters.addParameterValueById('ParamAngleZ', 8 * smile - 6 * lift)
+      parameters.addParameterValueById('ParamArms', 20 * smile - 26 * lift)
+    })
 
-    // Center the painted silhouette within the model's 2000 × 2500 canvas.
-    cat.scale.set(0.072)
-    cat.position.set(22, -15)
+    cat.scale.set(0.14)
+    cat.position.set(20, 0)
     scene.stage.addChild(cat)
-    playMotion = group => { void cat.motion(group, undefined, MotionPriority.FORCE) }
     scene.ticker.maxFPS = 30
     scene.ticker.add(() => {
       rig.focusController.focus(props.focus.x, -props.focus.y)
