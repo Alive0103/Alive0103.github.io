@@ -57,15 +57,41 @@ html.fleur-route {
 
   // Keep nav menu visible but make it overlay the dark page
   .yun-nav-menu {
+    --va-c-text: #f4ecdc;
+    --va-c-text-light: #c9c3d9;
+    --va-c-primary: #f5b461;
+    --va-c-primary-rgb: 245, 180, 97;
     position: fixed !important;
     top: 0;
     left: 0;
     right: 0;
     z-index: 100 !important;
-    background: rgba(11, 10, 30, 0.85) !important;
+    color: var(--va-c-text);
+    background: rgba(20, 19, 48, 0.94) !important;
     backdrop-filter: blur(12px) !important;
     -webkit-backdrop-filter: blur(12px) !important;
-    border-bottom: 1px solid rgba(244, 236, 220, 0.08) !important;
+    border-bottom: 1px solid rgba(244, 236, 220, 0.18) !important;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+
+    :is(a, button, .menu-btn) {
+      opacity: 1;
+
+      &:hover,
+      &:focus-visible {
+        color: var(--va-c-text);
+        background-color: rgba(244, 236, 220, 0.12);
+      }
+
+      &:focus-visible {
+        outline: 2px solid #f5b461;
+        outline-offset: -3px;
+      }
+    }
+
+    a.router-link-exact-active {
+      color: #f5b461;
+      background-color: rgba(245, 180, 97, 0.12);
+    }
   }
 
   // Reset body/app to remove theme padding — FULL BLEED
