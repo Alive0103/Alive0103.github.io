@@ -36,6 +36,16 @@ export default defineValaxyConfig<UserThemeConfig>({
 
   theme: 'yun',
 
+  hooks: {
+    'vue-router:beforeWriteFiles'(root) {
+      // Valaxy 0.28.11 会再次编码一级子路由，先还原 vue-router 已编码的这一层。
+      for (const route of root.children) {
+        for (const child of route.children)
+          child.path = decodeURI(child.path)
+      }
+    },
+  },
+
   themeConfig: {
     // 'nimbo'（默认）或 'strato'
     type: 'nimbo',

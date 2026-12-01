@@ -26,24 +26,13 @@ const pageList = usePageList()
 
 const prefix = computed(() => `/${props.folder}/`)
 
-function decodePath(path: string) {
-  let decoded = path
-  for (let i = 0; i < 3; i++) {
-    const next = decodeURI(decoded)
-    if (next === decoded)
-      break
-    decoded = next
-  }
-  return decoded
-}
-
 const items = computed(() => pageList.value
   .filter(post => post.path?.startsWith(prefix.value) && !post.path!.endsWith('/'))
   .sort((a, b) => +new Date(b.date!) - +new Date(a.date!))
   .map((post: BookPost) => {
     const digest = post.excerpt?.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() || ''
     return {
-      path: decodePath(post.path!),
+      path: post.path!,
       title: $tO(post.title ?? ''),
       author: post.author || '',
       cover: post.bookCover || post.cover || '',

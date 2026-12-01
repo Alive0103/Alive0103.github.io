@@ -17,24 +17,13 @@ const pageList = usePageList()
 
 const prefix = computed(() => `/${props.folder}/`)
 
-function decodePath(path: string) {
-  let decoded = path
-  for (let i = 0; i < 3; i++) {
-    const next = decodeURI(decoded)
-    if (next === decoded)
-      break
-    decoded = next
-  }
-  return decoded
-}
-
 const items = computed(() => pageList.value
   .filter(post => post.path?.startsWith(prefix.value) && !post.path!.endsWith('/'))
   .sort((a, b) => +new Date(b.date!) - +new Date(a.date!))
   .map((post: Post) => {
     const title = $tO(post.title ?? '')
     return {
-      path: decodePath(post.path!),
+      path: post.path!,
       title,
       // 无 cover 时退回摘要里的第一张图，再退回渐变色块
       cover: post.cover || post.excerpt?.match(/<img[^>]+src="([^"]+)"/)?.[1] || '',
