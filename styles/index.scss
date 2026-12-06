@@ -1,5 +1,78 @@
 // you can custom css here
 
+// ============================================================
+// Sites 设计变量桥接（外观 / 圆角 / 间距 / 字号 / 动效）
+// 默认值与 yun 主题现有取值一致，未调整时视觉零变化。
+// :where 降低默认值特异性，便于 Nudge 写入的 :root 值在明暗两种配色下生效。
+// ============================================================
+
+:where(:root) {
+  --site-bg: #fff;
+  --site-fg: #333;
+  --site-accent: #0078e7;
+  --site-on-accent: #fff;
+  --site-surface: #f9f9f9;
+  --site-muted: #555;
+  --site-border: #e2e2e3;
+  --site-font: DM Sans, Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --site-radius: 8px;
+  --site-space: 1;
+  --site-type: 1;
+  --site-motion: 1;
+}
+
+:where(html.dark) {
+  --site-bg: #1a1a1d;
+  --site-fg: #f2f2f2;
+  --site-surface: #202127;
+  --site-muted: #ddd;
+  --site-border: #2e2e32;
+}
+
+// 主题令牌改由 --site-* 驱动（提高特异性以覆盖主题先/后置的默认值）
+:root:root {
+  --va-c-bg: var(--site-bg);
+  --va-c-text: var(--site-fg);
+  --va-c-bg-soft: var(--site-surface);
+  --va-c-text-light: var(--site-muted);
+  --va-c-divider: var(--site-border);
+  --va-c-primary: var(--site-accent);
+  --va-c-brand: var(--site-accent);
+  --va-font-sans: var(--site-font);
+  --va-transition-duration: calc(0.25s * var(--site-motion));
+  --va-transition-duration-fast: calc(0.15s * var(--site-motion));
+  --va-transition-duration-moderate: calc(0.4s * var(--site-motion));
+  --va-transition-duration-slow: calc(0.6s * var(--site-motion));
+}
+
+// 卡片圆角（默认 8px 与 rounded-2 一致；圆形/胶囊按钮不受影响）
+.yun-card.yun-card,
+.yun-aside.yun-aside {
+  border-radius: var(--site-radius);
+}
+
+// 正文排版与节奏（fresh-brief 有自己的排版，保持原样）
+.markdown-body.markdown-body:not(.fresh-brief) {
+  font-size: calc(1rem * var(--site-type));
+}
+
+.markdown-body.markdown-body:not(.fresh-brief) :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: calc(1.5rem * var(--site-space));
+  margin-bottom: calc(1rem * var(--site-space));
+}
+
+.markdown-body.markdown-body:not(.fresh-brief) p {
+  margin-top: calc(1rem * var(--site-space));
+  margin-bottom: calc(1rem * var(--site-space));
+}
+
+// 尊重系统的减少动效偏好
+@media (prefers-reduced-motion: reduce) {
+  :root:root {
+    --site-motion: 0.01;
+  }
+}
+
 // 草稿仅 dev 渲染，线上构建自动跳过，所以徽章只会出现在本地
 .post-status-icons [title='draft'] {
   display: inline-flex;

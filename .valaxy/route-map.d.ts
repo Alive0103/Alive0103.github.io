@@ -103,14 +103,14 @@ declare module 'vue-router/auto-routes' {
     >,
     '/books/人类简史': RouteRecordInfo<
       '/books/人类简史',
-      '/books/%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2',
+      '/books/人类简史',
       Record<never, never>,
       Record<never, never>,
       | never
     >,
     '/books/纳瓦尔宝典': RouteRecordInfo<
       '/books/纳瓦尔宝典',
-      '/books/%E7%BA%B3%E7%93%A6%E5%B0%94%E5%AE%9D%E5%85%B8',
+      '/books/纳瓦尔宝典',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -129,338 +129,9 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/essays/个人际遇': RouteRecordInfo<
-      '/essays/个人际遇',
-      '/essays/%E4%B8%AA%E4%BA%BA%E9%99%85%E9%81%87',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/为什么努力却没有升职': RouteRecordInfo<
-      '/essays/为什么努力却没有升职',
-      '/essays/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8A%AA%E5%8A%9B%E5%8D%B4%E6%B2%A1%E6%9C%89%E5%8D%87%E8%81%8C',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/为生活留出第一次': RouteRecordInfo<
-      '/essays/为生活留出第一次',
-      '/essays/%E4%B8%BA%E7%94%9F%E6%B4%BB%E7%95%99%E5%87%BA%E7%AC%AC%E4%B8%80%E6%AC%A1',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/人民币贬值背后的供需与预期': RouteRecordInfo<
-      '/essays/人民币贬值背后的供需与预期',
-      '/essays/%E4%BA%BA%E6%B0%91%E5%B8%81%E8%B4%AC%E5%80%BC%E8%83%8C%E5%90%8E%E7%9A%84%E4%BE%9B%E9%9C%80%E4%B8%8E%E9%A2%84%E6%9C%9F',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/人生规划': RouteRecordInfo<
-      '/essays/人生规划',
-      '/essays/%E4%BA%BA%E7%94%9F%E8%A7%84%E5%88%92',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/低谷里的等待选择与生活': RouteRecordInfo<
-      '/essays/低谷里的等待选择与生活',
-      '/essays/%E4%BD%8E%E8%B0%B7%E9%87%8C%E7%9A%84%E7%AD%89%E5%BE%85%E9%80%89%E6%8B%A9%E4%B8%8E%E7%94%9F%E6%B4%BB',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/信息差与站队': RouteRecordInfo<
-      '/essays/信息差与站队',
-      '/essays/%E4%BF%A1%E6%81%AF%E5%B7%AE%E4%B8%8E%E7%AB%99%E9%98%9F',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/公司不是学校': RouteRecordInfo<
-      '/essays/公司不是学校',
-      '/essays/%E5%85%AC%E5%8F%B8%E4%B8%8D%E6%98%AF%E5%AD%A6%E6%A0%A1',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/公司里的决策资源与信息': RouteRecordInfo<
-      '/essays/公司里的决策资源与信息',
-      '/essays/%E5%85%AC%E5%8F%B8%E9%87%8C%E7%9A%84%E5%86%B3%E7%AD%96%E8%B5%84%E6%BA%90%E4%B8%8E%E4%BF%A1%E6%81%AF',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/六次投资失误留下的教训': RouteRecordInfo<
-      '/essays/六次投资失误留下的教训',
-      '/essays/%E5%85%AD%E6%AC%A1%E6%8A%95%E8%B5%84%E5%A4%B1%E8%AF%AF%E7%95%99%E4%B8%8B%E7%9A%84%E6%95%99%E8%AE%AD',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/减少信息输入允许事情暂时无解': RouteRecordInfo<
-      '/essays/减少信息输入允许事情暂时无解',
-      '/essays/%E5%87%8F%E5%B0%91%E4%BF%A1%E6%81%AF%E8%BE%93%E5%85%A5%E5%85%81%E8%AE%B8%E4%BA%8B%E6%83%85%E6%9A%82%E6%97%B6%E6%97%A0%E8%A7%A3',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/友情里的期待与告别': RouteRecordInfo<
-      '/essays/友情里的期待与告别',
-      '/essays/%E5%8F%8B%E6%83%85%E9%87%8C%E7%9A%84%E6%9C%9F%E5%BE%85%E4%B8%8E%E5%91%8A%E5%88%AB',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/变化中的岗位与个人贡献': RouteRecordInfo<
-      '/essays/变化中的岗位与个人贡献',
-      '/essays/%E5%8F%98%E5%8C%96%E4%B8%AD%E7%9A%84%E5%B2%97%E4%BD%8D%E4%B8%8E%E4%B8%AA%E4%BA%BA%E8%B4%A1%E7%8C%AE',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/善意需要清楚的工作边界': RouteRecordInfo<
-      '/essays/善意需要清楚的工作边界',
-      '/essays/%E5%96%84%E6%84%8F%E9%9C%80%E8%A6%81%E6%B8%85%E6%A5%9A%E7%9A%84%E5%B7%A5%E4%BD%9C%E8%BE%B9%E7%95%8C',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/在不被理解时建立自我支持': RouteRecordInfo<
-      '/essays/在不被理解时建立自我支持',
-      '/essays/%E5%9C%A8%E4%B8%8D%E8%A2%AB%E7%90%86%E8%A7%A3%E6%97%B6%E5%BB%BA%E7%AB%8B%E8%87%AA%E6%88%91%E6%94%AF%E6%8C%81',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/在别人的日常里重新认识自己': RouteRecordInfo<
-      '/essays/在别人的日常里重新认识自己',
-      '/essays/%E5%9C%A8%E5%88%AB%E4%BA%BA%E7%9A%84%E6%97%A5%E5%B8%B8%E9%87%8C%E9%87%8D%E6%96%B0%E8%AE%A4%E8%AF%86%E8%87%AA%E5%B7%B1',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/基金下跌时先检查什么': RouteRecordInfo<
-      '/essays/基金下跌时先检查什么',
-      '/essays/%E5%9F%BA%E9%87%91%E4%B8%8B%E8%B7%8C%E6%97%B6%E5%85%88%E6%A3%80%E6%9F%A5%E4%BB%80%E4%B9%88',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/基金排名为什么不能照单全收': RouteRecordInfo<
-      '/essays/基金排名为什么不能照单全收',
-      '/essays/%E5%9F%BA%E9%87%91%E6%8E%92%E5%90%8D%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%83%BD%E7%85%A7%E5%8D%95%E5%85%A8%E6%94%B6',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/宽松政策怎样影响投资': RouteRecordInfo<
-      '/essays/宽松政策怎样影响投资',
-      '/essays/%E5%AE%BD%E6%9D%BE%E6%94%BF%E7%AD%96%E6%80%8E%E6%A0%B7%E5%BD%B1%E5%93%8D%E6%8A%95%E8%B5%84',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/封控中的物资照护与不确定感': RouteRecordInfo<
-      '/essays/封控中的物资照护与不确定感',
-      '/essays/%E5%B0%81%E6%8E%A7%E4%B8%AD%E7%9A%84%E7%89%A9%E8%B5%84%E7%85%A7%E6%8A%A4%E4%B8%8E%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%84%9F',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/工作中的价值交换': RouteRecordInfo<
-      '/essays/工作中的价值交换',
-      '/essays/%E5%B7%A5%E4%BD%9C%E4%B8%AD%E7%9A%84%E4%BB%B7%E5%80%BC%E4%BA%A4%E6%8D%A2',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/工作年限如何变成收入增长': RouteRecordInfo<
-      '/essays/工作年限如何变成收入增长',
-      '/essays/%E5%B7%A5%E4%BD%9C%E5%B9%B4%E9%99%90%E5%A6%82%E4%BD%95%E5%8F%98%E6%88%90%E6%94%B6%E5%85%A5%E5%A2%9E%E9%95%BF',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/市场急跌反弹与周期判断': RouteRecordInfo<
-      '/essays/市场急跌反弹与周期判断',
-      '/essays/%E5%B8%82%E5%9C%BA%E6%80%A5%E8%B7%8C%E5%8F%8D%E5%BC%B9%E4%B8%8E%E5%91%A8%E6%9C%9F%E5%88%A4%E6%96%AD',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/想做的事': RouteRecordInfo<
-      '/essays/想做的事',
-      '/essays/%E6%83%B3%E5%81%9A%E7%9A%84%E4%BA%8B',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/成长': RouteRecordInfo<
-      '/essays/成长',
-      '/essays/%E6%88%90%E9%95%BF',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/把努力放在值得积累的方向': RouteRecordInfo<
-      '/essays/把努力放在值得积累的方向',
-      '/essays/%E6%8A%8A%E5%8A%AA%E5%8A%9B%E6%94%BE%E5%9C%A8%E5%80%BC%E5%BE%97%E7%A7%AF%E7%B4%AF%E7%9A%84%E6%96%B9%E5%90%91',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/把注意力放回已经拥有的生活': RouteRecordInfo<
-      '/essays/把注意力放回已经拥有的生活',
-      '/essays/%E6%8A%8A%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%94%BE%E5%9B%9E%E5%B7%B2%E7%BB%8F%E6%8B%A5%E6%9C%89%E7%9A%84%E7%94%9F%E6%B4%BB',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/教育': RouteRecordInfo<
-      '/essays/教育',
-      '/essays/%E6%95%99%E8%82%B2',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/朋友': RouteRecordInfo<
-      '/essays/朋友',
-      '/essays/%E6%9C%8B%E5%8F%8B',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/热爱与工作': RouteRecordInfo<
-      '/essays/热爱与工作',
-      '/essays/%E7%83%AD%E7%88%B1%E4%B8%8E%E5%B7%A5%E4%BD%9C',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/爱情': RouteRecordInfo<
-      '/essays/爱情',
-      '/essays/%E7%88%B1%E6%83%85',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/看书': RouteRecordInfo<
-      '/essays/看书',
-      '/essays/%E7%9C%8B%E4%B9%A6',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/经济下行怎样传到个人生活': RouteRecordInfo<
-      '/essays/经济下行怎样传到个人生活',
-      '/essays/%E7%BB%8F%E6%B5%8E%E4%B8%8B%E8%A1%8C%E6%80%8E%E6%A0%B7%E4%BC%A0%E5%88%B0%E4%B8%AA%E4%BA%BA%E7%94%9F%E6%B4%BB',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/职业发展的能力资源与行业边界': RouteRecordInfo<
-      '/essays/职业发展的能力资源与行业边界',
-      '/essays/%E8%81%8C%E4%B8%9A%E5%8F%91%E5%B1%95%E7%9A%84%E8%83%BD%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%8E%E8%A1%8C%E4%B8%9A%E8%BE%B9%E7%95%8C',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/职业选择中的成长支持与报酬': RouteRecordInfo<
-      '/essays/职业选择中的成长支持与报酬',
-      '/essays/%E8%81%8C%E4%B8%9A%E9%80%89%E6%8B%A9%E4%B8%AD%E7%9A%84%E6%88%90%E9%95%BF%E6%94%AF%E6%8C%81%E4%B8%8E%E6%8A%A5%E9%85%AC',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/能力强为什么仍然不被重用': RouteRecordInfo<
-      '/essays/能力强为什么仍然不被重用',
-      '/essays/%E8%83%BD%E5%8A%9B%E5%BC%BA%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E7%84%B6%E4%B8%8D%E8%A2%AB%E9%87%8D%E7%94%A8',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/自驱力': RouteRecordInfo<
-      '/essays/自驱力',
-      '/essays/%E8%87%AA%E9%A9%B1%E5%8A%9B',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/被伤害之后重新站在自己这边': RouteRecordInfo<
-      '/essays/被伤害之后重新站在自己这边',
-      '/essays/%E8%A2%AB%E4%BC%A4%E5%AE%B3%E4%B9%8B%E5%90%8E%E9%87%8D%E6%96%B0%E7%AB%99%E5%9C%A8%E8%87%AA%E5%B7%B1%E8%BF%99%E8%BE%B9',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/让爱好成为生活里长久的陪伴': RouteRecordInfo<
-      '/essays/让爱好成为生活里长久的陪伴',
-      '/essays/%E8%AE%A9%E7%88%B1%E5%A5%BD%E6%88%90%E4%B8%BA%E7%94%9F%E6%B4%BB%E9%87%8C%E9%95%BF%E4%B9%85%E7%9A%84%E9%99%AA%E4%BC%B4',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/读研': RouteRecordInfo<
-      '/essays/读研',
-      '/essays/%E8%AF%BB%E7%A0%94',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/通胀的来源预期与政策反应': RouteRecordInfo<
-      '/essays/通胀的来源预期与政策反应',
-      '/essays/%E9%80%9A%E8%83%80%E7%9A%84%E6%9D%A5%E6%BA%90%E9%A2%84%E6%9C%9F%E4%B8%8E%E6%94%BF%E7%AD%96%E5%8F%8D%E5%BA%94',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/那些惊艳的人': RouteRecordInfo<
-      '/essays/那些惊艳的人',
-      '/essays/%E9%82%A3%E4%BA%9B%E6%83%8A%E8%89%B3%E7%9A%84%E4%BA%BA',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/配合工作与保留判断': RouteRecordInfo<
-      '/essays/配合工作与保留判断',
-      '/essays/%E9%85%8D%E5%90%88%E5%B7%A5%E4%BD%9C%E4%B8%8E%E4%BF%9D%E7%95%99%E5%88%A4%E6%96%AD',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/金钱': RouteRecordInfo<
-      '/essays/金钱',
-      '/essays/%E9%87%91%E9%92%B1',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/银行存款取不出时信任在哪里断裂': RouteRecordInfo<
-      '/essays/银行存款取不出时信任在哪里断裂',
-      '/essays/%E9%93%B6%E8%A1%8C%E5%AD%98%E6%AC%BE%E5%8F%96%E4%B8%8D%E5%87%BA%E6%97%B6%E4%BF%A1%E4%BB%BB%E5%9C%A8%E5%93%AA%E9%87%8C%E6%96%AD%E8%A3%82',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/随笔': RouteRecordInfo<
-      '/essays/随笔',
-      '/essays/%E9%9A%8F%E7%AC%94',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
-    '/essays/黄金在资产配置中的作用': RouteRecordInfo<
-      '/essays/黄金在资产配置中的作用',
-      '/essays/%E9%BB%84%E9%87%91%E5%9C%A8%E8%B5%84%E4%BA%A7%E9%85%8D%E7%BD%AE%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8',
-      Record<never, never>,
-      Record<never, never>,
-      | never
-    >,
     '/essays/burn out': RouteRecordInfo<
       '/essays/burn out',
-      '/essays/burn%20out',
+      '/essays/burn out',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -468,6 +139,335 @@ declare module 'vue-router/auto-routes' {
     '/essays/INFJ': RouteRecordInfo<
       '/essays/INFJ',
       '/essays/INFJ',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/个人际遇': RouteRecordInfo<
+      '/essays/个人际遇',
+      '/essays/个人际遇',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/为什么努力却没有升职': RouteRecordInfo<
+      '/essays/为什么努力却没有升职',
+      '/essays/为什么努力却没有升职',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/为生活留出第一次': RouteRecordInfo<
+      '/essays/为生活留出第一次',
+      '/essays/为生活留出第一次',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/人民币贬值背后的供需与预期': RouteRecordInfo<
+      '/essays/人民币贬值背后的供需与预期',
+      '/essays/人民币贬值背后的供需与预期',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/人生规划': RouteRecordInfo<
+      '/essays/人生规划',
+      '/essays/人生规划',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/低谷里的等待选择与生活': RouteRecordInfo<
+      '/essays/低谷里的等待选择与生活',
+      '/essays/低谷里的等待选择与生活',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/信息差与站队': RouteRecordInfo<
+      '/essays/信息差与站队',
+      '/essays/信息差与站队',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/公司不是学校': RouteRecordInfo<
+      '/essays/公司不是学校',
+      '/essays/公司不是学校',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/公司里的决策资源与信息': RouteRecordInfo<
+      '/essays/公司里的决策资源与信息',
+      '/essays/公司里的决策资源与信息',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/六次投资失误留下的教训': RouteRecordInfo<
+      '/essays/六次投资失误留下的教训',
+      '/essays/六次投资失误留下的教训',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/减少信息输入允许事情暂时无解': RouteRecordInfo<
+      '/essays/减少信息输入允许事情暂时无解',
+      '/essays/减少信息输入允许事情暂时无解',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/友情里的期待与告别': RouteRecordInfo<
+      '/essays/友情里的期待与告别',
+      '/essays/友情里的期待与告别',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/变化中的岗位与个人贡献': RouteRecordInfo<
+      '/essays/变化中的岗位与个人贡献',
+      '/essays/变化中的岗位与个人贡献',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/善意需要清楚的工作边界': RouteRecordInfo<
+      '/essays/善意需要清楚的工作边界',
+      '/essays/善意需要清楚的工作边界',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/在不被理解时建立自我支持': RouteRecordInfo<
+      '/essays/在不被理解时建立自我支持',
+      '/essays/在不被理解时建立自我支持',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/在别人的日常里重新认识自己': RouteRecordInfo<
+      '/essays/在别人的日常里重新认识自己',
+      '/essays/在别人的日常里重新认识自己',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/基金下跌时先检查什么': RouteRecordInfo<
+      '/essays/基金下跌时先检查什么',
+      '/essays/基金下跌时先检查什么',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/基金排名为什么不能照单全收': RouteRecordInfo<
+      '/essays/基金排名为什么不能照单全收',
+      '/essays/基金排名为什么不能照单全收',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/宽松政策怎样影响投资': RouteRecordInfo<
+      '/essays/宽松政策怎样影响投资',
+      '/essays/宽松政策怎样影响投资',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/封控中的物资照护与不确定感': RouteRecordInfo<
+      '/essays/封控中的物资照护与不确定感',
+      '/essays/封控中的物资照护与不确定感',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/工作中的价值交换': RouteRecordInfo<
+      '/essays/工作中的价值交换',
+      '/essays/工作中的价值交换',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/工作年限如何变成收入增长': RouteRecordInfo<
+      '/essays/工作年限如何变成收入增长',
+      '/essays/工作年限如何变成收入增长',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/市场急跌反弹与周期判断': RouteRecordInfo<
+      '/essays/市场急跌反弹与周期判断',
+      '/essays/市场急跌反弹与周期判断',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/想做的事': RouteRecordInfo<
+      '/essays/想做的事',
+      '/essays/想做的事',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/成长': RouteRecordInfo<
+      '/essays/成长',
+      '/essays/成长',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/把努力放在值得积累的方向': RouteRecordInfo<
+      '/essays/把努力放在值得积累的方向',
+      '/essays/把努力放在值得积累的方向',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/把注意力放回已经拥有的生活': RouteRecordInfo<
+      '/essays/把注意力放回已经拥有的生活',
+      '/essays/把注意力放回已经拥有的生活',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/教育': RouteRecordInfo<
+      '/essays/教育',
+      '/essays/教育',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/朋友': RouteRecordInfo<
+      '/essays/朋友',
+      '/essays/朋友',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/热爱与工作': RouteRecordInfo<
+      '/essays/热爱与工作',
+      '/essays/热爱与工作',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/爱情': RouteRecordInfo<
+      '/essays/爱情',
+      '/essays/爱情',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/看书': RouteRecordInfo<
+      '/essays/看书',
+      '/essays/看书',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/经济下行怎样传到个人生活': RouteRecordInfo<
+      '/essays/经济下行怎样传到个人生活',
+      '/essays/经济下行怎样传到个人生活',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/职业发展的能力资源与行业边界': RouteRecordInfo<
+      '/essays/职业发展的能力资源与行业边界',
+      '/essays/职业发展的能力资源与行业边界',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/职业选择中的成长支持与报酬': RouteRecordInfo<
+      '/essays/职业选择中的成长支持与报酬',
+      '/essays/职业选择中的成长支持与报酬',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/能力强为什么仍然不被重用': RouteRecordInfo<
+      '/essays/能力强为什么仍然不被重用',
+      '/essays/能力强为什么仍然不被重用',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/自驱力': RouteRecordInfo<
+      '/essays/自驱力',
+      '/essays/自驱力',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/被伤害之后重新站在自己这边': RouteRecordInfo<
+      '/essays/被伤害之后重新站在自己这边',
+      '/essays/被伤害之后重新站在自己这边',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/让爱好成为生活里长久的陪伴': RouteRecordInfo<
+      '/essays/让爱好成为生活里长久的陪伴',
+      '/essays/让爱好成为生活里长久的陪伴',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/读研': RouteRecordInfo<
+      '/essays/读研',
+      '/essays/读研',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/通胀的来源预期与政策反应': RouteRecordInfo<
+      '/essays/通胀的来源预期与政策反应',
+      '/essays/通胀的来源预期与政策反应',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/那些惊艳的人': RouteRecordInfo<
+      '/essays/那些惊艳的人',
+      '/essays/那些惊艳的人',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/配合工作与保留判断': RouteRecordInfo<
+      '/essays/配合工作与保留判断',
+      '/essays/配合工作与保留判断',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/金钱': RouteRecordInfo<
+      '/essays/金钱',
+      '/essays/金钱',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/银行存款取不出时信任在哪里断裂': RouteRecordInfo<
+      '/essays/银行存款取不出时信任在哪里断裂',
+      '/essays/银行存款取不出时信任在哪里断裂',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/随笔': RouteRecordInfo<
+      '/essays/随笔',
+      '/essays/随笔',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/essays/黄金在资产配置中的作用': RouteRecordInfo<
+      '/essays/黄金在资产配置中的作用',
+      '/essays/黄金在资产配置中的作用',
       Record<never, never>,
       Record<never, never>,
       | never
@@ -647,6 +647,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/posts/work/客服架构背后的业务选择': RouteRecordInfo<
+      '/posts/work/客服架构背后的业务选择',
+      '/posts/work/%E5%AE%A2%E6%9C%8D%E6%9E%B6%E6%9E%84%E8%83%8C%E5%90%8E%E7%9A%84%E4%B8%9A%E5%8A%A1%E9%80%89%E6%8B%A9',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/posts/work/所谓「职业素养」': RouteRecordInfo<
       '/posts/work/所谓「职业素养」',
       '/posts/work/%E6%89%80%E8%B0%93%E3%80%8C%E8%81%8C%E4%B8%9A%E7%B4%A0%E5%85%BB%E3%80%8D',
@@ -809,6 +816,22 @@ declare module 'vue-router/auto-routes' {
     'pages/essays/index.md': {
       routes:
         | '/essays/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/essays/burn out.md': {
+      routes:
+        | '/essays/burn out'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/essays/INFJ.md': {
+      routes:
+        | '/essays/INFJ'
       views:
         | never
       pathParamNames:
@@ -1190,22 +1213,6 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'pages/essays/burn out.md': {
-      routes:
-        | '/essays/burn out'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
-    'pages/essays/INFJ.md': {
-      routes:
-        | '/essays/INFJ'
-      views:
-        | never
-      pathParamNames:
-        | never
-    }
     'pages/fresh/index.md': {
       routes:
         | '/fresh/'
@@ -1401,6 +1408,14 @@ declare module 'vue-router/auto-routes' {
     'pages/posts/work/为程序长远考虑.md': {
       routes:
         | '/posts/work/为程序长远考虑'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/posts/work/客服架构背后的业务选择.md': {
+      routes:
+        | '/posts/work/客服架构背后的业务选择'
       views:
         | never
       pathParamNames:
