@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>温铮的小站</title>
+        <link>https://alive0103.github.io/</link>
+        <description>我于荒颓中睁眼，亦在灰烬里重燃</description>
+        <lastBuildDate>Mon, 07 Dec 2026 14:52:42 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <image>
+            <title>温铮的小站</title>
+            <url>http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png</url>
+            <link>https://alive0103.github.io/</link>
+        </image>
+        <copyright>CC BY-NC-SA 4.0 2026 © 王越洋</copyright>
+        <atom:link href="https://alive0103.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[小站介绍]]></title>
+            <link>https://alive0103.github.io/posts/things/小站介绍</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/小站介绍</guid>
+            <pubDate>Sun, 29 Nov 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>hi!很高兴遇见你</h2>
+<p>这里有关于产品、设计、前后端、大模型相关的技术分享，还有关于人生、爱好、职业选择等等的思考。相信你可以找到有意思的东西～</p>
+<p>本站主要分享语言类服务 &amp; FBT(用户体验类</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/小站介绍" target="_blank">https://alive0103.github.io/posts/things/小站介绍</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[「熵」的流动]]></title>
+            <link>https://alive0103.github.io/posts/tech/「熵」的流动</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/「熵」的流动</guid>
+            <pubDate>Mon, 28 Sep 2026 02:06:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><strong>能否计算一句话里的信息量，进而判断一次会话的质量？</strong></p>
+<p>用户提出问题，客服给出回答，有的回答很长，却让人不知道下一步该怎么办；有的只有几句话，就把事情说清楚了。如果能用一个量把这种区别表示出来</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/「熵」的流动" target="_blank">https://alive0103.github.io/posts/tech/「熵」的流动</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[本站复刻指南]]></title>
+            <link>https://alive0103.github.io/posts/tech/本站复刻指南</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/本站复刻指南</guid>
+            <pubDate>Mon, 28 Sep 2026 01:30:00 GMT</pubDate>
+            <description><![CDATA[从本地运行到部署维护，介绍本站的目录结构、内容组织、自定义模块、评论后端与常用写作样式。]]></description>
+            <content:encoded><![CDATA[<p>这个小站不是一套固定的主题模板，而是 <strong>Valaxy + Yun 主题 + 一组本地 Vue 组件</strong>。正式文章、随笔、读书笔记、相册和新鲜事都放在仓库里；评论则交给独立后端保存。</p>
+<blockquote>
+<p>复刻时不需要一次学会所有前端知识。先跑起来，替换个人信息，写一篇自己的文章；需要调整布局和交互时，再进入 Vue 组件。</p>
+</blockquote>
+<p>本文以当前的 <strong>Valaxy 0.28.11 + valaxy-theme-yun 0.28.11</strong> 为基础。文件名均相对于仓库根目录，示例中的用户名、域名和图片路径请替换成自己的内容。</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/本站复刻指南" target="_blank">https://alive0103.github.io/posts/tech/本站复刻指南</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[实习小记]]></title>
+            <link>https://alive0103.github.io/posts/things/实习小记</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/实习小记</guid>
+            <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<blockquote>
+<p>以下为本人参加的40场左右面试的面试官和几任mentor，从事职业多为后端开发，工作年限约为10年，主要针对就业环境，职业规划和工作细节展开。希望能给你带来一些思考。</p>
+</blockquote>
+<p>Q：当下后端就业市场的环</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/实习小记" target="_blank">https://alive0103.github.io/posts/things/实习小记</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[是啊，我也曾彻夜难眠]]></title>
+            <link>https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</guid>
+            <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<blockquote>
+<p>赠尔一缕剑气，愿尔所向披靡。</p>
+</blockquote>
+<p>此文写于本人经历艰难面试，即将正式入职之际，谨以此文纪念我完整的实习生涯，希望这篇文章能帮到正在迷茫焦虑的你。</p>
+<p>大致时间线：</p>
+<ul>
+<li>2024.11 - 2025</li>
+</ul>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠" target="_blank">https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+    </channel>
+</rss>

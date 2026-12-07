@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html  lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png">
+    <script>
+    ;(function () {
+      const prefersDark =
+        window.matchMedia &&
+        window.matchMedia('(prefers-color-scheme: dark)').matches
+      const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+      if (setting === 'dark' || (prefersDark && setting !== 'light'))
+        document.documentElement.classList.toggle('dark', true)
+    })()
+    </script>
+  <style type="text/css">
+    :root { color-scheme: light dark; --va-c-bg: #fff; }
+    html.dark { --va-c-bg: #000; }
+    html { background-color: var(--va-c-bg); }
+  </style><style id="valaxy-fouc">body{opacity:0!important}</style><style>body{transition:opacity .15s ease}</style><noscript><style>body{opacity:1!important}</style></noscript><script>(function foucGuardScript(maxDuration) {
+  var done = 0;
+  function reveal() {
+    if (done) return;
+    done = 1;
+    var s = document.getElementById("valaxy-fouc");
+    if (s) s.remove();
+  }
+  function check() {
+    var links = document.querySelectorAll('link[rel="stylesheet"]');
+    for (var i = 0; i < links.length; i++) {
+      if (!links[i].sheet) return;
+    }
+    reveal();
+  }
+  new MutationObserver(check).observe(document.head, {
+    childList: true,
+    attributes: true,
+    attributeFilter: ["media", "rel"]
+  });
+  addEventListener("load", reveal);
+  if (maxDuration)
+    setTimeout(reveal, maxDuration);
+})(5000)</script>
+    <script>
+    const locale = localStorage.getItem('valaxy-locale') || 'zh-CN';
+    document.documentElement.setAttribute('lang', locale);
+    </script>
+    
+  <script type="module" crossorigin src="/assets/index.ChPOe_AO.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime.CNC7AqOf.js">
+  <link rel="modulepreload" crossorigin href="/assets/framework.BPm4UcMm.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-i18n.D_ufcL_M.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/vue-router.DGUSgZyK.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/dayjs.C6oApm6X.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/pinia.CIrKM9fR.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/@vueuse/motion.DgoH3QnO.js">
+  <link rel="modulepreload" crossorigin href="/assets/theme.Du5RJPjM.js">
+  <link rel="modulepreload" crossorigin href="/assets/chunks/nprogress.Jo7NUwJe.js">
+  <link rel="stylesheet" crossorigin href="/assets/style.Bp-53BWs.css">
+<link rel="preload" href="/assets/KaTeX_AMS-Regular.BQhdFMY1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_AMS-Regular.DMm9YOAa.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Caligraphic-Bold.BEiXGLvX.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Caligraphic-Regular.CTRA-rTL.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Fraktur-Bold.CL6g_b3V.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Fraktur-Bold.BsDP51OF.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Fraktur-Regular.CTYiF6lA.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Fraktur-Regular.Dxdc4cR9.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Bold.Cx986IdX.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Bold.Jm3AIy58.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-BoldItalic.SpSLRI95.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Italic.NWA7e6Wa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Italic.BMLOBm91.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Regular.B22Nviop.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Main-Regular.Dr94JaBh.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Math-BoldItalic.iY-2wyZ7.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Math-Italic.t53AETM-.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Math-Italic.DA0__PXp.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Bold.D1sUS0GD.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Bold.DbIhKOiC.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Italic.C3H0VqGB.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Italic.DN2j7dab.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_SansSerif-Regular.CS6fqUqJ.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Script-Regular.D3wIWfF6.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Script-Regular.D5yQViql.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size1-Regular.mCD8mA8B.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size1-Regular.C195tn64.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size2-Regular.Dy4dx90m.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size2-Regular.oD1tc_U0.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size3-Regular.CTq5MqoE.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size4-Regular.Dl5lxZxV.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Size4-Regular.BF-4gkZK.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Typewriter-Regular.CO6r4hn1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/KaTeX_Typewriter-Regular.C0xS9mPB.woff" as="font" type="font/woff" crossorigin>
+<link rel="modulepreload" crossorigin href="/assets/theme.Du5RJPjM.js">
+<link rel="preload" href="/assets/none.DLM1AMsD.jpg" as="image">
+<link rel="preload" href="/assets/bg-img.kXdNMxcF.jpg" as="image">
+<link rel="preload" href="/assets/sidebar-bg-img.mp54gEws.webp" as="image">
+<link rel="preload" href="/assets/lg.CosQH4Cu.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/assets/lg.B0dIV2BS.svg" as="image">
+<link rel="preload" href="/assets/loading.BZOHaeKn.gif" as="image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新鲜事 - 温铮的小站</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@900&display=swap">
+<meta property="og:locale:alternate" content="en">
+<meta name="description" content="每天读懂科技与市场，每周看清变化的方向">
+<meta property="og:description" content="每天读懂科技与市场，每周看清变化的方向">
+<meta property="og:locale" content="zh-CN">
+<meta property="og:site_name" content="温铮的小站">
+<meta property="og:title" content="新鲜事">
+<meta property="og:image" content="http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alive0103.github.io/">
+<link rel="icon" href="http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png" type="image/png">
+<meta name="generator" content="Valaxy 0.28.11">
+<meta name="theme-color" content="#fff">
+<meta name="msapplication-TileColor" content="#fff">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <div id="app"><!--[--><!--[--><!--[--><!--v-if--><!--v-if--><div class="yun-page-header-gradient"></div><div class="yun-nav-menu z-$yun-z-nav-menu fixed bg-transparent" data-v-7cde2687><!--  --><div class="inline-flex justify-start items-center flex-1" data-v-7cde2687><button type="button" class="vt-hamburger menu-btn sidebar-toggle leading-4 size-12 lg:hidden" aria-label="mobile navigation" aria-expanded="false" inline-flex cursor="pointer" hover="bg-white/80 dark:bg-black/80" z="$yun-z-menu-btn" data-v-7cde2687><span class="vt-hamburger-container"><span class="vt-hamburger-top"></span><span class="vt-hamburger-middle"></span><span class="vt-hamburger-bottom"></span></span></button><a href="/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 data-v-7cde2687><!--[--><div class="size-6 i-ri-home-4-line"></div><!--]--></a><div class="hidden lg:contents" data-v-7cde2687><!--[--><a href="/posts/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="博客" data-v-7cde2687><!--[--><div class="size-6 i-ri-article-line"></div><!--]--></a><a href="/essays/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="随笔" data-v-7cde2687><!--[--><div class="size-6 i-ri-quill-pen-line"></div><!--]--></a><a aria-current="page" href="/fresh/" class="router-link-active router-link-exact-active va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="新鲜事" data-v-7cde2687><!--[--><div class="size-6 i-ri-newspaper-line"></div><!--]--></a><a href="/books/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="书架" data-v-7cde2687><!--[--><div class="size-6 i-ri-book-2-line"></div><!--]--></a><a href="/projects/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="项目" data-v-7cde2687><!--[--><div class="size-6 i-ri-code-box-line"></div><!--]--></a><a href="/albums/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="相册" data-v-7cde2687><!--[--><div class="size-6 i-ri-gallery-line"></div><!--]--></a><a href="/links/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="友链" data-v-7cde2687><!--[--><div class="size-6 i-ri-genderless-line"></div><!--]--></a><a href="/world/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="留言板" data-v-7cde2687><!--[--><div class="size-6 i-ri-earth-line"></div><!--]--></a><a href="/about/" class="va-link size-12 inline-flex-center cursor-pointer z-$yun-z-nav-menu text-$va-c-text" hover="bg-white/80 dark:bg-black/80 op-100" op-80 title="关于我" data-v-7cde2687><!--[--><div class="size-6 i-ri-user-line"></div><!--]--></a><!--]--></div></div><div class="flex flex-1 flex-center" data-v-7cde2687><div flex="~ center col h-full" class="nav-menu-title-container cursor-pointer" data-v-7cde2687><!----><span class="font-light truncate">温铮的小站</span></div></div><div class="inline-flex-center justify-end items-center flex-1" data-v-7cde2687><!-- <template v-if="!app.isMobile && themeConfig.nav">
+          <template v-for="item in themeConfig.nav" :key="item.text">
+            <AppLink
+              v-if="'link' in item"
+              :to="item.link"
+              class="menu-btn inline-flex-center p-2 transition text-$va-c-text"
+              inline-flex cursor="pointer"
+              hover="bg-white/80 dark:bg-black/80"
+              z="$yun-z-menu-btn"
+            >
+              {{ item.text }}
+            </AppLink>
+            <template v-else-if="'items' in item" />
+          </template>
+        </template> --><button class="yun-icon-btn rounded-none! hidden sm:inline-flex" title="切换语言" style="color:var(--va-c-text);" data-v-7cde2687><div i-ri-translate class="transition transform"></div></button><button class="yun-icon-btn yun-toggle-dark rounded-none!" title="切换深色模式" data-v-7cde2687><div i="ri-sun-line dark:ri-moon-line"></div></button><!--[--><button class="yun-search-btn yun-icon-btn popup-trigger rounded-none! size-12 inline-flex justify-center items-center" text="xl $va-c-text" title="搜索"><div i-ri-search-line op-80 hover="op-100"></div></button><!----><!--]--></div></div><!----><!--v-if--><!----><!--[--><div class="yun-bg"></div><!--]--><!----><a href="#" class="back-to-top yun-icon-btn bg-$va-c-bg-soft shadow-md"><div class="size-8" i-ri-arrow-up-s-line></div><svg class="progress-circle-container" viewBox="0 0 100 100"><circle stroke-dasharray="301.59289474462014 301.59289474462014" stroke-dashoffset="301.59289474462014" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="progress-circle" cx="50" cy="50" r="48" fill="none"></circle></svg></a><!--]--><!--[--><!--]--><!----><!--]--><div class="min-h-screen flex flex-col"><div class="mt-12 md:mt-24 yun-layout-wrapper__content"><!--[--><div class="fresh-page"><header class="fresh-page__header"><p class="fresh-page__eyebrow">科技 · 商业 · 市场</p><h1>新鲜事</h1><p class="fresh-page__desc">每天读懂科技与市场，每周看清变化的方向</p></header><div class="fresh" data-v-dfc93d60><div class="fresh__toolbar" data-v-dfc93d60><div class="fresh__editions" role="group" aria-label="简报类型" data-v-dfc93d60><!--[--><button type="button" aria-pressed="true" data-v-dfc93d60>全部</button><button type="button" aria-pressed="false" data-v-dfc93d60>日报</button><button type="button" aria-pressed="false" data-v-dfc93d60>周报</button><!--]--></div><p data-v-dfc93d60>每日看热点 · 每周看趋势</p></div><div class="fresh__topics" role="group" aria-label="关注领域" data-v-dfc93d60><!--[--><button type="button" aria-pressed="true" data-v-dfc93d60>全部领域</button><button type="button" aria-pressed="false" data-v-dfc93d60>大模型</button><button type="button" aria-pressed="false" data-v-dfc93d60>程序员</button><button type="button" aria-pressed="false" data-v-dfc93d60>科技</button><button type="button" aria-pressed="false" data-v-dfc93d60>客服与对话</button><button type="button" aria-pressed="false" data-v-dfc93d60>投资</button><button type="button" aria-pressed="false" data-v-dfc93d60>股票证券</button><!--]--></div><div class="fresh__issues" aria-live="polite" data-v-dfc93d60><!--[--><article class="fresh-issue--lead fresh-issue" data-v-dfc93d60><div class="fresh-issue__meta" data-v-dfc93d60><span class="fresh-issue__edition" data-v-dfc93d60>日报</span><span data-v-dfc93d60>2026年10月24日</span><span data-v-dfc93d60>30 条要闻</span><span class="fresh-issue__latest" data-v-dfc93d60>最近一期</span></div><h2 data-v-dfc93d60><a href="/fresh/2026-10-24" class="va-link" data-v-dfc93d60><!--[-->日报 · 2026.10.24｜Kimi 与 MiniMax 更新，纯语音模型和财报密集亮相<!--]--></a></h2><p class="fresh-issue__intro" data-v-dfc93d60>Kimi K3.1 Pro 上线，MiniMax M3.1 Flash 开放权重，国产模型加快产品与部署更新。Block 展示纯语音双工模型，OpenAI 披露训练环境隔离措施。开发者侧关注大文件分段缓存和数据库架构；市场侧，港股周五反弹，美股收跌，寒武纪与东方财富公布业绩。</p><ul class="fresh-issue__headlines" data-v-dfc93d60><!--[--><li data-v-dfc93d60>Kimi K3.1 Pro 上线</li><li data-v-dfc93d60>MiniMax M3.1 Flash 开放权重</li><li data-v-dfc93d60>OpenAI 披露前沿训练环境隔离措施</li><li data-v-dfc93d60>Block 展示纯语音双工模型 Dessa</li><li data-v-dfc93d60>Cloudflare 开放源站分段请求</li><li data-v-dfc93d60>寒武纪前三季净利润同比增逾一倍</li><!--]--></ul><div class="fresh-issue__footer" data-v-dfc93d60><div class="fresh-issue__tags" data-v-dfc93d60><!--[--><span data-v-dfc93d60>大模型</span><span data-v-dfc93d60>程序员</span><span data-v-dfc93d60>科技</span><span data-v-dfc93d60>客服与对话</span><span data-v-dfc93d60>投资</span><span data-v-dfc93d60>股票证券</span><!--]--></div><a href="/fresh/2026-10-24" class="va-link fresh-issue__read" aria-label="阅读日报 · 2026.10.24｜Kimi 与 MiniMax 更新，纯语音模型和财报密集亮相" data-v-dfc93d60><!--[--> 阅读日报 <span aria-hidden="true" data-v-dfc93d60>↗</span><!--]--></a></div></article><article class="fresh-issue" data-v-dfc93d60><div class="fresh-issue__meta" data-v-dfc93d60><span class="fresh-issue__edition" data-v-dfc93d60>日报</span><span data-v-dfc93d60>2026年10月23日</span><span data-v-dfc93d60>34 条要闻</span><!----></div><h2 data-v-dfc93d60><a href="/fresh/2026-10-23" class="va-link" data-v-dfc93d60><!--[-->日报 · 2026.10.23｜决策模型降本，安全与算力融资成为焦点<!--]--></a></h2><p class="fresh-issue__intro" data-v-dfc93d60>决策模型从通用问答中拆出分类、路由和风险判断，OpenAI 与蚂蚁数科同日加码；Claude 将形式化验证推进到真实软件库。另一边，浏览器与云备份服务面临安全压力，算力建设继续吸引巨额资本，Meta 的现金流与港股云通信融资也让投入如何回收成为焦点。</p><ul class="fresh-issue__headlines" data-v-dfc93d60><!--[--><li data-v-dfc93d60>OpenAI 决策 API 正式可用</li><li data-v-dfc93d60>蚂蚁发布 LingDT 决策模型</li><li data-v-dfc93d60>Claude 为真实软件生成安全证明</li><li data-v-dfc93d60>Arc 宣布 12 月停止服务</li><li data-v-dfc93d60>OpenAI 传洽谈新一轮巨额融资</li><li data-v-dfc93d60>Meta 股价承压，AI 支出受关注</li><!--]--></ul><div class="fresh-issue__footer" data-v-dfc93d60><div class="fresh-issue__tags" data-v-dfc93d60><!--[--><span data-v-dfc93d60>大模型</span><span data-v-dfc93d60>程序员</span><span data-v-dfc93d60>科技</span><span data-v-dfc93d60>客服与对话</span><span data-v-dfc93d60>投资</span><span data-v-dfc93d60>股票证券</span><!--]--></div><a href="/fresh/2026-10-23" class="va-link fresh-issue__read" aria-label="阅读日报 · 2026.10.23｜决策模型降本，安全与算力融资成为焦点" data-v-dfc93d60><!--[--> 阅读日报 <span aria-hidden="true" data-v-dfc93d60>↗</span><!--]--></a></div></article><article class="fresh-issue" data-v-dfc93d60><div class="fresh-issue__meta" data-v-dfc93d60><span class="fresh-issue__edition--weekly fresh-issue__edition" data-v-dfc93d60>周报</span><span data-v-dfc93d60>10/12 — 10/18</span><span data-v-dfc93d60>44 条要闻</span><!----></div><h2 data-v-dfc93d60><a href="/fresh/weekly-2026-10-18" class="va-link" data-v-dfc93d60><!--[-->周报 · 10.12—10.18｜开放模型密集发布，安全与算力账单走到台前<!--]--></a></h2><p class="fresh-issue__intro" data-v-dfc93d60>Gemini、Meta、DeepSeek、阶跃、蚂蚁和 Reflection 接连更新模型，开放权重与推理成本继续成为焦点。编程工具进入更深的工程流程，客服向实时语音和业务操作延伸；密钥泄露、越界访问及大额芯片融资，让安全边界与资金成本同样显眼。</p><ul class="fresh-issue__headlines" data-v-dfc93d60><!--[--><li data-v-dfc93d60>Gemini 4 Argon 与开放权重模型密集更新</li><li data-v-dfc93d60>DeepSeek 新快照与 Reflection Beam 上线</li><li data-v-dfc93d60>Claude Code 重做代码评审流程</li><li data-v-dfc93d60>OpenCode 披露第三方密钥泄露</li><li data-v-dfc93d60>语音客服深入业务操作与合规流程</li><li data-v-dfc93d60>AI 芯片融资与银行风险敞口受关注</li><!--]--></ul><div class="fresh-issue__footer" data-v-dfc93d60><div class="fresh-issue__tags" data-v-dfc93d60><!--[--><span data-v-dfc93d60>大模型</span><span data-v-dfc93d60>程序员</span><span data-v-dfc93d60>科技</span><span data-v-dfc93d60>客服与对话</span><span data-v-dfc93d60>投资</span><!--]--></div><a href="/fresh/weekly-2026-10-18" class="va-link fresh-issue__read" aria-label="阅读周报 · 10.12—10.18｜开放模型密集发布，安全与算力账单走到台前" data-v-dfc93d60><!--[--> 阅读周报 <span aria-hidden="true" data-v-dfc93d60>↗</span><!--]--></a></div></article><article class="fresh-issue" data-v-dfc93d60><div class="fresh-issue__meta" data-v-dfc93d60><span class="fresh-issue__edition--weekly fresh-issue__edition" data-v-dfc93d60>周报</span><span data-v-dfc93d60>10/05 — 10/11</span><span data-v-dfc93d60>24 条要闻</span><!----></div><h2 data-v-dfc93d60><a href="/fresh/weekly-2026-10-11" class="va-link" data-v-dfc93d60><!--[-->周报 · 10.05—10.11｜模型降本，Agent 开始重塑工程链路<!--]--></a></h2><p class="fresh-issue__intro" data-v-dfc93d60>模型成本继续下探，交互界面从文字扩展到可操作组件。数据库自研、代码迁移和云端快照展示了工程侧的变化；安全隔离、数学验证与客户来电接管，则提醒我们继续看系统如何收尾。</p><ul class="fresh-issue__headlines" data-v-dfc93d60><!--[--><li data-v-dfc93d60>GPT-6 扩大开放交互界面</li><li data-v-dfc93d60>Haiku 5.5 瞄准低成本子任务</li><li data-v-dfc93d60>Perplexity 自研 CobbleDB</li><li data-v-dfc93d60>GKE 快照缩短大模型冷启动</li><li data-v-dfc93d60>语音客服探索一人监管多通来电</li><!--]--></ul><div class="fresh-issue__footer" data-v-dfc93d60><div class="fresh-issue__tags" data-v-dfc93d60><!--[--><span data-v-dfc93d60>大模型</span><span data-v-dfc93d60>程序员</span><span data-v-dfc93d60>科技</span><span data-v-dfc93d60>客服与对话</span><!--]--></div><a href="/fresh/weekly-2026-10-11" class="va-link fresh-issue__read" aria-label="阅读周报 · 10.05—10.11｜模型降本，Agent 开始重塑工程链路" data-v-dfc93d60><!--[--> 阅读周报 <span aria-hidden="true" data-v-dfc93d60>↗</span><!--]--></a></div></article><article class="fresh-issue" data-v-dfc93d60><div class="fresh-issue__meta" data-v-dfc93d60><span class="fresh-issue__edition--weekly fresh-issue__edition" data-v-dfc93d60>周报</span><span data-v-dfc93d60>09/28 — 10/04</span><span data-v-dfc93d60>25 条要闻</span><!----></div><h2 data-v-dfc93d60><a href="/fresh/weekly-2026-10-04" class="va-link" data-v-dfc93d60><!--[-->周报 · 09.28—10.04｜常驻 Agent 与 AI 基建的两笔账<!--]--></a></h2><p class="fresh-issue__intro" data-v-dfc93d60>常驻智能体把工作延伸到会话之外，决策模型把路由与判断拆成独立能力；另一边，芯片售后回租和 AI 债务融资开始进入产业讨论。模型能力、工程交付和资本投入，正在走出不同的节奏。</p><ul class="fresh-issue__headlines" data-v-dfc93d60><!--[--><li data-v-dfc93d60>常驻 Agent 开始走向后台工作</li><li data-v-dfc93d60>Cloudflare 开源 Clef 决策模型</li><li data-v-dfc93d60>向量数据库的边界再次引发争论</li><li data-v-dfc93d60>微软更新实时转录与语音合成</li><li data-v-dfc93d60>AI 基建融资延伸到芯片</li><!--]--></ul><div class="fresh-issue__footer" data-v-dfc93d60><div class="fresh-issue__tags" data-v-dfc93d60><!--[--><span data-v-dfc93d60>大模型</span><span data-v-dfc93d60>程序员</span><span data-v-dfc93d60>科技</span><span data-v-dfc93d60>客服与对话</span><span data-v-dfc93d60>投资</span><!--]--></div><a href="/fresh/weekly-2026-10-04" class="va-link fresh-issue__read" aria-label="阅读周报 · 09.28—10.04｜常驻 Agent 与 AI 基建的两笔账" data-v-dfc93d60><!--[--> 阅读周报 <span aria-hidden="true" data-v-dfc93d60>↗</span><!--]--></a></div></article><!--]--></div><!----></div><div class="yun-card flex-center rounded-2 overflow-hidden comment yun-comment sm:p-6 lg:px-12 xl:px-16 fresh-page__comment" flex="col" min-h="100px" bg="$va-c-bg-light" w="full" p="4"><!----><!----><div class="yun-card-body relative" w="full" flex="~ col" items="center"><!--[--><!----><!--]--></div><!----></div></div><!--]--></div><footer flex="~ col" class="relative yun-footer va-footer px-4 py-4 pt-0 text-$va-c-text-light w-full mt-14" bg="white dark:$va-c-bg-soft" text="center sm"><div class="yun-cloud absolute top--10 left-0 right-0"><svg class="waves" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto"><defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" fill="var(--yun-c-cloud)"></path></defs><g class="parallax"><use xlink:href="#gentle-wave" x="48" y="0"></use><use xlink:href="#gentle-wave" x="48" y="3"></use><use xlink:href="#gentle-wave" x="48" y="5"></use><use xlink:href="#gentle-wave" x="48" y="7"></use></g></svg></div><!----><div class="copyright flex justify-center items-center gap-2" p="1"><span> © <!--[-->2022 - <!--]--> 2026</span><a class="animate-pulse inline-flex" href="https://www.yunyoujun.cn/sponsors/" target="_blank" title="Sponsor YunYouJun"><div class="i-ri-cloud-line"></div></a><span>王越洋</span></div><div class="powered" m="2"><span>由 <a href="https://github.com/YunYouJun/valaxy.git" target="_blank" rel="noopener">Valaxy</a> <span class="op-60">v0.28.11</span> 驱动</span><span mx-1>|</span><span><span>主题</span><span mx-1>-</span><a href="https://github.com/YunYouJun/valaxy.git" title="valaxy-theme-yun" target="_blank">Yun</a><span class="ml-1 op-60">v0.28.11</span></span></div><!--[--><!--]--><div class="yun-footer-gradient"></div></footer></div><!--]--></div><script>window.__INITIAL_STATE__='{"pinia":{"yun-app":{"bannerAnimationDone":false},"app":{"showLoading":true},"routerStore":{}}}'</script><script type="application/ld+json" data-hid="schema-org-graph">{"@context":"https://schema.org","@graph":[{"@id":"https://alive0103.github.io/#identity","@type":"Person","name":"王越洋","url":"https://alive0103.github.io/","image":{"@id":"https://alive0103.github.io/#/schema/image/1"},"sameAs":["https://github.com/Alive0103","http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/QQ.jpg","http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/%E5%BE%AE%E4%BF%A1.jpg","https://space.bilibili.com/1509553238?spm_id_from=333.1007.0.0","mailto:972477867@qq.com","https://www.travellings.cn/go.html"]},{"@id":"https://alive0103.github.io/#website","@type":"WebSite","dateModified":"2026-12-07T14:52:10.546Z","datePublished":"2026-12-07T14:52:10.546Z","inLanguage":"zh-CN","name":"新鲜事","url":"https://alive0103.github.io/","publisher":{"@id":"https://alive0103.github.io/#identity"}},{"@id":"https://alive0103.github.io/#webpage","@type":"WebPage","description":"每天读懂科技与市场，每周看清变化的方向","name":"新鲜事","url":"https://alive0103.github.io/","about":{"@id":"https://alive0103.github.io/#identity"},"isPartOf":{"@id":"https://alive0103.github.io/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://alive0103.github.io/"]}]},{"@id":"https://alive0103.github.io/#/schema/image/1","@type":"ImageObject","contentUrl":"http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png","inLanguage":"zh-CN","url":"http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png"}]}</script>
+  
+</body>
+</html>
