@@ -9,6 +9,8 @@ const fm = useFrontmatter<{
   itemCount: number
   periodStart?: string
   periodEnd?: string
+  audio?: string
+  cover?: string
 }>()
 
 const topicColors: Record<string, string> = {
@@ -35,6 +37,11 @@ const topicColors: Record<string, string> = {
       </div>
     </div>
     <p class="brief-header__intro">{{ fm.description }}</p>
+    <img v-if="fm.cover" :src="fm.cover" alt="周报封面" class="brief-header__cover">
+    <div v-if="fm.audio" class="brief-header__audio">
+      <span>🎧 今日早安语音播报</span>
+      <audio :src="fm.audio" controls preload="none" />
+    </div>
     <div v-if="fm.topics?.length" class="brief-header__topics">
       <span
         v-for="topic in fm.topics"
@@ -115,6 +122,34 @@ const topicColors: Record<string, string> = {
     color: var(--va-c-text);
     font-size: 0.98rem;
     line-height: 1.85;
+  }
+
+  &__cover {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    margin: 0.5rem 0 1rem;
+  }
+
+  &__audio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 0.75rem 0 1rem;
+    padding: 0.65rem 0.9rem;
+    border-radius: 0.75rem;
+    background: rgba(0, 120, 231, 0.06);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--va-c-text);
+
+    audio {
+      flex: 1;
+      min-width: 220px;
+      height: 34px;
+    }
   }
 
   &__topics span {

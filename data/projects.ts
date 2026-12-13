@@ -39,6 +39,7 @@ export const projectsData: ProjectEntry[] = [
     enSubtitle: 'Continual Learning & Class-Incremental NER',
     tags: ['NLP', 'NER', 'Continual Learning', 'LLM'],
     githubUrl: 'https://github.com/Alive0103/NLP-NER',
+    showcaseUrl: '/posts/tech/nlp-ner-continual-learning',
     featured: true,
   },
   {
@@ -53,6 +54,7 @@ export const projectsData: ProjectEntry[] = [
     enSubtitle: 'Knowledge Base Construction & RAG Pipeline',
     tags: ['Knowledge Graph', 'RAG', 'NLP', 'Python'],
     githubUrl: 'https://github.com/Alive0103/Knowledge-Graph',
+    showcaseUrl: '/posts/tech/knowledge-graph-rag',
     featured: true,
   },
   {

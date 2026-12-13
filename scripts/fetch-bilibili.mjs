@@ -84,8 +84,18 @@ async function main() {
     const context = await launchBiliChrome()
     const page = context.pages()[0]
     await page.goto('https://www.bilibili.com', { waitUntil: 'domcontentloaded' })
-    console.log('请在专用窗口完成 B站扫码登录，随后手动关闭此窗口。')
-    await page.waitForEvent('close', { timeout: 0 })
+    console.log('请在专用窗口点击右上角登录并用 B站 App 扫码确认；登录成功后会自动保存并关闭窗口。')
+    let closed = false
+    page.on('close', () => { closed = true })
+    while (!closed) {
+      const cookies = await context.cookies('https://www.bilibili.com').catch(() => [])
+      if (cookies.some(c => c.name === 'SESSDATA' && c.value)) {
+        await page.waitForTimeout(2000)
+        console.log('检测到 B站登录成功（SESSDATA 已保存）！')
+        break
+      }
+      await new Promise(r => setTimeout(r, 1000))
+    }
     await context.close()
     process.exit(0)
   }
@@ -94,7 +104,7 @@ async function main() {
     const context = await launchBiliChrome()
     const page = context.pages()[0]
     try {
-      await page.goto('https://www.bilibili.com/account/history', { waitUntil: 'domcontentloaded', timeout: 25000 })
+      await page.goto('https://www.bilibili.com', { waitUntil: 'commit', timeout: 25000 })
       await page.waitForTimeout(2500)
       const data = await page.evaluate(async () => {
         const res = await fetch('https://api.bilibili.com/x/web-interface/history/cursor?ps=30&type=archive', { credentials: 'include' })

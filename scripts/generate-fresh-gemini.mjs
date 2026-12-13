@@ -49,7 +49,7 @@ function parseArgs(argv) {
 async function findLatestXhsJson(xhsDir) {
   if (!existsSync(xhsDir)) return null
   const entries = await readdir(xhsDir)
-  const jsons = entries.filter(name => name.endsWith('.json'))
+  const jsons = entries.filter(name => name.endsWith('.json') && name !== 'history.json')
   if (!jsons.length) return null
   const withTime = await Promise.all(
     jsons.map(async name => {

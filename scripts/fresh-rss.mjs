@@ -1,9 +1,11 @@
 export const strip = html => html
   .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-  .replace(/&(?:amp|#38);/g, '&').replace(/&nbsp;/g, ' ')
+  .replace(/&(?:amp|#38);/g, '&')
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+  .replace(/&nbsp;/g, ' ')
   .replace(/<[^>]+>/g, ' ')
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+  .replace(/<[^>]+>/g, ' ')
   .replace(/\s+/g, ' ').trim()
 
 const field = (block, tag) => block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`))?.[1] ?? ''

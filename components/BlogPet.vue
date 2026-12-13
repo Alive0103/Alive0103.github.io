@@ -1,14 +1,18 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import type { Component } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
+import { loadKnowledgeGraph, normalizeArticlePath, resolveLiveRoutePath } from '../composables/useKnowledgeGraph'
 import { petLines } from '../data/pet-lines'
+import type { PetCompanionEntry, PetRecommendation } from '../data/pet-companion'
 import type { PetPose } from './PetModel.vue'
 
 type Point = { x: number, y: number }
 type FloatParticle = { id: number, text: string, x: number }
+type CompanionModule = typeof import('../data/pet-companion')
 
 const route = useRoute()
+const router = useRouter()
 const stage = ref<HTMLElement>()
 const pet = ref<HTMLElement>()
 const handle = ref<HTMLButtonElement>()
@@ -20,15 +24,21 @@ const focus = ref<Point>({ x: 0, y: 0 })
 const position = ref<Point>({ x: 0, y: 1 })
 const dragTilt = ref(0)
 const message = ref('')
+const activeRec = ref<PetRecommendation | null>(null)
 const soundEnabled = ref(true)
 const particles = ref<FloatParticle[]>([])
+const bubbleHovered = ref(false)
 
+let companionMod: CompanionModule | null = null
+let companionPromise: Promise<CompanionModule | null> | null = null
 let previousLine = ''
 let bubbleTimer: number
 let poseTimer: number
 let sleepTimer: number
+let entryGreetTimer: number
 let particleId = 0
 let frame = 0
+let scrollFrame = 0
 let compact: MediaQueryList
 let motion: MediaQueryList
 let gesture: { id: number, origin: Point, offset: Point, lastX: number } | undefined
@@ -38,7 +48,32 @@ let lastRubPoint: Point | undefined
 let lastRubAt = 0
 let audioCtx: AudioContext | undefined
 
+// Article reading state
+let currentArticleKey = ''
+let announcedStages = new Set<'open' | 'mid' | 'end'>()
+let spokenHookMatches = new Set<string>()
+let lastAutoSpeakAt = 0
+
 const IDLE_SLEEP_MS = 45_000
+
+const normalizedPath = computed(() => normalizeArticlePath(route.path))
+const isArticleRoute = computed(() => /^\/(posts|essays|books|fresh)\/.+/.test(normalizedPath.value))
+const graphLinkTarget = computed(() =>
+  isArticleRoute.value
+    ? { path: '/graph/', query: { node: normalizedPath.value } }
+    : '/graph/',
+)
+
+const recTarget = computed(() => {
+  const rec = activeRec.value
+  if (!rec) return null
+  const livePath = resolveLiveRoutePath(router, rec.path, rec.draft)
+  return {
+    to: livePath ?? { path: '/graph/', query: { node: rec.path } },
+    label: livePath ? `下一篇：${rec.title} ↗` : `星图查看：${rec.title} ↗`,
+    reason: rec.reason,
+  }
+})
 
 const dockStyle = computed(() => {
   const x = position.value.x * 100
@@ -50,6 +85,7 @@ const actionLabel = computed(() => {
   if (!open.value) return '唤醒小猫海苔'
   if (status.value === 'error') return '小猫加载失败，点击重试'
   if (status.value === 'loading') return '正在唤醒海苔'
+  if (isArticleRoute.value) return '单击听海苔伴读当前章节、双击蹦跳、轻抚撸猫、拖动可挪动海苔'
   return '单击说话、双击蹦跳、轻抚撸猫、拖动可挪动海苔'
 })
 
@@ -62,6 +98,19 @@ function save() {
     open: open.value,
     sound: soundEnabled.value,
   }))
+}
+
+async function ensureCompanionMod(): Promise<CompanionModule | null> {
+  if (companionMod) return companionMod
+  if (!companionPromise) {
+    companionPromise = import('../data/pet-companion')
+      .then((m) => {
+        companionMod = m
+        return m
+      })
+      .catch(() => null)
+  }
+  return companionPromise
 }
 
 /** Synthesize a soft, lightweight Web Audio cat chirp/purr without external assets. */
@@ -131,9 +180,10 @@ function scheduleSleep() {
   window.clearTimeout(sleepTimer)
   if (!open.value) return
   sleepTimer = window.setTimeout(() => {
-    if (pose.value === 'idle' && !gesture) {
+    if (pose.value === 'idle' && !gesture && !bubbleHovered.value) {
       pose.value = 'sleep'
       message.value = ''
+      activeRec.value = null
     }
   }, IDLE_SLEEP_MS)
 }
@@ -148,10 +198,21 @@ async function load() {
   }
 }
 
+function scheduleBubbleHide(delayMs: number) {
+  window.clearTimeout(bubbleTimer)
+  bubbleTimer = window.setTimeout(() => {
+    if (bubbleHovered.value) return
+    message.value = ''
+    activeRec.value = null
+  }, delayMs)
+}
+
 function quiet() {
   window.clearTimeout(bubbleTimer)
   window.clearTimeout(poseTimer)
+  window.clearTimeout(entryGreetTimer)
   message.value = ''
+  activeRec.value = null
   if (pose.value !== 'sleep') pose.value = 'idle'
 }
 
@@ -191,15 +252,24 @@ function toggleSound() {
   }
 }
 
-function speak(group: string[], nextPose: PetPose = 'tap', durationMs = 1000) {
+function speak(
+  group: string[],
+  nextPose: PetPose = 'tap',
+  durationMs = 1000,
+  recommendation: PetRecommendation | null = null,
+  bubbleMs?: number,
+) {
+  if (!group.length) return
   const choices = group.length > 1 ? group.filter(line => line !== previousLine) : group
   previousLine = choices[Math.floor(Math.random() * choices.length)]
   window.clearTimeout(bubbleTimer)
   window.clearTimeout(poseTimer)
   message.value = previousLine
+  activeRec.value = recommendation
   pose.value = nextPose
   poseTimer = window.setTimeout(() => { pose.value = 'idle' }, durationMs)
-  bubbleTimer = window.setTimeout(() => { message.value = '' }, 4800)
+  const stayMs = bubbleMs ?? (recommendation ? 7800 : 5200)
+  scheduleBubbleHide(stayMs)
   scheduleSleep()
 }
 
@@ -210,9 +280,198 @@ function feedFish() {
   speak(petLines.feed, 'excited', 1400)
 }
 
+/** Measure article reading progress (0..1) and active heading in viewport. */
+function inspectReadingContext(): { progress: number, activeHeading: string, title: string, headings: string[], firstPara: string } {
+  const md = document.querySelector<HTMLElement>('.yun-main article.markdown-body')
+  const h1Text = document.querySelector<HTMLElement>('.yun-page-header h1, .post-title, h1')?.textContent?.trim() || ''
+
+  if (!md) {
+    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight)
+    return {
+      progress: clamp(window.scrollY / maxScroll, 0, 1),
+      activeHeading: '',
+      title: h1Text,
+      headings: [],
+      firstPara: '',
+    }
+  }
+
+  const rect = md.getBoundingClientRect()
+  const readableSpan = Math.max(1, rect.height - window.innerHeight * 0.45)
+  const scrolledInto = window.innerHeight * 0.35 - rect.top
+  const progress = clamp(scrolledInto / readableSpan, 0, 1)
+
+  const headingEls = Array.from(md.querySelectorAll<HTMLElement>('h2, h3'))
+  const headings = headingEls.map(el => el.textContent?.replace(/^#\s*/, '').trim() || '').filter(Boolean)
+
+  let activeHeading = ''
+  const cutoffY = window.innerHeight * 0.46
+  for (let i = 0; i < headingEls.length; i++) {
+    const hRect = headingEls[i].getBoundingClientRect()
+    if (hRect.top <= cutoffY)
+      activeHeading = headings[i] || activeHeading
+  }
+  if (!activeHeading && headings.length && progress > 0.12)
+    activeHeading = headings[0]
+
+  const firstPara = md.querySelector('p')?.textContent?.trim() || ''
+  return { progress, activeHeading, title: h1Text, headings, firstPara }
+}
+
+async function resolveCompanionEntry(ctx?: { title: string, headings: string[], firstPara: string }): Promise<PetCompanionEntry | null> {
+  if (!isArticleRoute.value) return null
+  const mod = await ensureCompanionMod()
+  if (!mod) return null
+
+  const exact = mod.petCompanionMap[normalizedPath.value]
+  if (exact) {
+    // In production SSG, if the curated primary recommendation is a draft, prefer a live neighbor if available
+    if (exact.recommendation && !resolveLiveRoutePath(router, exact.recommendation.path, exact.recommendation.draft)) {
+      const kg = await loadKnowledgeGraph()
+      const art = kg?.articles.find(a => a.id === normalizedPath.value)
+      const liveRec = art?.recommendations.find(r => Boolean(resolveLiveRoutePath(router, r.path, r.draft)))
+      if (liveRec) {
+        return {
+          ...exact,
+          recommendation: {
+            path: liveRec.path,
+            title: liveRec.title,
+            reason: liveRec.reason,
+            draft: liveRec.draft,
+          },
+        }
+      }
+    }
+    return exact
+  }
+
+  const snapshot = ctx ?? inspectReadingContext()
+  const fallback = mod.buildRuntimeFallbackCompanion(snapshot.title, snapshot.headings, snapshot.firstPara)
+  const kg = await loadKnowledgeGraph()
+  const kgArt = kg?.articles.find(a => a.id === normalizedPath.value)
+  const kgRec = kgArt?.recommendations.find(r => Boolean(resolveLiveRoutePath(router, r.path, r.draft))) || kgArt?.recommendations[0]
+  if (kgRec) {
+    fallback.recommendation = {
+      path: kgRec.path,
+      title: kgRec.title,
+      reason: kgRec.reason,
+      draft: kgRec.draft,
+    }
+  }
+  return fallback
+}
+
+function findMatchingHook(entry: PetCompanionEntry, activeHeading: string) {
+  if (!activeHeading || !entry.sectionHooks?.length) return null
+  const norm = activeHeading.toLowerCase()
+  return entry.sectionHooks.find(h => norm.includes(h.match.toLowerCase()) || h.match.toLowerCase().includes(norm.slice(0, 6))) || null
+}
+
+async function speakArticleCompanion(mode: 'auto-open' | 'auto-mid' | 'auto-end' | 'click') {
+  const ctx = inspectReadingContext()
+  const entry = await resolveCompanionEntry(ctx)
+  if (!entry) return false
+
+  const hook = findMatchingHook(entry, ctx.activeHeading)
+
+  if (mode === 'auto-open') {
+    if (!open.value || pose.value === 'sleep') return false
+    announcedStages.add('open')
+    lastAutoSpeakAt = Date.now()
+    speak(entry.opening, 'tap', 900, null, 5800)
+    return true
+  }
+
+  if (mode === 'auto-mid') {
+    if (!open.value || pose.value === 'sleep') return false
+    announcedStages.add('mid')
+    lastAutoSpeakAt = Date.now()
+    if (hook && !spokenHookMatches.has(hook.match)) {
+      spokenHookMatches.add(hook.match)
+      speak([hook.line], 'tap', 950, null, 6200)
+    }
+    else {
+      speak(entry.mid.length ? entry.mid : entry.opening, 'tap', 950, null, 5800)
+    }
+    return true
+  }
+
+  if (mode === 'auto-end') {
+    if (!open.value || pose.value === 'sleep') return false
+    announcedStages.add('end')
+    lastAutoSpeakAt = Date.now()
+    speak(entry.end.length ? entry.end : entry.mid, 'excited', 1100, entry.recommendation ?? null, 8500)
+    return true
+  }
+
+  // Click interaction: pick stage-appropriate lines cleanly
+  window.clearTimeout(entryGreetTimer)
+  lastAutoSpeakAt = Date.now()
+  if (ctx.progress >= 0.78) {
+    announcedStages.add('end')
+    speak(entry.end.length ? entry.end : entry.mid, 'tap', 1000, entry.recommendation ?? null, 8200)
+    return true
+  }
+
+  if (ctx.progress >= 0.22) {
+    announcedStages.add('mid')
+    if (hook && !spokenHookMatches.has(hook.match)) {
+      spokenHookMatches.add(hook.match)
+      speak([hook.line], 'tap', 950, null, 6400)
+      return true
+    }
+    const pool = [...entry.mid, ...(hook ? [hook.line] : [])].filter(Boolean)
+    speak(pool.length ? pool : entry.opening, 'tap', 950, null, 6000)
+    return true
+  }
+
+  announcedStages.add('open')
+  const earlyPool = [...entry.opening, ...(hook ? [hook.line] : [])]
+  speak(earlyPool, 'tap', 950, null, 6000)
+  return true
+}
+
+function handleArticleScroll() {
+  if (!open.value || !isArticleRoute.value || pose.value === 'sleep' || gesture) return
+  cancelAnimationFrame(scrollFrame)
+  scrollFrame = requestAnimationFrame(async () => {
+    const now = Date.now()
+    if (now - lastAutoSpeakAt < 6500) return
+    const ctx = inspectReadingContext()
+
+    if (ctx.progress >= 0.82 && !announcedStages.has('end')) {
+      await speakArticleCompanion('auto-end')
+    }
+    else if (ctx.progress >= 0.36 && ctx.progress < 0.78 && !announcedStages.has('mid')) {
+      await speakArticleCompanion('auto-mid')
+    }
+  })
+}
+
 function greet(path: string) {
-  const section = path.split('/')[1]
-  if (section === 'essays' || section === 'posts' || section === 'fresh')
+  window.clearTimeout(entryGreetTimer)
+  const norm = normalizeArticlePath(path)
+
+  if (norm !== currentArticleKey) {
+    currentArticleKey = norm
+    announcedStages = new Set()
+    spokenHookMatches = new Set()
+    lastAutoSpeakAt = 0
+  }
+
+  if (/^\/(posts|essays|books|fresh)\/.+/.test(norm)) {
+    void ensureCompanionMod()
+    if (open.value && pose.value !== 'sleep') {
+      entryGreetTimer = window.setTimeout(() => {
+        if (normalizeArticlePath(route.path) === norm && !announcedStages.has('open'))
+          void speakArticleCompanion('auto-open')
+      }, 720)
+    }
+    return
+  }
+
+  const section = norm.split('/')[1]
+  if (section === 'essays' || section === 'posts' || section === 'fresh' || section === 'graph')
     speak(petLines[section], 'tap', 900)
   else
     quiet()
@@ -220,17 +479,17 @@ function greet(path: string) {
 
 function greetCurrentSection(event: MouseEvent) {
   if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
-  const link = (event.target as Element).closest<HTMLAnchorElement>('a[href="/essays/"], a[href="/posts/"], a[href="/fresh/"]')
+  const link = (event.target as Element).closest<HTMLAnchorElement>('a[href="/essays/"], a[href="/posts/"], a[href="/fresh/"], a[href="/graph/"]')
   if (link?.pathname === route.path && link.target !== '_blank') greet(route.path)
 }
 
 function pickContextLines() {
   const hour = new Date().getHours()
-  if (hour >= 0 && hour < 5 && Math.random() < 0.4) return petLines.night
-  return petLines[route.path.split('/')[1]] ?? petLines.home
+  if (hour >= 0 && hour < 5 && Math.random() < 0.32) return petLines.night
+  return petLines[normalizedPath.value.split('/')[1]] ?? petLines.home
 }
 
-function interact(event: MouseEvent) {
+async function interact(event: MouseEvent) {
   if (moved && event.detail) return
   if (!open.value) {
     setOpen(true)
@@ -249,6 +508,12 @@ function interact(event: MouseEvent) {
 
   playCatSound('meow')
   spawnParticle('🐾')
+
+  if (isArticleRoute.value) {
+    const handled = await speakArticleCompanion('click')
+    if (handled) return
+  }
+
   speak(pickContextLines(), 'tap', 950)
 }
 
@@ -305,6 +570,7 @@ function drag(event: PointerEvent) {
     moved = true
     window.clearTimeout(poseTimer)
     pose.value = 'drag'
+    activeRec.value = null
     message.value = petLines.drag[Math.floor(Math.random() * petLines.drag.length)]
   }
   const vx = event.clientX - gesture.lastX
@@ -324,8 +590,7 @@ function release(event: PointerEvent) {
   dragTilt.value = 0
   if (moved) {
     pose.value = 'idle'
-    window.clearTimeout(bubbleTimer)
-    bubbleTimer = window.setTimeout(() => { message.value = '' }, 2200)
+    scheduleBubbleHide(2200)
     save()
     scheduleSleep()
   }
@@ -353,7 +618,26 @@ function look(event: PointerEvent) {
   })
 }
 
-watch(() => route.path, greet)
+function onBubbleEnter() {
+  bubbleHovered.value = true
+  window.clearTimeout(bubbleTimer)
+}
+
+function onBubbleLeave() {
+  bubbleHovered.value = false
+  if (message.value)
+    scheduleBubbleHide(activeRec.value ? 4200 : 2800)
+}
+
+function goGraph() {
+  void router.push(graphLinkTarget.value)
+}
+
+watch(() => route.path, async (newPath) => {
+  await nextTick()
+  greet(newPath)
+})
+
 onMounted(() => {
   compact = matchMedia('(max-width: 640px)')
   motion = matchMedia('(prefers-reduced-motion: no-preference)')
@@ -362,14 +646,18 @@ onMounted(() => {
   document.addEventListener('click', greetCurrentSection, true)
   compact.addEventListener('change', restore)
   window.addEventListener('pointermove', look, { passive: true })
+  window.addEventListener('scroll', handleArticleScroll, { passive: true })
 })
+
 onBeforeUnmount(() => {
   document.removeEventListener('click', greetCurrentSection, true)
   quiet()
   window.clearTimeout(sleepTimer)
   cancelAnimationFrame(frame)
+  cancelAnimationFrame(scrollFrame)
   compact.removeEventListener('change', restore)
   window.removeEventListener('pointermove', look)
+  window.removeEventListener('scroll', handleArticleScroll)
   void audioCtx?.close()
 })
 </script>
@@ -441,6 +729,14 @@ onBeforeUnmount(() => {
         </div>
 
         <div v-if="open" class="pet-tools">
+          <button
+            type="button"
+            :title="isArticleRoute ? '在知识星图查看本文联结' : '打开全站知识星图'"
+            :aria-label="isArticleRoute ? '在知识星图查看本文联结' : '打开全站知识星图'"
+            @click.stop="goGraph"
+          >
+            ✦
+          </button>
           <button type="button" title="喂小鱼干" aria-label="喂海苔小鱼干" @click.stop="feedFish">🐟</button>
           <button
             type="button"
@@ -454,7 +750,28 @@ onBeforeUnmount(() => {
           <button type="button" title="收起海苔" aria-label="收起海苔" @click.stop="tuckAway">−</button>
         </div>
 
-        <p class="pet-bubble" role="status" :class="{ 'is-below': position.y < 0.5, 'align-right': position.x > 0.5 }">{{ message }}</p>
+        <div
+          v-if="message"
+          class="pet-bubble"
+          role="status"
+          :class="{
+            'is-below': position.y < 0.5,
+            'align-right': position.x > 0.5,
+            'has-action': Boolean(recTarget),
+          }"
+          @pointerenter="onBubbleEnter"
+          @pointerleave="onBubbleLeave"
+        >
+          <p class="pet-bubble__text">{{ message }}</p>
+          <RouterLink
+            v-if="recTarget"
+            :to="recTarget.to"
+            :title="recTarget.reason"
+            class="pet-bubble__rec"
+          >
+            {{ recTarget.label }}
+          </RouterLink>
+        </div>
       </aside>
     </div>
   </Teleport>
@@ -482,7 +799,7 @@ onBeforeUnmount(() => {
 .pet-paw svg { width: 24px; height: 24px; }
 .pet-retry { position: absolute; bottom: 6%; padding: 2px 9px; border-radius: 1em; font-size: 12px; }
 .pet-tools { position: absolute; top: -4px; right: -4px; display: flex; gap: 3px; transition: opacity 0.2s ease; }
-.pet-tools > * { display: grid; place-items: center; width: 25px; height: 25px; padding: 0; border-radius: 50%; text-decoration: none; font: 13px/1 system-ui, sans-serif; cursor: pointer; transition: transform 0.15s ease; }
+.pet-tools > * { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border-radius: 50%; text-decoration: none; font: 12px/1 system-ui, sans-serif; cursor: pointer; transition: transform 0.15s ease; }
 .pet-tools > *:hover { transform: scale(1.1); }
 @media (hover: hover) {
   .pet-tools { opacity: 0; pointer-events: none; }
@@ -508,10 +825,55 @@ onBeforeUnmount(() => {
   opacity: 0.75;
   animation: pet-zzz 2.4s ease-in-out infinite;
 }
-.pet-bubble { position: absolute; bottom: calc(100% + 4px); left: 0; width: max-content; max-width: min(190px, 62vw); margin: 0; padding: 9px 13px; border: 1px solid var(--pet-edge); border-radius: 12px 12px 12px 3px; background: var(--pet-paper); color: var(--pet-ink); box-shadow: 0 3px 12px #21152916; font-size: 13px; line-height: 1.55; pointer-events: none; }
-.pet-bubble:empty { display: none; }
+.pet-bubble {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 0;
+  width: max-content;
+  max-width: min(238px, 72vw);
+  margin: 0;
+  padding: 9px 13px;
+  border: 1px solid var(--pet-edge);
+  border-radius: 12px 12px 12px 3px;
+  background: var(--pet-paper);
+  color: var(--pet-ink);
+  box-shadow: 0 4px 16px #2115291a;
+  font-size: 12.5px;
+  line-height: 1.58;
+  pointer-events: none;
+}
+.pet-bubble.has-action {
+  pointer-events: auto;
+}
 .pet-bubble.is-below { bottom: auto; top: calc(100% + 4px); }
 .pet-bubble.align-right { left: auto; right: 0; }
+.pet-bubble__text { margin: 0; }
+.pet-bubble__rec {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 6px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, #8b7be0 16%, transparent);
+  color: #7c6ae6;
+  font-size: 11.5px;
+  font-weight: 650;
+  text-decoration: none;
+  line-height: 1.35;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.pet-bubble__rec:hover {
+  background: #7c6ae6;
+  color: #fff;
+}
+:global(html.dark .pet-bubble__rec) {
+  color: #c4b5fd;
+  background: rgba(139, 123, 224, 0.24);
+}
+:global(html.dark .pet-bubble__rec:hover) {
+  background: #8b7be0;
+  color: #fff;
+}
 
 @keyframes pet-hop {
   0%, 100% { transform: translateY(0); }

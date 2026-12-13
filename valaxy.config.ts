@@ -11,6 +11,7 @@ const safelist = [
   'i-ri-quill-pen-line',
   'i-ri-newspaper-line',
   'i-ri-book-2-line',
+  'i-ri-mind-map',
   'i-ri-music-2-line',
   'i-ri-gallery-view',
   'i-ri-gallery-line',
@@ -75,6 +76,11 @@ export default defineValaxyConfig<UserThemeConfig>({
         link: '/books/',
         icon: 'i-ri-book-2-line',
       },
+      {
+        text: '星图',
+        link: '/graph/',
+        icon: 'i-ri-mind-map',
+      },
       // 音乐馆暂时下线，恢复时取消注释（pages 卡片与 App.vue 的 GlobalMusicBox 同理）
       // {
       //   text: '音乐',
@@ -132,6 +138,12 @@ export default defineValaxyConfig<UserThemeConfig>({
         url: '/books/',
         icon: 'i-ri-book-2-line',
         color: '#B0793A',
+      },
+      {
+        name: '星图',
+        url: '/graph/',
+        icon: 'i-ri-mind-map',
+        color: '#8B7BE0',
       },
       // {
       //   name: '音乐',

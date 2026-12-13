@@ -1,0 +1,90 @@
+name: Intel Workbench Remote Action
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "远程执行动作 (sync | brief | draft)"
+        required: true
+        default: "sync"
+        type: choice
+        options:
+          - sync
+          - brief
+          - draft
+      item_ids:
+        description: "选定的情报 ID 列表（逗号分隔，仅 draft 模式使用）"
+        required: false
+        default: ""
+        type: string
+      custom_angle:
+        description: "自定义切入视角（可选，仅 draft 模式使用）"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  run-intel:
+    runs-on: ubuntu-latest
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      INTEL_PASSWORD: ${{ secrets.INTEL_PASSWORD }}
+      INTEL_GITHUB_TOKEN: ${{ secrets.INTEL_GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v3
+        with:
+          version: 9
+
+      - name: Use Node.js LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+
+      - name: Install Dependencies
+        run: pnpm install
+
+      - name: Fetch Multi-Source Feeds & Rebuild Hub
+        run: |
+          node scripts/fetch-fresh.mjs
+          node scripts/fetch-bilibili.mjs || true
+          node scripts/intel-hub.mjs
+
+      - name: Generate Daily Fresh Brief (when action == brief)
+        if: ${{ inputs.action == 'brief' }}
+        run: |
+          node scripts/generate-fresh-gemini.mjs
+
+      - name: Generate Selected Research Draft (when action == draft)
+        if: ${{ inputs.action == 'draft' && inputs.item_ids != '' }}
+        env:
+          INPUT_IDS: ${{ inputs.item_ids }}
+          INPUT_ANGLE: ${{ inputs.custom_angle }}
+        run: |
+          node --input-type=module -e "
+            import { generateWorkbenchResearchDraft } from './scripts/intel-hub.mjs';
+            const itemIds = (process.env.INPUT_IDS || '').split(',').map(s => s.trim()).filter(Boolean);
+            const res = await generateWorkbenchResearchDraft({ itemIds, customAngle: process.env.INPUT_ANGLE || '' });
+            console.log('Generated draft:', res.relPath);
+          "
+
+      - name: Repack AES-256-GCM Encrypted Vault
+        run: node scripts/build-intel-vault.mjs
+
+      - name: Commit & Push Updated Vault / Docs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/intel-vault.enc.json pages/fresh pages/posts
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(intel): remote ${{ inputs.action }} update via Intel Workbench"
+            git push origin HEAD:main
+          fi
