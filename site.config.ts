@@ -3,6 +3,7 @@ import { defineSiteConfig } from 'valaxy'
 export default defineSiteConfig({
   url: 'https://alive0103.github.io/',
   lang: 'zh-CN',
+  languages: ['zh-CN'],
   cdn: {
     prefix: 'https://cdn.jsdelivr.net/npm/',
   },

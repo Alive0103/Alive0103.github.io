@@ -1,0 +1,21 @@
+{
+  "role": "程序员 · Agent 开发者 · 科研与个人成长关注者",
+  "interests": [
+    "AI Agent 开发与底层机制（记忆系统、上下文工程、多智能体、RSI 自我进化）",
+    "大厂动态与大模型前沿科研（LLM、基础模型进展、论文与技术路线）",
+    "个人成长与高效学习方法"
+  ],
+  "exclude": [
+    "纯娱乐八卦、明星绯闻",
+    "泛泛而谈的科普水文、培训班卖课引流、纯焦虑营销号",
+    "软件工具/IDE 的安装教程或带货评测（除非与底层 Agent 机制强相关）",
+    "重复的旧闻转载"
+  ],
+  "fixedKeywords": {
+    "xhs": ["大厂", "Agent开发", "AI", "记忆系统", "上下文", "LLM", "RSI", "科研", "模型", "个人成长学习", "重置"],
+    "bilibili": ["大厂", "Agent开发", "AI", "记忆系统", "上下文", "LLM", "RSI", "科研", "模型", "个人成长学习", "重置"]
+  },
+  "dynamicKeywordCount": 3,
+  "readRecentBlogPosts": true,
+  "readRecentFreshBriefs": true
+}

@@ -24,7 +24,14 @@ for (const date of dailyDates) {
 for (const date of dailyDates) {
   const name = `${date}.md`
   if (files.includes(name)) {
-    await unlink(new URL(name, directory))
+    const dailyUrl = new URL(name, directory)
+    const dailyMd = await readFile(dailyUrl, 'utf8')
+    const dailyFm = load(dailyMd.split('---')[1] ?? '', { schema: JSON_SCHEMA }) ?? {}
+    if (dailyFm.mark) {
+      console.log(`已保留精选日报（mark: true）：${name}`)
+      continue
+    }
+    await unlink(dailyUrl)
     console.log(`已归档：${name}`)
   }
 }

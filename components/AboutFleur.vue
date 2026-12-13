@@ -36,9 +36,6 @@
 
     <!-- Grain overlay -->
     <div class="fleur__grain" aria-hidden />
-
-    <!-- Global Portfolio Launcher (nav button + modal) -->
-    <GlobalPortfolioLauncher />
   </div>
 </template>
 
@@ -50,7 +47,6 @@ import WorksSection from './AboutFleur/WorksSection.vue'
 import PlaygroundSection from './AboutFleur/PlaygroundSection.vue'
 import FooterSection from './AboutFleur/FooterSection.vue'
 import StickerLayer from './AboutFleur/StickerLayer.vue'
-import GlobalPortfolioLauncher from './GlobalPortfolioLauncher.vue'
 
 const awake = ref(false)
 const reducedMotion = ref(false)

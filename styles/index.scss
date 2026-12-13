@@ -90,6 +90,10 @@
   }
 }
 
+.post-card-wrapper:has(.post-status-icons [title='draft']) .post-title-link {
+  margin-top: 2.4rem;
+}
+
 .markdown-body.fresh-brief {
   font-size: 0.9375rem;
   line-height: 1.9;

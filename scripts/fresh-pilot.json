@@ -1,9 +1,9 @@
 {
   "wechat": ["wechat-datawhale", "wechat-deepseek", "wechat-ali", "wechat-jd", "wechat-tencent"],
   "xhs": {
-    "keywords": ["Agent 工程实践", "后端架构"],
+    "keywords": ["AI 前沿", "Agent 工程实践", "大厂新鲜事", "后端架构"],
     "authors": [],
-    "limit": 20
+    "limit": 15
   },
   "windowHours": 48,
   "maxArticles": 10,

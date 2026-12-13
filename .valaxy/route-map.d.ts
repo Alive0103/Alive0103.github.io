@@ -493,6 +493,13 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/fresh/2026-12-14': RouteRecordInfo<
+      '/fresh/2026-12-14',
+      '/fresh/2026-12-14',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
     '/fresh/weekly-2026-10-04': RouteRecordInfo<
       '/fresh/weekly-2026-10-04',
       '/fresh/weekly-2026-10-04',
@@ -717,7 +724,7 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'node_modules/.pnpm/valaxy@0.28.11_@babel+parser@7.29.7_@nuxt+kit@3.21.8_magicast@0.5.3__@types+markdown-it_00fdef99004d51e622ddb1415e1652f0/node_modules/valaxy/client/pages/[...path].vue': {
+    'node_modules/.pnpm/valaxy@0.28.11_@babel+parser@7.29.7_@nuxt+kit@3.21.8_magicast@0.5.3__@types+markdown-it_da121d8cb694ac5f7163b740af21ae07/node_modules/valaxy/client/pages/[...path].vue': {
       routes:
         | '/[...path]'
       views:
@@ -1232,6 +1239,14 @@ declare module 'vue-router/auto-routes' {
     'pages/fresh/2026-10-24.md': {
       routes:
         | '/fresh/2026-10-24'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'pages/fresh/2026-12-14.md': {
+      routes:
+        | '/fresh/2026-12-14'
       views:
         | never
       pathParamNames:
