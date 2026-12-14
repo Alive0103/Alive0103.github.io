@@ -77,11 +77,14 @@ jobs:
       - name: Repack AES-256-GCM Encrypted Vault
         run: node scripts/build-intel-vault.mjs
 
+      - name: Rebuild Knowledge Graph & Hai Tai Companion
+        run: node scripts/build-knowledge-graph.mjs
+
       - name: Commit & Push Updated Vault / Docs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/intel-vault.enc.json pages/fresh pages/posts
+          git add public/data/intel-vault.enc.json public/data/knowledge-graph.json data/pet-companion.ts pages/fresh pages/posts
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

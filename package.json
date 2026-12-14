@@ -6,7 +6,7 @@
   "scripts": {
     "build": "npm run build:ssg",
     "build:spa": "valaxy build",
-    "build:ssg": "node scripts/build-intel-vault.mjs --if-configured && valaxy build --ssg && node scripts/decode-dist-paths.mjs",
+    "build:ssg": "node scripts/build-knowledge-graph.mjs && node scripts/build-intel-vault.mjs --if-configured && valaxy build --ssg && node scripts/decode-dist-paths.mjs",
     "dev": "valaxy",
     "fresh:bilibili": "node scripts/fetch-bilibili.mjs",
     "fresh:bili:history": "node scripts/fetch-bilibili.mjs history",
