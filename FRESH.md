@@ -12,6 +12,7 @@
 - 网站对外展示策略：**周报长期保留**；**日报默认最多展示最近 30 天**，超过 30 天且未标记 `mark: true` 的日报自动隐藏不对外展示。若某篇日报质量高需要长期留存，在阅读当周由用户确认后在 frontmatter 添加 `mark: true` 并推送，标记后该日报将永久展示并带有「★ 精选留存」徽章。
 - 仅删除已被完整周报涵盖且未标记 `mark: true` 的日期文件，不删除当前未结束周的日报或已标记 `mark: true` 的精选日报。
 - 发布授权：定时任务已获长期授权，成稿后按文件逐个暂存简报与归档删除项，提交并推送 `main`；不得夹带工作区的其他改动（工作区长期存在未提交的草稿文章与图片）。严禁 `git add -A` / `git add .` / `git commit -a`。推送失败或暂存内容不符时保留本地成稿，如实说明，不声称已上线。
+- 发布前校验（必做）：成稿不得出现全角方括号 `［` 或 `］`（`grep -n '［\|］' pages/fresh/<file>.md` 应无输出）；用项目内 markdown-it 实际渲染，确认来源链接生成 `<a>` 标签且数量等于 `](http` 出现次数。校验不通过不得提交——全角方括号不会被 Markdown 解析，链接会退化成纯文本。
 - 不在本地跑 `npm run build`。推送到 `main` 后 GitHub Pages 工作流自动构建，`build:ssg` 已包含 `node scripts/build-knowledge-graph.mjs`，知识星图与海苔伴读数据随之同步，无需手动重建图谱。
 - 当前生效的调度是 **WorkBuddy 自动化「新鲜事 · 每日简报与每周回顾」**（任务 ID `f8a5b58c-14a7-4861-9234-be82578b6a5c`，每天 09:30 / Asia/Shanghai，执行目录为本仓库，Full Access，模型「极致」，每次独立会话），周日同一任务汇总周报。它需要本地电脑开机且 WorkBuddy 在线。
 - Qoder 里同名的 09:30 任务已手动停用（`enabled: false`），Codex 里的同名任务仍是 `PAUSED`，**都不要与 WorkBuddy 任务同时启用**，否则一天会生成两份日报。云端 GitHub Actions 没有配置 cron（`gh-pages.yml` 只有 `on: push`，`intel-remote.yml` 只有 `workflow_dispatch`），不存在云端定时兜底。送达情况以实际运行结果为准。
