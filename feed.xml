@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>温铮的小站</title>
+        <link>https://alive0103.github.io/</link>
+        <description>我于荒颓中睁眼，亦在灰烬里重燃</description>
+        <lastBuildDate>Sat, 19 Dec 2026 01:48:21 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <image>
+            <title>温铮的小站</title>
+            <url>http://wyy-alive-0o0.oss-cn-beijing.aliyuncs.com/avatar.png</url>
+            <link>https://alive0103.github.io/</link>
+        </image>
+        <copyright>CC BY-NC-SA 4.0 2026 © 王越洋</copyright>
+        <atom:link href="https://alive0103.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[多源知识图谱构建、跨语言对齐与 KG-RAG 工程实践：Knowledge-Graph 全仓深潜复盘]]></title>
+            <link>https://alive0103.github.io/posts/tech/knowledge-graph-rag</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/knowledge-graph-rag</guid>
+            <pubDate>Mon, 14 Dec 2026 14:00:00 GMT</pubDate>
+            <description><![CDATA[对 Alive0103/Knowledge-Graph 进行全仓源码级拆解，完整贯通多源百科采集、ES 七向量字段索引、NER 与实体链接向量坍塌排障、SelfKG 风格无监督图对齐、端到端 EL-to-EA 级联翻转以及 kg_rag 知识支撑层的实现细节与实验边界审计。]]></description>
+            <content:encoded><![CDATA[<p>把内部垂直文本与外部开放百科拼装成一个“实体可链接、跨语言可对齐、检索可溯源”的知识图谱问答底座，工程上真正卡脖子的往往不是图算法公式本身，而是每一层接口拼接处的语义错位。</p>
+<p>在面向军事装备领域搭建 <code>Alive0103/Knowledge-Graph</code> 的全周期实践里，我连续踩过几个很有代表性的工程深坑：</p>
+<ol>
+<li>NER 微调验证 F1 一度高达 <code>98.26%</code>，放到真实 6 类测试边界后降到 <code>80.37%</code>——差出来的是 <code>[PAD]</code> 标签映射与跨数据集标签碰撞；</li>
+<li>向量检索 <code>vector_only</code> 初版测试 MRR 跌到 <code>0.0223 / 0.0293</code>，几乎完全失效——换上 <code>BGE-M3</code> 之后直接跳升超过 <strong>24～50 倍</strong>至 <code>0.7149 / 0.7333</code>；</li>
+<li>单独测试跨语言实体对齐时，<code>BGE-M3 + Neighbor Graph</code> 在 DBP15K 上刷到 <code>MRR = 0.725</code>、明显优于 <code>Raw BGE-M3</code> 的 <code>0.679</code>；可一旦接在上游实体链接之后跑端到端级联评估，结论却<strong>彻底反转</strong>——<code>Raw BGE-M3</code> 反而反超了图增强模型。</li>
+</ol>
+<p>这篇文章把 <code>Knowledge-Graph</code> 仓库的三个演化世代（<code>code/</code> → <code>work_wyy/</code> &amp; <code>跨语言实体对齐/</code> → <code>retry/</code> + <code>Yuxi</code>）从头到尾剖开，把真实跑通的链路、核心数学机制、对比实验矩阵，以及源码里客观存在的局限与口径偏差一次性讲清。</p>
+<p>::: info 本文事实边界说明<br>
+下文严格核验自仓库源码、官方重构报告及运行脚本，并坚持三层事实区分：</p>
+<ol>
+<li><strong>代码实际实现</strong>：核验自 <code>code/</code>、<code>work_wyy/</code>、<code>跨语言实体对齐/</code> 及 <code>retry/{entity_linking,alignment,kg_rag}/</code> 全量源码；</li>
+<li><strong>实验已验证数据</strong>：核验自 <code>retry/doc/</code> 归档的 <code>2026-03-22</code>、<code>2026-03-31</code> 及 <code>2026-04-23~26</code> 同口径 CPU 重跑记录与对比表（原始大数据文件、权重与 <code>retry/output/</code> 运行产物未提交至 Git）；</li>
+<li><strong>工程局限与口径勘误</strong>：诚实标明 <code>vector_with_llm</code> 的评估期路由实现、对齐训练与文档公式差异、<code>kg_rag</code> 作为检索证据支撑层（而非独立闭环 LLM 生成评测器）的真实边界。<br>
+:::</li>
+</ol>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/knowledge-graph-rag" target="_blank">https://alive0103.github.io/posts/tech/knowledge-graph-rag</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[类增量 NER 的灾难性遗忘与 UIE 持续学习：NLP-NER 全仓源码深潜复盘]]></title>
+            <link>https://alive0103.github.io/posts/tech/nlp-ner-continual-learning</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/nlp-ner-continual-learning</guid>
+            <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
+            <description><![CDATA[从类增量命名实体识别中的非实体类“O”语义漂移问题切入，深入拆解 Alive0103/NLP-NER 仓库基于 UIE 双指针的蒸馏、LSTM 数据合成、伪标签与 Learn-and-Review 两阶段框架的源码实现、5 组任务序列矩阵与工程边界审计。]]></description>
+            <content:encoded><![CDATA[<p>在开放域信息抽取场景中，实体类别集合很少是一成不变的。一个军事或垂直领域问答系统今天可能只需要抽取“装甲车辆”和“火炮”，下个月又需要连续纳入“导弹”“舰船舰艇”“炸弹”乃至“太空装备”。如果每次新增实体类型都把历史语料重新全部标注并从头训练，人工标注成本与计算开销都会线性甚至超线性膨胀；而受限于数据合规、存储周期或跨团队协作边界，旧任务的原始训练集往往也无法长期留存。</p>
+<p>一旦模型只能在“仅标注当前新增实体类型”的新数据流上继续微调，一个经典且棘手的问题就会立刻暴露：<strong>旧实体在新任务的语料里仍然真实存在，但不会被标注出来。</strong></p>
+<p>为了把 <code>Alive0103/NLP-NER</code> 这个探索类增量命名实体识别（Class-Incremental NER, CI-NER）的仓库彻底讲透，本文不作概念复述，而是沿着“问题形式化 → 源码全链路拆解 → 5 组任务序列实验核验 → 声称与实现的工程边界审计”四条线展开逐文件深潜。</p>
+<p>::: info 本文事实边界说明<br>
+为保证技术复盘的严谨性，下文严格区分三类信息：</p>
+<ol>
+<li><strong>仓库源码实际实现</strong>：直接核验自当前 <code>HEAD</code>（<code>f6f9d87</code>）下的 <code>code/</code> 目录、历史提交 <code>de616ab</code> 中保存的 <code>ner_code/</code> 目录与 <code>uie_base_pytorch/config.json</code>。</li>
+<li><strong>实验已记录的数据与图表</strong>：核验自 <code>img/7.png</code>、中期汇报幻灯片 <code>智慧典藏-中期汇报PPT.pdf</code> 以及论文草稿 <code>AI“永记机”——论文.docx</code> 内嵌热力图与折线图。</li>
+<li><strong>原型工程局限与待重构项</strong>：包括因目录重组引起的导入断裂、损失函数与正则化细节缺陷，以及仓库文档/PPT 构想与当前可运行 Python 代码之间的差异。<br>
+:::</li>
+</ol>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/nlp-ner-continual-learning" target="_blank">https://alive0103.github.io/posts/tech/nlp-ner-continual-learning</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[小站介绍]]></title>
+            <link>https://alive0103.github.io/posts/things/小站介绍</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/小站介绍</guid>
+            <pubDate>Sun, 29 Nov 2026 22:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[<h2>hi!很高兴遇见你</h2>
+<p>这里有关于产品、设计、前后端、大模型相关的技术分享，还有关于人生、爱好、职业选择等等的思考。相信你可以找到有意思的东西～</p>
+<p>本站主要分享语言类服务 &amp; FBT(用户体验类</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/小站介绍" target="_blank">https://alive0103.github.io/posts/things/小站介绍</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[「熵」的流动]]></title>
+            <link>https://alive0103.github.io/posts/tech/「熵」的流动</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/「熵」的流动</guid>
+            <pubDate>Mon, 28 Sep 2026 02:06:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><strong>能否计算一句话里的信息量，进而判断一次会话的质量？</strong></p>
+<p>用户提出问题，客服给出回答，有的回答很长，却让人不知道下一步该怎么办；有的只有几句话，就把事情说清楚了。如果能用一个量把这种区别表示出来</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/「熵」的流动" target="_blank">https://alive0103.github.io/posts/tech/「熵」的流动</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[本站复刻指南]]></title>
+            <link>https://alive0103.github.io/posts/tech/本站复刻指南</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/tech/本站复刻指南</guid>
+            <pubDate>Mon, 28 Sep 2026 01:30:00 GMT</pubDate>
+            <description><![CDATA[从本地运行到部署维护，介绍本站的目录结构、内容组织、自定义模块、评论后端与常用写作样式。]]></description>
+            <content:encoded><![CDATA[<p>这个小站不是一套固定的主题模板，而是 <strong>Valaxy + Yun 主题 + 一组本地 Vue 组件</strong>。正式文章、随笔、读书笔记、相册和新鲜事都放在仓库里；评论则交给独立后端保存。</p>
+<blockquote>
+<p>复刻时不需要一次学会所有前端知识。先跑起来，替换个人信息，写一篇自己的文章；需要调整布局和交互时，再进入 Vue 组件。</p>
+</blockquote>
+<p>本文以当前的 <strong>Valaxy 0.28.11 + valaxy-theme-yun 0.28.11</strong> 为基础。文件名均相对于仓库根目录，示例中的用户名、域名和图片路径请替换成自己的内容。</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/tech/本站复刻指南" target="_blank">https://alive0103.github.io/posts/tech/本站复刻指南</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[实习小记]]></title>
+            <link>https://alive0103.github.io/posts/things/实习小记</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/实习小记</guid>
+            <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<blockquote>
+<p>以下为本人参加的40场左右面试的面试官和几任mentor，从事职业多为后端开发，工作年限约为10年，主要针对就业环境，职业规划和工作细节展开。希望能给你带来一些思考。</p>
+</blockquote>
+<p>Q：当下后端就业市场的环</p>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/实习小记" target="_blank">https://alive0103.github.io/posts/things/实习小记</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+        <item>
+            <title><![CDATA[是啊，我也曾彻夜难眠]]></title>
+            <link>https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</link>
+            <guid isPermaLink="false">https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</guid>
+            <pubDate>Sun, 04 May 2025 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<blockquote>
+<p>赠尔一缕剑气，愿尔所向披靡。</p>
+</blockquote>
+<p>此文写于本人经历艰难面试，即将正式入职之际，谨以此文纪念我完整的实习生涯，希望这篇文章能帮到正在迷茫焦虑的你。</p>
+<p>大致时间线：</p>
+<ul>
+<li>2024.11 - 2025</li>
+</ul>
+<br/><p>访问 <a href="https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠" target="_blank">https://alive0103.github.io/posts/things/是啊，我也曾彻夜难眠</a> 阅读全文。</p>]]></content:encoded>
+            <author>972477867@qq.com (王越洋)</author>
+        </item>
+    </channel>
+</rss>
