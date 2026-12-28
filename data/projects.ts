@@ -28,8 +28,24 @@ export const projectCategories: { id: 'ALL' | ProjectCategory, label: string, en
 
 export const projectsData: ProjectEntry[] = [
   {
-    id: 'nlp-ner',
+    id: 'grounding-desk',
     index: 'N°001',
+    name: 'Grounding Desk',
+    emoji: '🧭',
+    category: 'AI',
+    categoryLabel: 'AI 研究',
+    accent: '#5B6EE1',
+    description: '生产级智能客服神经符号运行时与对抗评测沙盒：实现 LIFO 任务帧栈 DST、三道 CAS 围栏与四切点 WAL 崩溃对账、工具回执溯源记忆、7× 无损紧凑指令协议、双协议 105 题 + 16 段完整交易评测及 Vue 3 双语时间旅行工作台。',
+    enSubtitle: 'Neuro-Symbolic Conversational Agent Runtime & EDD Suite',
+    tags: ['Agent Runtime', 'Neuro-Symbolic', 'DST & WAL', 'Vue 3'],
+    githubUrl: 'https://github.com/Alive0103/grounding-desk',
+    // 对话系统上下篇博文取消 draft: true 发布后，可切换为 '/posts/tech/dialogue-system-dm-dst-architecture'
+    showcaseUrl: 'https://github.com/Alive0103/grounding-desk/blob/main/README.zh-CN.md',
+    featured: true,
+  },
+  {
+    id: 'nlp-ner',
+    index: 'N°002',
     name: 'NLP-NER',
     emoji: '🧠',
     category: 'AI',
@@ -44,7 +60,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'knowledge-graph',
-    index: 'N°002',
+    index: 'N°003',
     name: 'Knowledge-Graph',
     emoji: '🕸️',
     category: 'AI',
@@ -59,7 +75,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'xdu-cs-lab',
-    index: 'N°003',
+    index: 'N°004',
     name: 'XDU-CS-lab',
     emoji: '🎓',
     category: 'Learning',
@@ -73,7 +89,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'cs336note',
-    index: 'N°004',
+    index: 'N°005',
     name: 'CS336Note',
     emoji: '📝',
     category: 'Learning',
@@ -87,7 +103,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'ticket-turbo',
-    index: 'N°005',
+    index: 'N°006',
     name: 'TicketTurbo',
     emoji: '🎫',
     category: 'Tools',
@@ -101,7 +117,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'c-codelab',
-    index: 'N°006',
+    index: 'N°007',
     name: 'C-CodeLab',
     emoji: '⚡',
     category: 'Tools',
@@ -114,7 +130,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'tedukuri',
-    index: 'N°007',
+    index: 'N°008',
     name: 'tedukuri',
     emoji: '🏆',
     category: 'Learning',
@@ -127,7 +143,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'leetcode-learning',
-    index: 'N°008',
+    index: 'N°009',
     name: 'LeetCodeLearning',
     emoji: '💻',
     category: 'Learning',
@@ -140,7 +156,7 @@ export const projectsData: ProjectEntry[] = [
   },
   {
     id: 'alive-blog',
-    index: 'N°009',
+    index: 'N°010',
     name: 'Alive0103.github.io',
     emoji: '🌟',
     category: 'Site',
