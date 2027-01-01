@@ -14,9 +14,6 @@ type FreshPost = Post & {
   periodEnd?: string
 }
 
-const DAILY_RETENTION_DAYS = 30
-const DAY_MS = 24 * 60 * 60 * 1000
-
 const props = defineProps<{ folder: string }>()
 const { $tO } = useValaxyI18n()
 const pageList = usePageList()
@@ -42,19 +39,8 @@ const formatDate = (value: string | Date) => new Date(value).toLocaleDateString(
 })
 
 const items = computed(() => {
-  const cutoff = Date.now() - DAILY_RETENTION_DAYS * DAY_MS
   return (pageList.value as FreshPost[])
-    .filter(post => {
-      if (!post.path?.startsWith(`/${props.folder}/`) || post.path.endsWith('/') || post.draft)
-        return false
-      // 周报长期展示；日报默认展示近 30 天内，或已标记 mark: true 的精选留存
-      if (post.type !== 'weekly' && !post.mark) {
-        const ts = post.date ? +new Date(post.date) : 0
-        if (!ts || ts < cutoff)
-          return false
-      }
-      return true
-    })
+    .filter(post => post.path?.startsWith(`/${props.folder}/`) && !post.path.endsWith('/') && !post.draft)
     .sort((a, b) => +new Date(b.date!) - +new Date(a.date!))
     .map(post => ({
       path: post.path!,
@@ -128,7 +114,7 @@ function topicClass(label: string) {
 
       <div class="fresh__meta-right">
         <span class="fresh__summary">
-          {{ stats.totalIssues }} 期 · {{ stats.totalStories }} 条 · 日报留存 30 天
+          {{ stats.totalIssues }} 期 · {{ stats.totalStories }} 条 · 日报与周报长期留存
         </span>
         <span class="fresh__sep" aria-hidden="true">/</span>
         <button

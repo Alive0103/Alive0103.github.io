@@ -19,7 +19,7 @@
 
 - **新鲜事（2026-10-23 更新）**：`pages/fresh/`，入口 `/fresh/`；专用 `layouts/fresh.vue` + `components/FreshTimeline.vue` 展示新闻简报，支持日报 / 周报和六领域筛选，取消翻转卡片。文章头部使用 `<FreshBriefHeader />`，`markdownClass: markdown-body fresh-brief`。
 - **最新内容规范以根目录 `FRESH.md` 为准**：大模型 / 程序员 / 科技 / 客服与对话 / 投资 / 股票证券，目标每日 30–45 条独立事件；短讯写法，不再逐期待批、五段展开或公开抓取说明。成稿不带 `draft: true`，如实填写 `type/description/highlights/topics/itemCount`。
-- **日报与周报**：保留当前周日报；每周日完成日报后，按周一至周日总结 `weekly-YYYY-MM-DD.md`，写明 `periodStart/periodEnd/dailyDates`，再运行 `scripts/archive-fresh.mjs` 删除已覆盖日报。未结束周不提前清理。已将现有 10 期日报汇总为 10-04、10-11、10-18 三期周报，原稿仅在忽略目录 `scripts/.cache/fresh-migration/` 保留。
+- **日报与周报（2027-01-01 起长期展示）**：日报与周报全部保留并展示，不删除、不隐藏；`FreshTimeline.vue` 已移除 30 天过滤，`scripts/archive-fresh.mjs` 已移除。每周日完成日报后，按周一至周日总结 `weekly-YYYY-MM-DD.md`，写明 `periodStart/periodEnd/dailyDates`，但不删除该周日报。早期 10 期（10-03、10-08、10-11~10-18）旧格式原稿仅在忽略目录 `scripts/.cache/fresh-migration/` 保留，未恢复展示。
 - **采集与推送**：`fresh-sources.json` 现有 31 个启用源；采集区分近 48 小时与日期待核实，JSON 按上海日期缓存，来源失败详情只用于内部。Codex 已启用每天北京时间 09:30 的本聊天推送，周日推送周报；旧 WorkBuddy 任务未改动，不能声称已停用或迁移其微信通知。
 
 ## 自定义布局（重要坑）
