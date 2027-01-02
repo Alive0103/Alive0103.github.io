@@ -1,0 +1,1 @@
+import{tt as e}from"./theme.DrRecudE.js";var t=e({defaults:{"@type":`PostalAddress`}});export{t as addressResolver};
